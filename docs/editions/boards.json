@@ -1,0 +1,162 @@
+{
+ "id": "boards",
+ "title": "Process boards",
+ "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
+ "generated": "2026-12-06T15:42:13",
+ "blocks": [
+  {
+   "type": "stat",
+   "label": "roster",
+   "value": "10",
+   "tone": "info"
+  },
+  {
+   "type": "stat",
+   "label": "running",
+   "value": "10",
+   "tone": "good"
+  },
+  {
+   "type": "stat",
+   "label": "missing",
+   "value": "0",
+   "tone": "good"
+  },
+  {
+   "type": "stat",
+   "label": "spawns in last hour",
+   "value": "0",
+   "tone": "info"
+  },
+  {
+   "type": "stat",
+   "label": "up for ending",
+   "value": "0",
+   "tone": "info"
+  },
+  {
+   "type": "table",
+   "title": "Roster (spawn side)",
+   "cols": [
+    "script",
+    "running"
+   ],
+   "rows": [
+    [
+     "cpu_governor.py",
+     "yes"
+    ],
+    [
+     "endurance.py",
+     "yes"
+    ],
+    [
+     "eternal_guardian.py",
+     "yes"
+    ],
+    [
+     "kqml_bridge.py",
+     "yes"
+    ],
+    [
+     "phone_api.py",
+     "yes"
+    ],
+    [
+     "sophia_loop.py",
+     "yes"
+    ],
+    [
+     "sovereign_daemons.py",
+     "yes"
+    ],
+    [
+     "stream.py",
+     "yes"
+    ],
+    [
+     "tool_queue.py",
+     "yes"
+    ],
+    [
+     "tunnel_catch.py",
+     "yes"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Spawn weights (Hebbian)",
+   "cols": [
+    "voter",
+    "weight"
+   ],
+   "rows": [
+    [
+     "calm",
+     "1.0"
+    ],
+    [
+     "missing_long",
+     "1.0"
+    ],
+    [
+     "no_sitter",
+     "1.0"
+    ],
+    [
+     "paused",
+     "1.0"
+    ],
+    [
+     "ram",
+     "1.0"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Kill board (end side, detect-only)",
+   "cols": [
+    "kind",
+    "age s",
+    "score",
+    "verdict"
+   ],
+   "rows": [
+    [
+     "nothing of the book is up for ending",
+     "-",
+     "-",
+     "-"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Kill weights (trained by named pids)",
+   "cols": [
+    "voter",
+    "weight"
+   ],
+   "rows": [
+    [
+     "-",
+     "-"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Recent watch log",
+   "cols": [
+    "line"
+   ],
+   "rows": [
+    [
+     "-"
+    ]
+   ]
+  }
+ ]
+}

@@ -2,19 +2,19 @@
  "id": "runs",
  "title": "Runs of the book's own suite",
  "summary": "Every run of run_suite.py: tests, edition schema checks, scribe, publish.",
- "generated": "2026-12-06T13:43:12",
+ "generated": "2026-12-06T15:42:13",
  "blocks": [
   {
    "type": "stat",
    "label": "last run",
-   "value": "2026-12-06T09:31:19",
+   "value": "2026-12-06T15:42:12",
    "tone": "info"
   },
   {
    "type": "stat",
    "label": "last result",
-   "value": "PASS",
-   "tone": "good"
+   "value": "FAIL",
+   "tone": "warn"
   },
   {
    "type": "spark",
@@ -22,7 +22,8 @@
    "values": [
     23.0,
     25.0,
-    25.0
+    25.0,
+    23.0
    ],
    "unit": ""
   },
@@ -38,6 +39,14 @@
     "secs"
    ],
    "rows": [
+    [
+     "2026-12-06T15:42:12",
+     "FAIL",
+     "23",
+     "2",
+     "9",
+     "900.0"
+    ],
     [
      "2026-12-06T09:31:19",
      "PASS",
