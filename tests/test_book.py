@@ -67,17 +67,19 @@ def test_bad_flows_rejected(book, mut):
 
 
 def test_remove_note_moves_it_never_loses_it(book):
+    before = len(content()["notes"]["c2"])                            # the copy of the live content may already hold miner notes
+    first = content()["notes"]["c2"][0]["text"]
     drop(book, "r.json", {"kind": "remove_note", "slot": "c2", "index": 0, "author": "chris"})
     scribe.apply_inbox()
     c = content()
-    assert c["notes"]["c2"] == [] and c["removed"][0]["slot"] == "c2"
+    assert len(c["notes"]["c2"]) == before - 1 and any(r["slot"] == "c2" and r["text"] == first for r in c["removed"])
 
 
 def test_every_edition_builds_and_validates(tmp_path, monkeypatch):
     monkeypatch.setattr(editions, "OUT", str(tmp_path))
     monkeypatch.setattr(editions, "REPOS", [])                         # no network in the suite
     ids = editions.build_all()
-    assert ids == ["tasks", "github", "hero", "mining", "ram", "runs", "chats", "mined"] and len(ids) >= 5
+    assert ids == ["tasks", "github", "hero", "mining", "ram", "runs", "chats", "mined", "boards"] and len(ids) >= 5
     for i in ids:
         e = json.load(open(tmp_path / (i + ".json"), encoding="utf-8"))
         assert editions.validate_edition(e) and e["id"] == i

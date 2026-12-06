@@ -321,7 +321,46 @@ def ed_mined():
         table("Latest runs", ["task", "lane", "tier", "promoted", "secs"], rows or [["-", "-", "-", "-", "-"]])])
 
 
-ALL = (ed_tasks, ed_github, ed_hero, ed_mining, ed_ram, ed_runs, ed_chats, ed_mined)
+# ---------------------------------------------------------------- 9. the process boards (spawn side and end side)
+def ed_boards():
+    def j(rel):
+        try:
+            with open(os.path.join(V, "databases", "aegis", rel), encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return {}
+    pw, kb, pww, kbw = j("proc_watch.json"), j("kill_board.json"), j("proc_watch_weights.json"), j("kill_board_weights.json")
+    live = set()
+    try:
+        import psutil
+        for p in psutil.process_iter(["name", "cmdline"]):
+            try:
+                for a in (p.info["cmdline"] or [])[1:]:
+                    if a.lower().endswith(".py"):
+                        live.add(os.path.basename(a.strip('"')))
+            except Exception:
+                continue
+    except Exception:
+        pass
+    roster = sorted(pw.get("roster", {}))
+    log = []
+    try:
+        log = [l.strip()[:140] for l in open(os.path.join(V, "logs", "proc_watch.log"), encoding="utf-8", errors="replace").readlines()[-12:]][::-1]
+    except Exception:
+        pass
+    kr = kb.get("rows", [])
+    return _edition("boards", "Process boards", "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).", [
+        stat("roster", len(roster), "info"), stat("running", sum(1 for s in roster if s in live), "good"),
+        stat("missing", sum(1 for s in roster if s not in live), "warn" if any(s not in live for s in roster) else "good"),
+        stat("spawns in last hour", len(pw.get("spawns", [])), "info"), stat("up for ending", sum(1 for r in kr if r.get("verdict") != "leave"), "info"),
+        table("Roster (spawn side)", ["script", "running"], [[s, "yes" if s in live else "MISSING"] for s in roster] or [["-", "-"]]),
+        table("Spawn weights (Hebbian)", ["voter", "weight"], [[k, round(v, 2)] for k, v in sorted(pww.items())] or [["-", "-"]]),
+        table("Kill board (end side, detect-only)", ["kind", "age s", "score", "verdict"], [[r["kind"], r["age_s"], r["score"], r["verdict"]] for r in kr[:15]] or [["nothing of the book is up for ending", "-", "-", "-"]]),
+        table("Kill weights (trained by named pids)", ["voter", "weight"], [[k, round(v, 2)] for k, v in sorted(kbw.items())] or [["-", "-"]]),
+        table("Recent watch log", ["line"], [[l] for l in log] or [["-"]])])
+
+
+ALL = (ed_tasks, ed_github, ed_hero, ed_mining, ed_ram, ed_runs, ed_chats, ed_mined, ed_boards)
 
 
 def build_all():

@@ -26,7 +26,7 @@ def facts_pool():
     g = d.get("gates", {})
     out.append(("c4", "free RAM %s MB; hero gate %s MB; restart gate %s MB; hive tier ceiling %s" % (d.get("free_mb"), g.get("hero_ramgate", {}).get("gate_mb"), g.get("restart_queue", {}).get("gate_mb"), g.get("hive", {}).get("tier_ceiling"))))
     ed = os.path.join(HERE, "docs", "editions")                      # diversify: one fact line per edition, each filed under that edition's tag
-    for eid in ("tasks", "github", "hero", "mining", "ram", "runs", "chats", "mined"):
+    for eid in ("tasks", "github", "hero", "mining", "ram", "runs", "chats", "mined", "boards"):
         try:
             with open(os.path.join(ed, eid + ".json"), encoding="utf-8") as f:
                 e = json.load(f)
