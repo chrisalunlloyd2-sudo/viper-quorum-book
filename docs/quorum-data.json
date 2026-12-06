@@ -1,66 +1,79 @@
 {
- "generated": "2026-12-06T11:03:05",
- "free_mb": 3580,
+ "generated": "2026-12-06T13:42:44",
+ "free_mb": 1204,
  "total_mb": 16319,
  "hebbian": {
   "status": {
    "context": {
-    "n": 781,
+    "n": 835,
     "weights": {
-     "chars4": 2.1,
-     "words13": 2.1,
-     "history": 2.1,
-     "predict": 2.1,
+     "chars4": 2.41,
+     "words13": 2.41,
+     "history": 2.32,
+     "predict": 2.41,
      "generous": 0.05
     },
-    "under_rate": 0.0,
+    "under_rate": 0.02,
     "may_apply": true,
-    "why": "earned: n=781 under=0.0%",
+    "why": "earned: n=835 under=2.0%",
     "tasks": {
      "deepseek.vote": 754,
      "ollama_cpu|tinyllama:1.1b": 46,
-     "house|qwen2.5-coder:0.5b": 258,
+     "house|qwen2.5-coder:0.5b": 243,
      "house|qwen2.5:0.5b": 282,
-     "house|qwen2.5-coder:3b": 968,
-     "house|qwen2.5-coder:1.5b": 958,
-     "house|granite3.1-moe:1b": 153,
+     "house|qwen2.5-coder:3b": 502,
+     "house|qwen2.5-coder:1.5b": 1270,
+     "house|granite3.1-moe:1b": 187,
      "house|tinyllama:1.1b": 895
     },
     "healing": {
-     "house|qwen2.5-coder:3b": {
-      "floor": 2048,
-      "left": 10
-     },
      "house|qwen2.5-coder:1.5b": {
       "floor": 2048,
-      "left": 3
+      "left": 15
      }
     }
    },
    "timeouts": {
-    "n": 785,
+    "n": 839,
     "weights": {
      "generous": 0.05,
      "slow": 0.05,
      "max_seen": 0.05,
-     "mean2": 1.47,
-     "p90": 0.61
+     "mean2": 2.15,
+     "p90": 0.83
     },
-    "under_rate": 0.16,
+    "under_rate": 0.06,
     "may_apply": false,
-    "why": "under-sized 16% of the last 50 (limit 2%)",
+    "why": "under-sized 6% of the last 50 (limit 2%)",
     "tasks": {
      "deepseek.vote": 185.9,
      "hebbian_probe|qwen2.5:0.5b": 120.09,
      "ollama_cpu|tinyllama:1.1b": 72.99,
      "house|qwen2.5-coder:0.5b": 13.91,
      "house|qwen2.5:0.5b": 118.48,
-     "house|qwen2.5-coder:3b": 128.51,
-     "house|qwen2.5-coder:1.5b": 59.83,
+     "house|qwen2.5-coder:3b": 99.59,
+     "house|qwen2.5-coder:1.5b": 87.91,
      "house|granite3.1-moe:1b": 25.22,
      "house|tinyllama:1.1b": 42.12
     },
-    "healing": {}
+    "healing": {
+     "house|qwen2.5-coder:0.5b": {
+      "floor": 120,
+      "left": 18
+     },
+     "house|qwen2.5-coder:3b": {
+      "floor": 240,
+      "left": 11
+     },
+     "house|qwen2.5-coder:1.5b": {
+      "floor": 240,
+      "left": 6
+     },
+     "house|granite3.1-moe:1b": {
+      "floor": 30,
+      "left": 9
+     }
+    }
    }
   },
   "projected": {
@@ -80,7 +93,7 @@
     "n": 2
    },
    "house|qwen2.5-coder:0.5b": {
-    "p80_s": 6.93,
+    "p80_s": 8.02,
     "max_s": 13.91,
     "n": 50
    },
@@ -90,13 +103,13 @@
     "n": 2
    },
    "house|qwen2.5-coder:3b": {
-    "p80_s": 70.86,
-    "max_s": 128.51,
+    "p80_s": 70.66,
+    "max_s": 99.59,
     "n": 50
    },
    "house|qwen2.5-coder:1.5b": {
-    "p80_s": 43.48,
-    "max_s": 59.83,
+    "p80_s": 42.38,
+    "max_s": 87.91,
     "n": 50
    },
    "house|granite3.1-moe:1b": {
@@ -112,8 +125,8 @@
   }
  },
  "mic_shadow": {
-  "decisions": 13,
-  "agree": 0.923,
+  "decisions": 64,
+  "agree": 0.969,
   "recent_disagreements": [
    {
     "ts": "2026-12-06T10:00:16",
@@ -141,24 +154,56 @@
      ]
     ],
     "by": "tier_rank"
+   },
+   {
+    "ts": "2026-12-06T13:06:22",
+    "agree": false,
+    "granted": "tinyllama:1.1b",
+    "granted_tier": 2,
+    "quorum": "qwen2.5-coder:0.5b",
+    "n": 6,
+    "free_mb": 3081,
+    "order": [
+     [
+      10.39,
+      "qwen2.5-coder:0.5b",
+      2
+     ],
+     [
+      10.39,
+      "qwen2.5-coder:0.5b",
+      2
+     ],
+     [
+      9.986,
+      "tinyllama:1.1b",
+      2
+     ],
+     [
+      5.89,
+      "qwen2.5-coder:0.5b",
+      3
+     ]
+    ],
+    "by": "tier_rank"
    }
   ]
  },
  "gates": {
   "hero_ramgate": {
    "gate_mb": 2450,
-   "last_launch": "2026-12-06T07:02:32",
+   "last_launch": "2026-12-06T11:03:03",
    "last_free": [
-    3274,
-    3255
+    4537,
+    3859
    ],
    "cooldown_h": 3,
    "log": [
-    "[2026-12-06T03:58:57] ERROR The process cannot access the file 'C:\\Viper\\databases\\aegis\\hero_ramgate.json' because it is being used by another process.",
-    "[2026-12-06T03:58:58] LAUNCHED hero batch wrapper pid 23136; free 3508/2620 MB (gate 2450)",
     "[2026-12-06T07:06:05] LAUNCHED hero batch wrapper pid 13400; free 3274/3255 MB (gate 2450)",
     "[2026-12-06T10:40:02] ERROR Cannot convert argument \"h\", with value: \"\", for \"EmptyWorkingSet\" to type \"System.IntPtr\": \"Cannot convert null to type \"System.IntPtr\".\"",
-    "[2026-12-06T10:40:02] ERROR Cannot convert argument \"h\", with value: \"\", for \"EmptyWorkingSet\" to type \"System.IntPtr\": \"Cannot convert null to type \"System.IntPtr\".\""
+    "[2026-12-06T10:40:02] ERROR Cannot convert argument \"h\", with value: \"\", for \"EmptyWorkingSet\" to type \"System.IntPtr\": \"Cannot convert null to type \"System.IntPtr\".\"",
+    "[2026-12-06T11:03:07] LAUNCHED hero batch wrapper pid 26912; free 3155/3091 MB (gate 2450)",
+    "[2026-12-06T11:03:07] LAUNCHED hero batch wrapper pid 29008; free 4537/3859 MB (gate 2450)"
    ]
   },
   "restart_queue": {
@@ -183,12 +228,12 @@
    "live": false
   },
   "hive": {
-   "throttle": 5.78,
-   "tier_ceiling": 2,
-   "scheduled": 62,
-   "shed": 93,
-   "reason": "box quiet, 19% RAM free (+0.6%/min) \u2014 easing back",
-   "heartbeat": "2026-12-06T11:03:03"
+   "throttle": 8.0,
+   "tier_ceiling": 1,
+   "scheduled": 28,
+   "shed": 127,
+   "reason": "memory tight: 9.0% free",
+   "heartbeat": "2026-12-06T13:42:36"
   },
   "hive_shed_line_mb": 2447
  },
@@ -207,9 +252,9 @@
   {
    "cell": "agent_registry",
    "tier": 1,
-   "last_run": "2026-12-06T09:58:36",
+   "last_run": "2026-12-06T12:39:23",
    "ok": true,
-   "runs": 14,
+   "runs": 16,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -218,23 +263,23 @@
   {
    "cell": "anti_fuzz",
    "tier": 1,
-   "last_run": "2026-12-06T10:51:47",
+   "last_run": "2026-12-06T12:48:21",
    "ok": true,
-   "runs": 104,
+   "runs": 115,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.0,
    "retired": false
   },
   {
    "cell": "anti_fuzz_learn",
    "tier": 1,
-   "last_run": "2026-12-06T09:58:35",
+   "last_run": "2026-12-06T12:39:22",
    "ok": true,
-   "runs": 14,
+   "runs": 16,
    "fails": 0,
    "streak": 0,
-   "secs": 0.06,
+   "secs": 0.12,
    "retired": false
   },
   {
@@ -273,23 +318,23 @@
   {
    "cell": "aria_hermes_gateway",
    "tier": 1,
-   "last_run": "2026-12-06T11:02:54",
+   "last_run": "2026-12-06T13:41:32",
    "ok": true,
-   "runs": 132,
+   "runs": 149,
    "fails": 0,
    "streak": 0,
-   "secs": 0.01,
+   "secs": 0.08,
    "retired": false
   },
   {
    "cell": "aria_mining_agent",
    "tier": 1,
-   "last_run": "2026-12-06T10:57:51",
+   "last_run": "2026-12-06T13:35:54",
    "ok": true,
-   "runs": 156,
+   "runs": 177,
    "fails": 0,
    "streak": 0,
-   "secs": 0.6,
+   "secs": 0.48,
    "retired": false
   },
   {
@@ -328,20 +373,20 @@
   {
    "cell": "db_canon",
    "tier": 1,
-   "last_run": "2026-12-06T04:27:19",
+   "last_run": "2026-12-06T12:37:14",
    "ok": true,
-   "runs": 12,
+   "runs": 18,
    "fails": 0,
    "streak": 0,
-   "secs": 0.02,
+   "secs": 0.01,
    "retired": false
   },
   {
    "cell": "dep_gate",
    "tier": 1,
-   "last_run": "2026-12-06T10:38:12",
+   "last_run": "2026-12-06T13:27:56",
    "ok": true,
-   "runs": 164,
+   "runs": 186,
    "fails": 0,
    "streak": 0,
    "secs": 0.02,
@@ -361,53 +406,53 @@
   {
    "cell": "gap_finder",
    "tier": 1,
-   "last_run": "2026-12-06T06:08:57",
+   "last_run": "2026-12-06T12:53:49",
    "ok": true,
-   "runs": 31,
+   "runs": 32,
    "fails": 0,
    "streak": 0,
-   "secs": 0.02,
+   "secs": 0.15,
    "retired": false
   },
   {
    "cell": "genetic_evolver",
    "tier": 1,
-   "last_run": "2026-12-06T10:30:40",
+   "last_run": "2026-12-06T13:32:27",
    "ok": true,
-   "runs": 30,
+   "runs": 35,
    "fails": 0,
    "streak": 0,
-   "secs": 1.8,
+   "secs": 0.12,
    "retired": false
   },
   {
    "cell": "heartbeat_healer",
    "tier": 1,
-   "last_run": "2026-12-06T09:44:32",
+   "last_run": "2026-12-06T12:35:56",
    "ok": true,
-   "runs": 84,
+   "runs": 90,
    "fails": 0,
    "streak": 0,
-   "secs": 0.04,
+   "secs": 0.01,
    "retired": false
   },
   {
    "cell": "hermes_watchdog",
    "tier": 1,
-   "last_run": "2026-12-06T10:59:07",
+   "last_run": "2026-12-06T13:34:31",
    "ok": true,
-   "runs": 77,
+   "runs": 88,
    "fails": 0,
    "streak": 0,
-   "secs": 0.04,
+   "secs": 0.0,
    "retired": false
   },
   {
    "cell": "hive_install",
    "tier": 1,
-   "last_run": "2026-12-06T10:29:32",
+   "last_run": "2026-12-06T13:32:27",
    "ok": true,
-   "runs": 30,
+   "runs": 35,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -416,23 +461,23 @@
   {
    "cell": "integration_hardener",
    "tier": 1,
-   "last_run": "2026-12-06T10:57:50",
+   "last_run": "2026-12-06T13:35:52",
    "ok": true,
-   "runs": 156,
+   "runs": 177,
    "fails": 0,
    "streak": 0,
-   "secs": 10.49,
+   "secs": 6.82,
    "retired": false
   },
   {
    "cell": "local_brain",
    "tier": 1,
-   "last_run": "2026-12-06T09:38:08",
+   "last_run": "2026-12-06T13:38:55",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 15.99,
+   "secs": 54.62,
    "retired": false
   },
   {
@@ -449,67 +494,67 @@
   {
    "cell": "mem_governor",
    "tier": 1,
-   "last_run": "2026-12-06T10:59:07",
+   "last_run": "2026-12-06T13:34:30",
    "ok": true,
-   "runs": 77,
+   "runs": 88,
    "fails": 0,
    "streak": 0,
-   "secs": 0.13,
+   "secs": 0.03,
    "retired": false
   },
   {
    "cell": "never_twice_ledger",
    "tier": 1,
-   "last_run": "2026-12-06T09:58:37",
+   "last_run": "2026-12-06T12:39:25",
    "ok": true,
-   "runs": 14,
+   "runs": 16,
    "fails": 0,
    "streak": 0,
-   "secs": 0.24,
+   "secs": 0.23,
    "retired": false
   },
   {
    "cell": "nyx_queue",
    "tier": 1,
-   "last_run": "2026-12-06T10:57:51",
+   "last_run": "2026-12-06T13:35:57",
    "ok": true,
-   "runs": 159,
+   "runs": 180,
    "fails": 0,
    "streak": 0,
-   "secs": 0.33,
+   "secs": 0.76,
    "retired": false
   },
   {
    "cell": "ollama_guard",
    "tier": 1,
-   "last_run": "2026-12-06T09:58:35",
+   "last_run": "2026-12-06T12:39:16",
    "ok": true,
-   "runs": 14,
+   "runs": 16,
    "fails": 0,
    "streak": 0,
-   "secs": 0.7,
+   "secs": 0.5,
    "retired": false
   },
   {
    "cell": "path_resolver",
    "tier": 1,
-   "last_run": "2026-12-06T08:02:43",
+   "last_run": "2026-12-06T11:27:05",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 0.47,
+   "secs": 0.98,
    "retired": false
   },
   {
    "cell": "priority_arbiter",
    "tier": 1,
-   "last_run": "2026-12-06T10:52:33",
+   "last_run": "2026-12-06T13:34:30",
    "ok": true,
-   "runs": 103,
+   "runs": 117,
    "fails": 0,
    "streak": 0,
-   "secs": 4.46,
+   "secs": 2.24,
    "retired": false
   },
   {
@@ -526,67 +571,67 @@
   {
    "cell": "ram_steward",
    "tier": 1,
-   "last_run": "2026-12-06T10:51:48",
+   "last_run": "2026-12-06T13:21:08",
    "ok": true,
-   "runs": 51,
+   "runs": 58,
    "fails": 0,
    "streak": 0,
-   "secs": 0.61,
+   "secs": 0.56,
    "retired": false
   },
   {
    "cell": "rotor_health",
    "tier": 1,
-   "last_run": "2026-12-06T10:58:36",
+   "last_run": "2026-12-06T13:25:54",
    "ok": true,
-   "runs": 154,
+   "runs": 168,
    "fails": 0,
    "streak": 0,
-   "secs": 0.38,
+   "secs": 0.01,
    "retired": false
   },
   {
    "cell": "stub_guard",
    "tier": 1,
-   "last_run": "2026-12-06T10:30:40",
+   "last_run": "2026-12-06T13:32:28",
    "ok": true,
-   "runs": 30,
+   "runs": 35,
    "fails": 0,
    "streak": 0,
-   "secs": 0.31,
+   "secs": 0.19,
    "retired": false
   },
   {
    "cell": "timeguard",
    "tier": 1,
-   "last_run": "2026-12-06T10:30:40",
+   "last_run": "2026-12-06T13:32:31",
    "ok": true,
-   "runs": 30,
+   "runs": 35,
    "fails": 0,
    "streak": 0,
-   "secs": 0.12,
+   "secs": 0.17,
    "retired": false
   },
   {
    "cell": "win_state",
    "tier": 1,
-   "last_run": "2026-12-06T10:56:42",
+   "last_run": "2026-12-06T13:37:26",
    "ok": true,
-   "runs": 147,
-   "fails": 35,
+   "runs": 166,
+   "fails": 41,
    "streak": 0,
-   "secs": 1.45,
+   "secs": 0.0,
    "retired": false
   },
   {
    "cell": "agent_book",
    "tier": 2,
-   "last_run": "2026-12-06T10:47:27",
+   "last_run": "2026-12-06T13:09:04",
    "ok": true,
-   "runs": 32,
+   "runs": 36,
    "fails": 0,
    "streak": 0,
-   "secs": 0.06,
+   "secs": 0.13,
    "retired": false
   },
   {
@@ -603,12 +648,12 @@
   {
    "cell": "bdi_agent",
    "tier": 2,
-   "last_run": "2026-12-06T10:47:39",
+   "last_run": "2026-12-06T13:09:23",
    "ok": true,
-   "runs": 6,
+   "runs": 9,
    "fails": 0,
    "streak": 0,
-   "secs": 11.77,
+   "secs": 17.04,
    "retired": false
   },
   {
@@ -647,12 +692,12 @@
   {
    "cell": "conveyor",
    "tier": 2,
-   "last_run": "2026-12-06T10:59:06",
+   "last_run": "2026-12-06T13:32:27",
    "ok": true,
-   "runs": 175,
+   "runs": 188,
    "fails": 1,
    "streak": 0,
-   "secs": 0.84,
+   "secs": 0.14,
    "retired": false
   },
   {
@@ -669,12 +714,12 @@
   {
    "cell": "email_command",
    "tier": 2,
-   "last_run": "2026-12-06T10:59:06",
+   "last_run": "2026-12-06T13:32:27",
    "ok": true,
-   "runs": 110,
+   "runs": 121,
    "fails": 0,
    "streak": 0,
-   "secs": 0.18,
+   "secs": 0.0,
    "retired": false
   },
   {
@@ -691,20 +736,20 @@
   {
    "cell": "endpoint_map",
    "tier": 2,
-   "last_run": "2026-12-06T09:46:36",
+   "last_run": "2026-12-06T13:32:31",
    "ok": true,
-   "runs": 61,
+   "runs": 68,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.02,
    "retired": false
   },
   {
    "cell": "epmo_cadence",
    "tier": 2,
-   "last_run": "2026-12-06T10:47:27",
+   "last_run": "2026-12-06T13:09:05",
    "ok": true,
-   "runs": 6,
+   "runs": 9,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -713,12 +758,12 @@
   {
    "cell": "example_monitor",
    "tier": 2,
-   "last_run": "2026-12-06T10:05:58",
+   "last_run": "2026-12-06T13:10:02",
    "ok": true,
-   "runs": 16,
+   "runs": 19,
    "fails": 0,
    "streak": 0,
-   "secs": 0.0,
+   "secs": 0.01,
    "retired": false
   },
   {
@@ -735,23 +780,23 @@
   {
    "cell": "godhand_heal",
    "tier": 2,
-   "last_run": "2026-12-06T03:37:49",
+   "last_run": "2026-12-06T13:32:29",
    "ok": true,
-   "runs": 2,
+   "runs": 3,
    "fails": 0,
    "streak": 0,
-   "secs": 1.02,
+   "secs": 1.0,
    "retired": false
   },
   {
    "cell": "gui_state",
    "tier": 2,
-   "last_run": "2026-12-06T10:59:05",
+   "last_run": "2026-12-06T13:32:27",
    "ok": true,
-   "runs": 108,
+   "runs": 118,
    "fails": 0,
    "streak": 0,
-   "secs": 0.28,
+   "secs": 0.03,
    "retired": false
   },
   {
@@ -779,9 +824,9 @@
   {
    "cell": "hero_curriculum",
    "tier": 2,
-   "last_run": "2026-12-06T05:54:24",
+   "last_run": "2026-12-06T11:45:50",
    "ok": true,
-   "runs": 23,
+   "runs": 25,
    "fails": 0,
    "streak": 0,
    "secs": 0.02,
@@ -801,34 +846,34 @@
   {
    "cell": "hex_suggester",
    "tier": 2,
-   "last_run": "2026-12-06T10:05:15",
+   "last_run": "2026-12-06T13:11:11",
    "ok": true,
-   "runs": 35,
+   "runs": 37,
    "fails": 0,
    "streak": 0,
-   "secs": 0.08,
+   "secs": 0.02,
    "retired": false
   },
   {
    "cell": "jump_lists",
    "tier": 2,
-   "last_run": "2026-12-06T10:59:07",
+   "last_run": "2026-12-06T13:32:31",
    "ok": true,
-   "runs": 68,
+   "runs": 76,
    "fails": 0,
    "streak": 0,
-   "secs": 0.11,
+   "secs": 0.1,
    "retired": false
   },
   {
    "cell": "key_watch",
    "tier": 2,
-   "last_run": "2026-12-06T10:05:18",
+   "last_run": "2026-12-06T13:09:04",
    "ok": true,
-   "runs": 12,
+   "runs": 14,
    "fails": 0,
    "streak": 0,
-   "secs": 2.12,
+   "secs": 0.19,
    "retired": false
   },
   {
@@ -922,23 +967,23 @@
   {
    "cell": "nyx_feeder",
    "tier": 2,
-   "last_run": "2026-12-06T10:47:27",
+   "last_run": "2026-12-06T13:09:05",
    "ok": true,
-   "runs": 6,
+   "runs": 9,
    "fails": 0,
    "streak": 0,
-   "secs": 0.06,
+   "secs": 0.45,
    "retired": false
   },
   {
    "cell": "observe_snapshot",
    "tier": 2,
-   "last_run": "2026-12-06T10:47:27",
+   "last_run": "2026-12-06T13:11:21",
    "ok": true,
-   "runs": 76,
+   "runs": 80,
    "fails": 0,
    "streak": 0,
-   "secs": 0.02,
+   "secs": 0.01,
    "retired": false
   },
   {
@@ -977,12 +1022,12 @@
   {
    "cell": "pull_scheduler",
    "tier": 2,
-   "last_run": "2026-12-06T10:47:27",
+   "last_run": "2026-12-06T13:09:05",
    "ok": true,
-   "runs": 31,
+   "runs": 35,
    "fails": 0,
    "streak": 0,
-   "secs": 0.01,
+   "secs": 0.02,
    "retired": false
   },
   {
@@ -1021,9 +1066,9 @@
   {
    "cell": "schedule_guard",
    "tier": 2,
-   "last_run": "2026-12-06T10:05:28",
+   "last_run": "2026-12-06T13:09:04",
    "ok": true,
-   "runs": 16,
+   "runs": 19,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -1032,12 +1077,12 @@
   {
    "cell": "self_update",
    "tier": 2,
-   "last_run": "2026-12-06T10:19:02",
+   "last_run": "2026-12-06T13:18:26",
    "ok": true,
-   "runs": 38,
+   "runs": 41,
    "fails": 0,
    "streak": 0,
-   "secs": 0.02,
+   "secs": 0.03,
    "retired": false
   },
   {
@@ -1076,45 +1121,45 @@
   {
    "cell": "system_integrity",
    "tier": 2,
-   "last_run": "2026-12-06T10:05:57",
+   "last_run": "2026-12-06T13:09:40",
    "ok": true,
-   "runs": 16,
+   "runs": 19,
    "fails": 0,
    "streak": 0,
-   "secs": 27.68,
+   "secs": 13.75,
    "retired": false
   },
   {
    "cell": "task_runner",
    "tier": 2,
-   "last_run": "2026-12-06T10:59:06",
+   "last_run": "2026-12-06T13:32:27",
    "ok": true,
-   "runs": 85,
+   "runs": 92,
    "fails": 0,
    "streak": 0,
-   "secs": 0.07,
+   "secs": 0.02,
    "retired": false
   },
   {
    "cell": "toc_seeder",
    "tier": 2,
-   "last_run": "2026-12-06T09:39:54",
+   "last_run": "2026-12-06T13:09:05",
    "ok": true,
-   "runs": 2,
+   "runs": 4,
    "fails": 0,
    "streak": 0,
-   "secs": 0.05,
+   "secs": 0.01,
    "retired": false
   },
   {
    "cell": "todo_driver",
    "tier": 2,
-   "last_run": "2026-12-06T11:02:54",
+   "last_run": "2026-12-06T13:32:27",
    "ok": true,
-   "runs": 113,
+   "runs": 124,
    "fails": 0,
    "streak": 0,
-   "secs": 0.57,
+   "secs": 0.0,
    "retired": false
   },
   {
@@ -1142,34 +1187,34 @@
   {
    "cell": "aegis_piano",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:13",
+   "last_run": "2026-12-06T13:17:37",
    "ok": true,
-   "runs": 35,
+   "runs": 38,
    "fails": 0,
    "streak": 0,
-   "secs": 0.06,
+   "secs": 0.02,
    "retired": false
   },
   {
    "cell": "aegis_tools",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:02",
+   "last_run": "2026-12-06T13:18:25",
    "ok": true,
-   "runs": 51,
+   "runs": 55,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.04,
    "retired": false
   },
   {
    "cell": "agent_broker",
    "tier": 3,
-   "last_run": "2026-12-05T20:06:02",
+   "last_run": "2026-12-06T11:50:35",
    "ok": true,
-   "runs": 1,
+   "runs": 2,
    "fails": 0,
    "streak": 0,
-   "secs": 0.0,
+   "secs": 0.01,
    "retired": false
   },
   {
@@ -1186,12 +1231,12 @@
   {
    "cell": "almosts_ledger",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:34",
+   "last_run": "2026-12-06T11:51:33",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 0.45,
+   "secs": 0.41,
    "retired": false
   },
   {
@@ -1208,23 +1253,23 @@
   {
    "cell": "block_install",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:11",
+   "last_run": "2026-12-06T11:48:54",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 1.08,
+   "secs": 2.21,
    "retired": false
   },
   {
    "cell": "block_promoter",
    "tier": 3,
-   "last_run": "2026-12-06T08:06:21",
+   "last_run": "2026-12-06T13:13:20",
    "ok": true,
-   "runs": 9,
+   "runs": 11,
    "fails": 0,
    "streak": 0,
-   "secs": 1.79,
+   "secs": 4.12,
    "retired": false
   },
   {
@@ -1241,20 +1286,20 @@
   {
    "cell": "board_doctor",
    "tier": 3,
-   "last_run": "2026-12-06T08:06:27",
+   "last_run": "2026-12-06T13:17:59",
    "ok": true,
-   "runs": 9,
+   "runs": 11,
    "fails": 0,
    "streak": 0,
-   "secs": 0.04,
+   "secs": 0.08,
    "retired": false
   },
   {
    "cell": "board_doctor_drain",
    "tier": 3,
-   "last_run": "2026-12-06T08:06:29",
+   "last_run": "2026-12-06T13:17:59",
    "ok": true,
-   "runs": 9,
+   "runs": 11,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -1274,34 +1319,34 @@
   {
    "cell": "cadence_tuner",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:12",
+   "last_run": "2026-12-06T11:50:34",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 0.18,
+   "secs": 0.11,
    "retired": false
   },
   {
    "cell": "capacity_forecast",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:13",
+   "last_run": "2026-12-06T11:50:34",
    "ok": true,
-   "runs": 7,
+   "runs": 8,
    "fails": 0,
    "streak": 0,
-   "secs": 0.43,
+   "secs": 0.57,
    "retired": false
   },
   {
    "cell": "cell_doctor",
    "tier": 3,
-   "last_run": "2026-12-06T08:06:17",
+   "last_run": "2026-12-06T13:12:28",
    "ok": true,
-   "runs": 9,
+   "runs": 11,
    "fails": 0,
    "streak": 0,
-   "secs": 1.96,
+   "secs": 2.48,
    "retired": false
   },
   {
@@ -1318,20 +1363,20 @@
   {
    "cell": "cell_report",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:07",
+   "last_run": "2026-12-06T11:48:37",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 0.36,
+   "secs": 1.86,
    "retired": false
   },
   {
    "cell": "cell_tools",
    "tier": 3,
-   "last_run": "2026-12-06T08:06:15",
+   "last_run": "2026-12-06T13:12:25",
    "ok": true,
-   "runs": 9,
+   "runs": 11,
    "fails": 0,
    "streak": 0,
    "secs": 0.01,
@@ -1340,23 +1385,23 @@
   {
    "cell": "char_bot",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:02",
+   "last_run": "2026-12-06T12:29:44",
    "ok": true,
-   "runs": 37,
+   "runs": 39,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.01,
    "retired": false
   },
   {
    "cell": "char_rescue",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:01",
+   "last_run": "2026-12-06T13:11:50",
    "ok": true,
-   "runs": 48,
+   "runs": 51,
    "fails": 0,
    "streak": 0,
-   "secs": 0.33,
+   "secs": 0.02,
    "retired": false
   },
   {
@@ -1384,20 +1429,20 @@
   {
    "cell": "code_lineage",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:01",
+   "last_run": "2026-12-06T13:18:17",
    "ok": true,
-   "runs": 37,
+   "runs": 40,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.04,
    "retired": false
   },
   {
    "cell": "cold_fire",
    "tier": 3,
-   "last_run": "2026-12-06T09:01:59",
+   "last_run": "2026-12-06T13:12:25",
    "ok": true,
-   "runs": 35,
+   "runs": 37,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -1417,12 +1462,12 @@
   {
    "cell": "conversations_backup",
    "tier": 3,
-   "last_run": "2026-12-05T20:05:58",
+   "last_run": "2026-12-06T11:50:34",
    "ok": true,
-   "runs": 1,
+   "runs": 2,
    "fails": 0,
    "streak": 0,
-   "secs": 0.0,
+   "secs": 0.03,
    "retired": false
   },
   {
@@ -1461,64 +1506,64 @@
   {
    "cell": "daily_checkin",
    "tier": 3,
-   "last_run": "2026-12-06T08:59:28",
+   "last_run": "2026-12-06T11:47:24",
    "ok": true,
-   "runs": 7,
-   "fails": 0,
-   "streak": 0,
-   "secs": 69.55,
-   "retired": false
-  },
-  {
-   "cell": "db_health",
-   "tier": 3,
-   "last_run": "2026-12-06T09:04:01",
-   "ok": true,
-   "runs": 31,
-   "fails": 0,
-   "streak": 0,
-   "secs": 0.03,
-   "retired": false
-  },
-  {
-   "cell": "digest_weaver",
-   "tier": 3,
-   "last_run": "2026-12-06T08:06:29",
-   "ok": true,
-   "runs": 9,
-   "fails": 0,
-   "streak": 0,
-   "secs": 1.22,
-   "retired": false
-  },
-  {
-   "cell": "docs_feed",
-   "tier": 3,
-   "last_run": "2026-12-06T09:04:02",
-   "ok": true,
-   "runs": 67,
-   "fails": 0,
-   "streak": 0,
-   "secs": 0.03,
-   "retired": false
-  },
-  {
-   "cell": "embedding_refresh",
-   "tier": 3,
-   "last_run": "2026-12-06T08:07:00",
-   "ok": true,
-   "runs": 9,
+   "runs": 8,
    "fails": 0,
    "streak": 0,
    "secs": 0.01,
    "retired": false
   },
   {
+   "cell": "db_health",
+   "tier": 3,
+   "last_run": "2026-12-06T13:18:12",
+   "ok": true,
+   "runs": 35,
+   "fails": 0,
+   "streak": 0,
+   "secs": 1.45,
+   "retired": false
+  },
+  {
+   "cell": "digest_weaver",
+   "tier": 3,
+   "last_run": "2026-12-06T13:17:59",
+   "ok": true,
+   "runs": 11,
+   "fails": 0,
+   "streak": 0,
+   "secs": 0.0,
+   "retired": false
+  },
+  {
+   "cell": "docs_feed",
+   "tier": 3,
+   "last_run": "2026-12-06T13:18:29",
+   "ok": true,
+   "runs": 71,
+   "fails": 0,
+   "streak": 0,
+   "secs": 0.05,
+   "retired": false
+  },
+  {
+   "cell": "embedding_refresh",
+   "tier": 3,
+   "last_run": "2026-12-06T12:29:44",
+   "ok": true,
+   "runs": 10,
+   "fails": 0,
+   "streak": 0,
+   "secs": 0.0,
+   "retired": false
+  },
+  {
    "cell": "fleet_bench",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:34",
+   "last_run": "2026-12-06T11:51:33",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
    "secs": 0.01,
@@ -1527,12 +1572,12 @@
   {
    "cell": "foundry",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:06",
+   "last_run": "2026-12-06T13:12:19",
    "ok": true,
-   "runs": 19,
+   "runs": 22,
    "fails": 0,
    "streak": 0,
-   "secs": 38.1,
+   "secs": 28.45,
    "retired": false
   },
   {
@@ -1593,12 +1638,12 @@
   {
    "cell": "hero_role_trainer",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:34",
+   "last_run": "2026-12-06T13:17:59",
    "ok": true,
-   "runs": 19,
+   "runs": 22,
    "fails": 0,
    "streak": 0,
-   "secs": 0.08,
+   "secs": 0.01,
    "retired": false
   },
   {
@@ -1648,12 +1693,12 @@
   {
    "cell": "lane_sweeper",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:33",
+   "last_run": "2026-12-06T11:51:33",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 0.01,
+   "secs": 0.0,
    "retired": false
   },
   {
@@ -1670,34 +1715,34 @@
   {
    "cell": "manifest",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:02",
+   "last_run": "2026-12-06T13:18:28",
    "ok": true,
-   "runs": 58,
+   "runs": 62,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 2.08,
    "retired": false
   },
   {
    "cell": "mechanism_census",
    "tier": 3,
-   "last_run": "2026-12-06T07:03:54",
+   "last_run": "2026-12-06T12:29:44",
    "ok": true,
-   "runs": 11,
+   "runs": 13,
    "fails": 0,
    "streak": 0,
-   "secs": 0.01,
+   "secs": 0.02,
    "retired": false
   },
   {
    "cell": "micro_email",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:01",
+   "last_run": "2026-12-06T13:18:18",
    "ok": true,
-   "runs": 43,
+   "runs": 47,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.06,
    "retired": false
   },
   {
@@ -1758,9 +1803,9 @@
   {
    "cell": "ngram_rebuild_cell",
    "tier": 3,
-   "last_run": "2026-12-06T08:06:26",
+   "last_run": "2026-12-06T11:50:36",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -1769,12 +1814,12 @@
   {
    "cell": "nmct_vault",
    "tier": 3,
-   "last_run": "2026-12-06T09:01:58",
+   "last_run": "2026-12-06T12:28:47",
    "ok": true,
-   "runs": 17,
+   "runs": 19,
    "fails": 0,
    "streak": 0,
-   "secs": 0.0,
+   "secs": 0.01,
    "retired": false
   },
   {
@@ -1791,9 +1836,9 @@
   {
    "cell": "obs_capability_census",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:13",
+   "last_run": "2026-12-06T11:50:36",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -1802,12 +1847,12 @@
   {
    "cell": "obs_forensic_gateway__shutdown",
    "tier": 3,
-   "last_run": "2026-12-05T20:00:09",
+   "last_run": "2026-12-06T11:51:33",
    "ok": true,
-   "runs": 1,
+   "runs": 2,
    "fails": 0,
    "streak": 0,
-   "secs": 0.0,
+   "secs": 0.01,
    "retired": false
   },
   {
@@ -1824,9 +1869,9 @@
   {
    "cell": "obs_forensic_otg_serve__appers",
    "tier": 3,
-   "last_run": "2026-12-05T19:59:52",
+   "last_run": "2026-12-06T11:50:36",
    "ok": true,
-   "runs": 1,
+   "runs": 2,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -1835,9 +1880,9 @@
   {
    "cell": "obs_forensic_otg_serve__lished",
    "tier": 3,
-   "last_run": "2026-12-05T20:02:32",
+   "last_run": "2026-12-06T11:50:36",
    "ok": true,
-   "runs": 1,
+   "runs": 2,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -1846,9 +1891,9 @@
   {
    "cell": "obs_forensic_otg_serve__publish",
    "tier": 3,
-   "last_run": "2026-12-05T20:00:09",
+   "last_run": "2026-12-06T11:51:33",
    "ok": true,
-   "runs": 1,
+   "runs": 2,
    "fails": 0,
    "streak": 0,
    "secs": 0.0,
@@ -1857,12 +1902,12 @@
   {
    "cell": "obs_forensic_otg_serve__viper",
    "tier": 3,
-   "last_run": "2026-12-05T20:00:01",
+   "last_run": "2026-12-06T11:51:27",
    "ok": true,
-   "runs": 1,
+   "runs": 2,
    "fails": 0,
    "streak": 0,
-   "secs": 0.0,
+   "secs": 0.17,
    "retired": false
   },
   {
@@ -1890,20 +1935,20 @@
   {
    "cell": "obs_slow_cell",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:13",
+   "last_run": "2026-12-06T11:50:36",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 0.01,
+   "secs": 0.0,
    "retired": false
   },
   {
    "cell": "obs_tier1_stale",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:13",
+   "last_run": "2026-12-06T11:50:36",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
    "secs": 0.01,
@@ -1912,12 +1957,12 @@
   {
    "cell": "orchestrator",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:02",
+   "last_run": "2026-12-06T12:29:48",
    "ok": true,
-   "runs": 32,
+   "runs": 34,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.01,
    "retired": false
   },
   {
@@ -1934,12 +1979,12 @@
   {
    "cell": "parallel_census",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:09",
+   "last_run": "2026-12-06T13:12:31",
    "ok": true,
-   "runs": 22,
+   "runs": 25,
    "fails": 0,
    "streak": 0,
-   "secs": 1.89,
+   "secs": 1.22,
    "retired": false
   },
   {
@@ -1956,31 +2001,31 @@
   {
    "cell": "pedagogy",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:02",
+   "last_run": "2026-12-06T13:18:26",
    "ok": true,
-   "runs": 67,
+   "runs": 71,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.05,
    "retired": false
   },
   {
    "cell": "plan_dispatcher",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:01",
+   "last_run": "2026-12-06T13:18:13",
    "ok": true,
-   "runs": 33,
+   "runs": 37,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.19,
    "retired": false
   },
   {
    "cell": "pool_pruner",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:33",
+   "last_run": "2026-12-06T11:51:32",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
    "secs": 0.02,
@@ -1989,12 +2034,12 @@
   {
    "cell": "prediction_log",
    "tier": 3,
-   "last_run": "2026-12-06T08:06:26",
+   "last_run": "2026-12-06T11:49:02",
    "ok": true,
-   "runs": 7,
+   "runs": 8,
    "fails": 0,
    "streak": 0,
-   "secs": 4.91,
+   "secs": 4.21,
    "retired": false
   },
   {
@@ -2011,12 +2056,12 @@
   {
    "cell": "proof_fix",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:02",
+   "last_run": "2026-12-06T12:29:44",
    "ok": true,
-   "runs": 38,
+   "runs": 40,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.01,
    "retired": false
   },
   {
@@ -2033,34 +2078,34 @@
   {
    "cell": "py4qwhip_blocks_watch",
    "tier": 3,
-   "last_run": "2026-12-06T08:06:26",
+   "last_run": "2026-12-06T13:17:55",
    "ok": true,
-   "runs": 9,
+   "runs": 11,
    "fails": 0,
    "streak": 0,
-   "secs": 0.02,
+   "secs": 0.06,
    "retired": false
   },
   {
    "cell": "qmark_arena",
    "tier": 3,
-   "last_run": "2026-12-06T09:05:23",
+   "last_run": "2026-12-06T13:18:25",
    "ok": true,
-   "runs": 40,
+   "runs": 43,
    "fails": 0,
    "streak": 0,
-   "secs": 0.46,
+   "secs": 0.04,
    "retired": false
   },
   {
    "cell": "quality_report",
    "tier": 3,
-   "last_run": "2026-12-05T21:37:44",
+   "last_run": "2026-12-06T12:29:44",
    "ok": true,
-   "runs": 5,
+   "runs": 6,
    "fails": 0,
    "streak": 0,
-   "secs": 0.0,
+   "secs": 0.04,
    "retired": false
   },
   {
@@ -2088,12 +2133,12 @@
   {
    "cell": "ragnet_refresh",
    "tier": 3,
-   "last_run": "2026-12-06T08:06:26",
+   "last_run": "2026-12-06T13:17:55",
    "ok": true,
-   "runs": 9,
+   "runs": 11,
    "fails": 0,
    "streak": 0,
-   "secs": 0.0,
+   "secs": 0.06,
    "retired": false
   },
   {
@@ -2121,34 +2166,34 @@
   {
    "cell": "repo_crawler",
    "tier": 3,
-   "last_run": "2026-12-05T19:59:15",
+   "last_run": "2026-12-06T11:50:33",
    "ok": true,
-   "runs": 1,
+   "runs": 2,
    "fails": 0,
    "streak": 0,
-   "secs": 45.7,
+   "secs": 90.87,
    "retired": false
   },
   {
    "cell": "repo_curate",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:02",
+   "last_run": "2026-12-06T12:29:44",
    "ok": true,
-   "runs": 36,
+   "runs": 38,
    "fails": 0,
    "streak": 0,
-   "secs": 0.04,
+   "secs": 0.01,
    "retired": false
   },
   {
    "cell": "rotor_stats",
    "tier": 3,
-   "last_run": "2026-12-06T08:59:28",
+   "last_run": "2026-12-06T11:47:24",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 0.1,
+   "secs": 0.08,
    "retired": false
   },
   {
@@ -2165,45 +2210,45 @@
   {
    "cell": "sentinel",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:01",
+   "last_run": "2026-12-06T13:18:39",
    "ok": true,
-   "runs": 34,
+   "runs": 37,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.01,
    "retired": false
   },
   {
    "cell": "service_drill",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:33",
+   "last_run": "2026-12-06T11:51:33",
    "ok": true,
-   "runs": 7,
+   "runs": 8,
+   "fails": 0,
+   "streak": 0,
+   "secs": 0.07,
+   "retired": false
+  },
+  {
+   "cell": "skeptic_driver",
+   "tier": 3,
+   "last_run": "2026-12-06T13:18:30",
+   "ok": true,
+   "runs": 61,
    "fails": 0,
    "streak": 0,
    "secs": 0.05,
    "retired": false
   },
   {
-   "cell": "skeptic_driver",
-   "tier": 3,
-   "last_run": "2026-12-06T09:04:02",
-   "ok": true,
-   "runs": 57,
-   "fails": 0,
-   "streak": 0,
-   "secs": 0.03,
-   "retired": false
-  },
-  {
    "cell": "spec_tester",
    "tier": 3,
-   "last_run": "2026-12-06T08:06:27",
+   "last_run": "2026-12-06T13:17:57",
    "ok": true,
-   "runs": 9,
+   "runs": 11,
    "fails": 0,
    "streak": 0,
-   "secs": 1.13,
+   "secs": 1.98,
    "retired": false
   },
   {
@@ -2242,12 +2287,12 @@
   {
    "cell": "state_ledger",
    "tier": 3,
-   "last_run": "2026-12-06T07:02:00",
+   "last_run": "2026-12-06T12:28:47",
    "ok": true,
-   "runs": 13,
+   "runs": 15,
    "fails": 0,
    "streak": 0,
-   "secs": 0.05,
+   "secs": 0.01,
    "retired": false
   },
   {
@@ -2275,23 +2320,23 @@
   {
    "cell": "system_probes",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:33",
+   "last_run": "2026-12-06T11:51:25",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 19.54,
+   "secs": 49.34,
    "retired": false
   },
   {
    "cell": "task_seeder",
    "tier": 3,
-   "last_run": "2026-12-06T09:00:33",
+   "last_run": "2026-12-06T11:51:32",
    "ok": true,
-   "runs": 6,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.21,
    "retired": false
   },
   {
@@ -2319,20 +2364,20 @@
   {
    "cell": "triplet_driver",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:01",
+   "last_run": "2026-12-06T13:12:37",
    "ok": true,
-   "runs": 21,
+   "runs": 24,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.01,
    "retired": false
   },
   {
    "cell": "verify_hive",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:01",
+   "last_run": "2026-12-06T13:18:18",
    "ok": true,
-   "runs": 38,
+   "runs": 41,
    "fails": 0,
    "streak": 0,
    "secs": 0.03,
@@ -2352,12 +2397,12 @@
   {
    "cell": "viper_sync",
    "tier": 3,
-   "last_run": "2026-12-06T09:04:02",
+   "last_run": "2026-12-06T12:29:44",
    "ok": true,
-   "runs": 36,
+   "runs": 38,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.08,
    "retired": false
   },
   {
@@ -2374,32 +2419,32 @@
  ],
  "todos": {
   "parked": 13,
-  "done": 1252,
+  "done": 1254,
   "open": 652,
   "proven": 11
  },
  "ledger": {
   "open_todos": 652,
   "parked": 13,
-  "typical_call_s": 43.5,
-  "projected_busy_h_single_lane": 7.88,
+  "typical_call_s": 42.4,
+  "projected_busy_h_single_lane": 7.68,
   "pressure": "high",
-  "free_mb": 3580,
+  "free_mb": 1204,
   "reading": "open to-dos x typical measured call time on the one-mic lane; the quorum defers heavy calls while RAM is short"
  },
  "activity": {
-  "chat_turns_24h": 1151,
+  "chat_turns_24h": 1129,
   "chat_turns_1h": 0,
-  "tool_calls_24h": 2714,
-  "agent_events_24h": 21,
+  "tool_calls_24h": 2462,
+  "agent_events_24h": 36,
   "mining_daemon_rows_total": 6795,
   "mining_daemon_rows_last_modified": "2026-12-06T03:16:43"
  },
  "directions": [
-  "Hebbian timeouts quorum is gated off: under-sized 16% of the last 50 (limit 2%)",
-  "Hero batch last launched 2026-12-06T07:02:32; next possible after the 3 h cooldown when free RAM >= 2450 MB twice.",
+  "Hebbian timeouts quorum is gated off: under-sized 6% of the last 50 (limit 2%)",
+  "Hero batch last launched 2026-12-06T11:03:03; next possible after the 3 h cooldown when free RAM >= 2450 MB twice.",
   "Mic quorum is shadow-only: judge it on agreement rate and tier-3 waits, then flip config\\mic_quorum.json.",
   "Hive self-reset is detect-only until config\\hive_selfreset.json has live=true.",
-  "Work pressure is high (7.9 projected busy hours on the single mic lane)."
+  "Work pressure is high (7.7 projected busy hours on the single mic lane)."
  ]
 }
