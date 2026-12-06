@@ -1,0 +1,376 @@
+{
+ "version": 1,
+ "flows": {
+  "mic_grant": {
+   "title": "Who gets the mic",
+   "summary": "One model speaks at a time. Today's tier rule grants; the quorum scores the same grant in shadow.",
+   "nodes": [
+    {
+     "id": "ask",
+     "label": "model call asks for the mic",
+     "kind": "start",
+     "col": 0,
+     "row": 1,
+     "detail": "model_lock.mic_acquire(model, tier, reason). Re-entrant per thread: a turn that already holds the mic gets it back at once."
+    },
+    {
+     "id": "tier1",
+     "label": "tier 1 = a person?",
+     "kind": "gate",
+     "col": 1,
+     "row": 1,
+     "detail": "Hard veto: the user's own turn is never reordered by any score."
+    },
+    {
+     "id": "rank",
+     "label": "tier rule: tier, warm model, arrival",
+     "kind": "vote",
+     "col": 2,
+     "row": 0,
+     "detail": "_rank() in model_lock. This still decides every real grant."
+    },
+    {
+     "id": "quorum",
+     "label": "quorum: importance + load + affinity",
+     "kind": "vote",
+     "col": 2,
+     "row": 2,
+     "detail": "mic_quorum.choose(). Three deterministic legs, weights 3 / 1 / 1.5, aging boost so nothing starves. SHADOW: it only logs."
+    },
+    {
+     "id": "grant",
+     "label": "grant the mic",
+     "kind": "action",
+     "col": 3,
+     "row": 1,
+     "detail": "Holder written to the mic state file; a different model displaces the last one lazily."
+    },
+    {
+     "id": "log",
+     "label": "log agree / disagree",
+     "kind": "store",
+     "col": 4,
+     "row": 2,
+     "detail": "databases/aegis/mic_quorum_shadow.jsonl. Judge the quorum on agreement and tier-3 waits before flipping config/mic_quorum.json."
+    }
+   ],
+   "edges": [
+    {
+     "from": "ask",
+     "to": "tier1"
+    },
+    {
+     "from": "tier1",
+     "to": "rank",
+     "label": "no"
+    },
+    {
+     "from": "tier1",
+     "to": "quorum",
+     "label": "no (shadow)"
+    },
+    {
+     "from": "tier1",
+     "to": "grant",
+     "label": "yes: first"
+    },
+    {
+     "from": "rank",
+     "to": "grant"
+    },
+    {
+     "from": "quorum",
+     "to": "log"
+    }
+   ]
+  },
+  "hebbian_decision": {
+   "title": "How a setting is decided (Hebbian quorum)",
+   "summary": "Voters propose, weights learn from measurement, and the answer is applied only when earned.",
+   "nodes": [
+    {
+     "id": "call",
+     "label": "a model call is about to run",
+     "kind": "start",
+     "col": 0,
+     "row": 1,
+     "detail": "apply_ctx and recommend_timeout are asked for this task."
+    },
+    {
+     "id": "vote",
+     "label": "voters propose a window / timeout",
+     "kind": "vote",
+     "col": 1,
+     "row": 1,
+     "detail": "chars/4, words x1.3, task history, predicted output, generous. Each votes a bucket."
+    },
+    {
+     "id": "weigh",
+     "label": "weighted percentile of the votes",
+     "kind": "vote",
+     "col": 2,
+     "row": 1,
+     "detail": "Weights are Hebbian: right +0.10, too small x0.7, too large -0.04 per bucket, 0.2% drift to neutral."
+    },
+    {
+     "id": "heal",
+     "label": "self-heal floor",
+     "kind": "gate",
+     "col": 3,
+     "row": 0,
+     "detail": "A task that was just under-sized keeps its measured need as a floor for 20 calls."
+    },
+    {
+     "id": "earned",
+     "label": "earned? n>=30 and under-sized <=2%",
+     "kind": "gate",
+     "col": 3,
+     "row": 2,
+     "detail": "Otherwise shadow: report the answer, keep the old rule."
+    },
+    {
+     "id": "apply",
+     "label": "apply (never above the cap)",
+     "kind": "action",
+     "col": 4,
+     "row": 1,
+     "detail": "Only lowers windows; never overrides a caller's explicit num_ctx."
+    },
+    {
+     "id": "observe",
+     "label": "observe what it really used",
+     "kind": "store",
+     "col": 5,
+     "row": 1,
+     "detail": "observe() scores the verdict, updates weights, arms the heal, and writes the state with a rolling backup."
+    }
+   ],
+   "edges": [
+    {
+     "from": "call",
+     "to": "vote"
+    },
+    {
+     "from": "vote",
+     "to": "weigh"
+    },
+    {
+     "from": "weigh",
+     "to": "heal"
+    },
+    {
+     "from": "weigh",
+     "to": "earned"
+    },
+    {
+     "from": "heal",
+     "to": "apply"
+    },
+    {
+     "from": "earned",
+     "to": "apply",
+     "label": "yes"
+    },
+    {
+     "from": "apply",
+     "to": "observe"
+    }
+   ]
+  },
+  "hero_gate": {
+   "title": "Hero training batch gate",
+   "summary": "Detached launch only when RAM is really free, one batch per cooldown.",
+   "nodes": [
+    {
+     "id": "tick",
+     "label": "task tick (5 min)",
+     "kind": "start",
+     "col": 0,
+     "row": 1,
+     "detail": "Viper-HeroRamGate. No resident loop."
+    },
+    {
+     "id": "lock",
+     "label": "lock pid alive or in cooldown?",
+     "kind": "stop",
+     "col": 1,
+     "row": 0,
+     "detail": "locks/hero_train.lock holds the hero pid; a 3 hour cooldown stops a relaunch loop."
+    },
+    {
+     "id": "ram",
+     "label": "free >= 2450 MB twice, 5 s apart",
+     "kind": "gate",
+     "col": 1,
+     "row": 2,
+     "detail": "Aligned with the hive's 15% unlatch; leaves room over the 700 MB memguard floor for the ~1.6 GB bf16c peak."
+    },
+    {
+     "id": "trim",
+     "label": "trim an idle model's pages",
+     "kind": "action",
+     "col": 2,
+     "row": 2,
+     "detail": "EmptyWorkingSet on an idle llama-server (zero connections). No kill; clean pages fault back from disk."
+    },
+    {
+     "id": "launch",
+     "label": "launch detached (WMI)",
+     "kind": "action",
+     "col": 3,
+     "row": 1,
+     "detail": "Outside the task's job object, so the scheduler's limit cannot end it."
+    },
+    {
+     "id": "judge",
+     "label": "hero judges its own adapter",
+     "kind": "gate",
+     "col": 4,
+     "row": 1,
+     "detail": "Promotion is refused when the loss slope is worse than +0.002; the old adapter stays."
+    }
+   ],
+   "edges": [
+    {
+     "from": "tick",
+     "to": "lock"
+    },
+    {
+     "from": "tick",
+     "to": "ram"
+    },
+    {
+     "from": "ram",
+     "to": "trim",
+     "label": "short"
+    },
+    {
+     "from": "ram",
+     "to": "launch",
+     "label": "enough"
+    },
+    {
+     "from": "trim",
+     "to": "launch"
+    },
+    {
+     "from": "launch",
+     "to": "judge"
+    }
+   ]
+  },
+  "book_pipeline": {
+   "title": "How this book updates itself",
+   "summary": "Everything local: models propose, deterministic code disposes, the page only renders validated data.",
+   "nodes": [
+    {
+     "id": "state",
+     "label": "box state files",
+     "kind": "store",
+     "col": 0,
+     "row": 1,
+     "detail": "Hebbian state, mic shadow log, gates, hive heartbeat, telemetry.db, contract board."
+    },
+    {
+     "id": "gen",
+     "label": "generate.py",
+     "kind": "action",
+     "col": 1,
+     "row": 0,
+     "detail": "Reads state read-only, writes docs/quorum-data.json."
+    },
+    {
+     "id": "miner",
+     "label": "book_miner (mining pair)",
+     "kind": "vote",
+     "col": 1,
+     "row": 2,
+     "detail": "A local proposer and critic write short notes from the facts. Runs through the mic at tier 3, so it waits for the house."
+    },
+    {
+     "id": "inbox",
+     "label": "inbox/ proposals",
+     "kind": "store",
+     "col": 2,
+     "row": 2,
+     "detail": "Models, bots or Chris drop JSON proposals here: a note for a tag, or a whole flow."
+    },
+    {
+     "id": "scribe",
+     "label": "scribe: validate, scrub, apply",
+     "kind": "gate",
+     "col": 3,
+     "row": 1,
+     "detail": "Schema, size and character limits, the grounding check (every number in a note must be in its facts), and a secret scrub. Rejected proposals are kept with the reason."
+    },
+    {
+     "id": "content",
+     "label": "docs/content.json",
+     "kind": "store",
+     "col": 4,
+     "row": 1,
+     "detail": "Flows and notes by tag. The page escapes every string it renders."
+    },
+    {
+     "id": "pub",
+     "label": "commit + push (local task)",
+     "kind": "action",
+     "col": 5,
+     "row": 1,
+     "detail": "Only docs/, only when something changed, only this repo. No GitHub Actions."
+    }
+   ],
+   "edges": [
+    {
+     "from": "state",
+     "to": "gen"
+    },
+    {
+     "from": "state",
+     "to": "miner"
+    },
+    {
+     "from": "miner",
+     "to": "inbox"
+    },
+    {
+     "from": "inbox",
+     "to": "scribe"
+    },
+    {
+     "from": "gen",
+     "to": "scribe"
+    },
+    {
+     "from": "scribe",
+     "to": "content"
+    },
+    {
+     "from": "content",
+     "to": "pub"
+    }
+   ]
+  }
+ },
+ "notes": {
+  "c2": [
+   {
+    "author": "seed",
+    "text": "Weights move after every observation, so this table is a snapshot of what the hive has learned about itself, not a setting."
+   }
+  ],
+  "c3": [
+   {
+    "author": "seed",
+    "text": "Shadow means no grant changes. Disagreements are the data that decides whether the quorum ever goes live."
+   }
+  ],
+  "c4": [
+   {
+    "author": "seed",
+    "text": "A shut gate is not a fault. Most of them are RAM floors doing their job on a 16 GB box."
+   }
+  ]
+ },
+ "removed": []
+}

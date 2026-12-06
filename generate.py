@@ -134,6 +134,28 @@ def directions(g, led, heb, ms):
     return out
 
 
+def activity():
+    """Counts only (no text): local chats and mining/arena runs in the last 24 h and last hour. Chat CONTENT is private and never read."""
+    out = {}
+    cut24, cut1 = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(time.time() - 86400)), time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(time.time() - 3600))
+    try:
+        c = sqlite3.connect("file:" + os.path.join(V, "databases", "telemetry", "telemetry.db").replace("\\", "/") + "?mode=ro", uri=True)
+        out["chat_turns_24h"] = c.execute("select count(*) from chat_history where ts >= ?", (cut24,)).fetchone()[0]
+        out["chat_turns_1h"] = c.execute("select count(*) from chat_history where ts >= ?", (cut1,)).fetchone()[0]
+        out["tool_calls_24h"] = c.execute("select count(*) from tool_tape where ts >= ?", (cut24,)).fetchone()[0]
+        out["agent_events_24h"] = c.execute("select count(*) from agent_events where timestamp >= ?", (cut24,)).fetchone()[0]
+    except Exception as e:
+        out["error"] = type(e).__name__
+    for name, rel in (("arena_rows", r"databases\miningrena.jsonl"), ("mining_daemon_rows", r"databases\mining\daemon.jsonl")):
+        p = os.path.join(V, rel)
+        try:
+            out[name + "_total"] = sum(1 for _ in open(p, encoding="utf-8", errors="replace"))
+            out[name + "_last_modified"] = time.strftime("%Y-%m-%dT%H:%M:%S", time.localtime(os.path.getmtime(p)))
+        except Exception:
+            pass
+    return out
+
+
 def main():
     free = free_mb()
     heb, td, g = hebbian(), todos(), None
@@ -141,7 +163,7 @@ def main():
     led = ledger(heb, td, free)
     ms = mic_shadow()
     data = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S"), "free_mb": free[0], "total_mb": free[1], "hebbian": heb, "mic_shadow": ms,
-            "gates": g, "cells": cells(), "todos": td, "ledger": led, "directions": directions(g, led, heb, ms)}
+            "gates": g, "cells": cells(), "todos": td, "ledger": led, "activity": activity(), "directions": directions(g, led, heb, ms)}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     tmp = OUT + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
