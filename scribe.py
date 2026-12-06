@@ -177,10 +177,34 @@ def publish():
     return r.returncode
 
 
+LOCK = os.path.join(HERE, "scribe.lock")
+
+
+def _already_running():
+    """One scribe at a time (12-06: the scheduler's limit ends the console, not its children, so runs piled up under RAM pressure).
+    A lock whose pid is dead or older than 15 min is stale. Overwrites only its own lock file."""
+    try:
+        import psutil
+        d = json.load(open(LOCK, encoding="utf-8"))
+        if psutil.pid_exists(d["pid"]) and time.time() - d["ts"] < 900 and d["pid"] != os.getpid():
+            return True
+    except Exception:
+        pass
+    with open(LOCK, "w", encoding="utf-8") as f:
+        json.dump({"pid": os.getpid(), "ts": time.time()}, f)
+    return False
+
+
 def main():
+    if _already_running():
+        print("scribe: another run is in progress; skipping")
+        return 0
     done, rej = apply_inbox()
     for script in ("generate.py", "editions.py"):
-        subprocess.run([sys.executable, os.path.join(HERE, script)], capture_output=True, creationflags=0x08000000)
+        try:
+            subprocess.run([sys.executable, os.path.join(HERE, script)], capture_output=True, creationflags=0x08000000, timeout=240)
+        except subprocess.TimeoutExpired:
+            print("scribe: %s exceeded 240 s and was abandoned (the run continues with the previous data)" % script)
     print("scribe: applied %d, rejected %d" % (done, rej))
     return publish() if "--publish" in sys.argv else 0
 

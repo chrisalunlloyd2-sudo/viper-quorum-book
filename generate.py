@@ -142,8 +142,8 @@ def activity():
         c = sqlite3.connect("file:" + os.path.join(V, "databases", "telemetry", "telemetry.db").replace("\\", "/") + "?mode=ro", uri=True)
         out["chat_turns_24h"] = c.execute("select count(*) from chat_history where ts >= ?", (cut24,)).fetchone()[0]
         out["chat_turns_1h"] = c.execute("select count(*) from chat_history where ts >= ?", (cut1,)).fetchone()[0]
-        out["tool_calls_24h"] = c.execute("select count(*) from tool_tape where ts >= ?", (cut24,)).fetchone()[0]
-        out["agent_events_24h"] = c.execute("select count(*) from agent_events where timestamp >= ?", (cut24,)).fetchone()[0]
+        out["tool_calls_24h"] = c.execute("select count(*) from tool_tape where id > (select max(id) - 30000 from tool_tape) and ts >= ?", (cut24,)).fetchone()[0]
+        out["agent_events_24h"] = c.execute("select count(*) from agent_events where id > (select max(id) - 30000 from agent_events) and timestamp >= ?", (cut24.replace("T", " "),)).fetchone()[0]
     except Exception as e:
         out["error"] = type(e).__name__
     for name, rel in (("arena_rows", r"databases\miningrena.jsonl"), ("mining_daemon_rows", r"databases\mining\daemon.jsonl")):

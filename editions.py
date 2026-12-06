@@ -97,16 +97,26 @@ def ed_tasks():
 
 
 # ---------------------------------------------------------------- 2. github
+def _prs(repo):
+    rc, out = _run(["gh", "pr", "list", "--repo", repo, "--state", "all", "--limit", "5", "--json", "number,title,state,updatedAt"], 25)
+    try:
+        return repo, (json.loads(out) if rc == 0 else None)
+    except Exception:
+        return repo, None
+
+
 def ed_github():
+    from concurrent.futures import ThreadPoolExecutor
     blocks, rows, openprs = [], [], 0
-    for repo, _ in REPOS:
-        rc, out = _run(["gh", "pr", "list", "--repo", repo, "--state", "all", "--limit", "5", "--json", "number,title,state,updatedAt"], 25)
-        try:
-            for p in json.loads(out) if rc == 0 else []:
-                openprs += p["state"] == "OPEN"
-                rows.append([repo.split("/")[1], "#%s" % p["number"], p["state"], p["title"][:70], p["updatedAt"][:16]])
-        except Exception:
+    with ThreadPoolExecutor(max_workers=4) as ex:                       # the four gh calls are network-bound: run them together
+        results = list(ex.map(_prs, [r for r, _ in REPOS])) if REPOS else []
+    for repo, prs in results:
+        if prs is None:
             rows.append([repo.split("/")[1], "-", "unreadable", "gh did not answer", ""])
+            continue
+        for p in prs:
+            openprs += p["state"] == "OPEN"
+            rows.append([repo.split("/")[1], "#%s" % p["number"], p["state"], p["title"][:70], p["updatedAt"][:16]])
     brows = []
     for repo, br in (("viper-scripts", "backup-2026-12-04"),):
         rc, out = _run(["git", "-C", os.path.join(V, "scripts"), "rev-list", "--left-right", "--count", "HEAD...origin/" + br], 20)
