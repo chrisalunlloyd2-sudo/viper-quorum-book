@@ -195,16 +195,30 @@ def _already_running():
     return False
 
 
+def _step(path, limit_s):
+    """Run one of the book's OWN scripts. Past `limit_s` end it and the children IT started: subprocess.run's timeout leaves grandchildren
+    holding the pipes, which is how runs piled up on 12-06."""
+    import psutil
+    p = subprocess.Popen([sys.executable, path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL, creationflags=0x08000000)
+    try:
+        p.wait(limit_s)
+    except subprocess.TimeoutExpired:
+        try:
+            for c in psutil.Process(p.pid).children(recursive=True):
+                c.terminate()
+        except Exception:
+            pass
+        p.terminate()
+        print("scribe: %s exceeded %d s and was ended with its children; the run continues with the previous data" % (os.path.basename(path), limit_s))
+
+
 def main():
     if _already_running():
         print("scribe: another run is in progress; skipping")
         return 0
     done, rej = apply_inbox()
     for script in ("generate.py", "editions.py"):
-        try:
-            subprocess.run([sys.executable, os.path.join(HERE, script)], capture_output=True, creationflags=0x08000000, timeout=240)
-        except subprocess.TimeoutExpired:
-            print("scribe: %s exceeded 240 s and was abandoned (the run continues with the previous data)" % script)
+        _step(os.path.join(HERE, script), 240)
     print("scribe: applied %d, rejected %d" % (done, rej))
     return publish() if "--publish" in sys.argv else 0
 
