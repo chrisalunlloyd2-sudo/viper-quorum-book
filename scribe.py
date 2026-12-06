@@ -157,7 +157,11 @@ def git(*a):
 
 
 def publish():
-    bad = _scrub(open(CONTENT, encoding="utf-8").read() + open(os.path.join(DOCS, "quorum-data.json"), encoding="utf-8").read())
+    blob = open(CONTENT, encoding="utf-8").read() + open(os.path.join(DOCS, "quorum-data.json"), encoding="utf-8").read()
+    edir = os.path.join(DOCS, "editions")
+    for n in sorted(os.listdir(edir)) if os.path.isdir(edir) else []:
+        blob += open(os.path.join(edir, n), encoding="utf-8").read()
+    bad = _scrub(blob)
     if bad:
         print("PUBLISH BLOCKED by scrub:", bad[:3])
         return 1
@@ -168,14 +172,15 @@ def publish():
     if not git("status", "--porcelain", "docs").stdout.strip():
         return 0
     git("-c", "user.name=viper", "-c", "user.email=viper@localhost", "commit", "-q", "-m", "book: live update " + time.strftime("%Y-%m-%dT%H:%M"))
-    r = git("push", "origin", "HEAD:main")
+    r = git("push", "origin", "HEAD:refs/heads/live")
     print("pushed" if r.returncode == 0 else "push failed: " + r.stderr[-200:])
     return r.returncode
 
 
 def main():
     done, rej = apply_inbox()
-    subprocess.run([sys.executable, os.path.join(HERE, "generate.py")], capture_output=True, creationflags=0x08000000)
+    for script in ("generate.py", "editions.py"):
+        subprocess.run([sys.executable, os.path.join(HERE, script)], capture_output=True, creationflags=0x08000000)
     print("scribe: applied %d, rejected %d" % (done, rej))
     return publish() if "--publish" in sys.argv else 0
 

@@ -25,6 +25,16 @@ def facts_pool():
     out.append(("c6", "%s open to-dos, typical call %s s, projected busy %s h, pressure %s" % (L.get("open_todos"), L.get("typical_call_s"), L.get("projected_busy_h_single_lane"), L.get("pressure"))))
     g = d.get("gates", {})
     out.append(("c4", "free RAM %s MB; hero gate %s MB; restart gate %s MB; hive tier ceiling %s" % (d.get("free_mb"), g.get("hero_ramgate", {}).get("gate_mb"), g.get("restart_queue", {}).get("gate_mb"), g.get("hive", {}).get("tier_ceiling"))))
+    ed = os.path.join(HERE, "docs", "editions")                      # diversify: one fact line per edition, each filed under that edition's tag
+    for eid in ("tasks", "github", "hero", "mining", "ram", "runs"):
+        try:
+            with open(os.path.join(ed, eid + ".json"), encoding="utf-8") as f:
+                e = json.load(f)
+            st = "; ".join("%s %s" % (b["label"], b["value"]) for b in e["blocks"] if b["type"] == "stat")
+            if st:
+                out.append((eid, "%s edition: %s" % (e["title"], st)))
+        except Exception:
+            continue
     return out
 
 
