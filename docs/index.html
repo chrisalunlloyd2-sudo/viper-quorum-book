@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Quorum Textbook (Live)</title>
+<style>
+  :root{
+    --bg:#0b0e13; --panel:#151a21; --panel2:#1c232d; --ink:#ffffff; --ink2:#d7dee8;
+    --line:#f2f5f8; --accent:#ffb000; --accent2:#57d7ff; --good:#5dff8f; --bad:#ff6b6b;
+    --mono:"Courier New",Courier,monospace;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:Verdana,Geneva,sans-serif;font-size:18px;line-height:1.65;margin:0}
+  main{max-width:920px;margin:0 auto;padding:24px 18px 80px}
+  h1{font-size:32px;line-height:1.25;border:3px solid var(--line);background:var(--panel);padding:20px;margin:0 0 10px}
+  h2{font-size:26px;border:3px solid var(--line);background:var(--panel2);padding:14px 16px;margin:44px 0 14px}
+  h3{font-size:20px;color:var(--accent);margin:24px 0 8px}
+  p{margin:10px 0}
+  .sub{color:var(--ink2);font-size:16px}
+  .panel{border:3px solid var(--line);background:var(--panel);padding:14px 18px;margin:14px 0}
+  .stop{border:3px solid var(--bad);background:#2a0d0d;padding:12px 16px;margin:10px 0}
+  .go{border:3px solid var(--good);background:#0b2214;padding:12px 16px;margin:10px 0}
+  .dir{border:3px solid var(--accent);background:#241c05;padding:12px 16px;margin:10px 0}
+  code{font-family:var(--mono);background:#000;color:var(--accent2);padding:1px 5px;font-size:16px}
+  pre{font-family:var(--mono);background:#000;border:2px solid var(--line);padding:12px;overflow-x:auto;font-size:14px;white-space:pre-wrap}
+  table{border-collapse:collapse;width:100%;margin:12px 0;background:var(--panel)}
+  th,td{border:2px solid var(--line);padding:7px 10px;text-align:left;font-size:15px;vertical-align:top}
+  th{background:var(--panel2);color:var(--accent);cursor:pointer}
+  td.f{font-family:var(--mono);color:var(--accent2)}
+  nav.toc{border:3px solid var(--line);background:var(--panel);padding:12px 18px}
+  nav.toc a{display:block;color:var(--accent2);padding:6px 4px;text-decoration:none;border-bottom:2px solid #39424e}
+  nav.toc a:last-child{border-bottom:none}
+  select,input{font-size:17px;padding:8px;background:#000;color:var(--ink);border:2px solid var(--line)}
+  input[type=range]{width:100%;padding:0}
+  label{display:block;margin:10px 0 4px;font-weight:bold}
+  .ok{color:var(--good);font-weight:bold} .no{color:var(--bad);font-weight:bold}
+  .bar{height:18px;background:#000;border:2px solid var(--line)} .bar i{display:block;height:100%;background:var(--accent)}
+  #stamp{position:sticky;top:0;background:var(--panel);border-bottom:3px solid var(--accent);padding:6px 18px;font-size:15px;z-index:5}
+  @media (max-width:600px){body{font-size:16px} h1{font-size:25px}}
+</style>
+</head>
+<body>
+<div id="stamp">loading live data…</div>
+<main>
+<h1>The Quorum Textbook<br><span class="sub">Live decisions, stops, directions and cells of the Viper hive. No model is in charge: these are deterministic gates, weighed by measurement. This page re-reads its data every 60 seconds.</span></h1>
+
+<nav class="toc">
+  <a href="#c1">1 — What a quorum is here</a>
+  <a href="#c2">2 — Live decisions (Hebbian settings)</a>
+  <a href="#c3">3 — The mic: who speaks next</a>
+  <a href="#c4">4 — Stops: every gate, open or shut</a>
+  <a href="#c5">5 — Directions: what happens next</a>
+  <a href="#c6">6 — To-dos weighed against projected loads</a>
+  <a href="#c7">7 — The cells</a>
+  <a href="#c8">8 — Try it: RAM what-if and mic sandbox</a>
+</nav>
+
+<h2 id="c1">Chapter 1 — What a quorum is here</h2>
+<div class="panel">
+<p>A <b>quorum</b> is several cheap, deterministic voters that each propose an answer. Their votes are combined by <b>weights</b>. The weights are not set by hand: they are <b>Hebbian</b>. A voter that proposed the right answer is strengthened (+0.10), one that proposed too small is cut hard (×0.7), one too large gently (−0.04 per bucket), and everything drifts back toward neutral (0.2% per observation), so stale lessons fade.</p>
+<p><b>Earned, not assumed.</b> A quorum only changes a real setting when it has seen at least 30 observations and was under-sized in at most 2% of its last 50. Until then it runs in <i>shadow</i>: it reports what it would do and the old rule applies.</p>
+<p><b>Self-heal.</b> When a task is under-sized, it keeps its measured need as a floor for the next 20 calls. The 2% limit is never loosened.</p>
+<p><b>Hard vetoes.</b> A person's own turn (tier 1) is never reordered. RAM floors are never traded away.</p>
+</div>
+
+<h2 id="c2">Chapter 2 — Live decisions (Hebbian settings)</h2>
+<div id="heb"></div>
+
+<h2 id="c3">Chapter 3 — The mic: who speaks next</h2>
+<div class="panel">
+<p>One model speaks at a time. Today the grant order is tier, then warm-model affinity, then arrival. The <b>mic quorum</b> runs beside it in <i>shadow</i> and scores every contested grant on three legs: <b>importance</b> (tier), <b>projected load</b> (measured seconds, penalised when RAM is short) and <b>affinity</b> (warm model + waiting time, so nothing starves). A person's turn is a hard veto.</p>
+</div>
+<div id="mic"></div>
+
+<h2 id="c4">Chapter 4 — Stops: every gate, open or shut</h2>
+<div id="gates"></div>
+
+<h2 id="c5">Chapter 5 — Directions: what happens next</h2>
+<div id="dirs"></div>
+
+<h2 id="c6">Chapter 6 — To-dos weighed against projected loads</h2>
+<div id="ledger"></div>
+
+<h2 id="c7">Chapter 7 — The cells</h2>
+<div class="panel">
+<label for="cf">Filter by name or tier</label><input id="cf" placeholder="e.g. hero, 2, fail" style="width:100%">
+<label><input type="checkbox" id="cbad"> only cells that are failing</label>
+</div>
+<div id="cells"></div>
+
+<h2 id="c8">Chapter 8 — Try it</h2>
+<div class="panel">
+<h3>RAM what-if</h3>
+<label for="ram">Free RAM: <span id="ramv"></span> MB</label>
+<input type="range" id="ram" min="300" max="6000" step="50" value="1500">
+<div id="ramout"></div>
+</div>
+<div class="panel">
+<h3>Mic sandbox: two waiters, one mic</h3>
+<table><tr><th></th><th>Waiter A</th><th>Waiter B</th></tr>
+<tr><td>Tier</td><td><select id="ta"><option>1</option><option>2</option><option selected>3</option></select></td><td><select id="tb"><option>1</option><option>2</option><option selected>3</option></select></td></tr>
+<tr><td>Projected call (s)</td><td><input id="sa" type="number" value="200" min="1" style="width:100px"></td><td><input id="sb" type="number" value="5" min="1" style="width:100px"></td></tr>
+<tr><td>Already waiting (s)</td><td><input id="wa" type="number" value="0" min="0" style="width:100px"></td><td><input id="wb" type="number" value="0" min="0" style="width:100px"></td></tr>
+<tr><td>Model is warm</td><td><input id="ma" type="checkbox"></td><td><input id="mb" type="checkbox"></td></tr></table>
+<div id="mout"></div>
+</div>
+
+<p class="sub">Source of truth: the box's own state files, read-only. Generated by <code>generate.py</code> every 10 minutes; regenerated data lands in <code>quorum-data.json</code> next to this page.</p>
+</main>
+<script>
+"use strict";
+var D=null;
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function pct(x){return x==null?"–":(x*100).toFixed(1)+"%"}
+function box(cls,html){return '<div class="'+cls+'">'+html+'</div>'}
+
+function render(){
+  var d=D, s=d.hebbian.status||{};
+  $("stamp").textContent="live · generated "+d.generated+" · free RAM "+d.free_mb+" of "+d.total_mb+" MB · refreshes every 60 s";
+  var h="";
+  ["context","timeouts"].forEach(function(k){
+    var x=s[k]; if(!x) return;
+    h+=box(x.may_apply?"go":"stop","<b>"+k+" quorum — "+(x.may_apply?"EARNED, applying":"GATED, shadow only")+"</b><br>"+esc(x.why)+
+      "<br>observations "+x.n+" · under-sized "+pct(x.under_rate)+" (limit 2.0%)"+
+      "<div class='bar'><i style='width:"+Math.min(100,x.under_rate/0.02*50)+"%'></i></div><span class='sub'>bar: half full = at the limit</span>"+
+      "<br>weights: "+Object.keys(x.weights).map(function(w){return "<code>"+esc(w)+" "+x.weights[w]+"</code>"}).join(" ")+
+      (x.healing&&Object.keys(x.healing).length?"<br>self-healing now: "+Object.keys(x.healing).map(function(t){return "<code>"+esc(t)+" floor "+x.healing[t].floor+", "+x.healing[t].left+" calls left</code>"}).join(" "):""));
+  });
+  var pr=d.hebbian.projected||{}, rows=Object.keys(pr).map(function(t){return "<tr><td class=f>"+esc(t)+"</td><td>"+pr[t].p80_s+"</td><td>"+pr[t].max_s+"</td><td>"+pr[t].n+"</td></tr>"}).join("");
+  h+="<h3>Projected load per task (measured seconds)</h3><table><tr><th>task</th><th>80th pct s</th><th>max s</th><th>samples</th></tr>"+rows+"</table>";
+  $("heb").innerHTML=h;
+
+  var m=d.mic_shadow, mh="";
+  if(!m.decisions) mh=box("dir","No contested grants logged yet. "+esc(m.note||""));
+  else{
+    mh=box("panel","<b>"+m.decisions+"</b> contested grants compared · quorum agreed with the tier rule in <b>"+pct(m.agree)+"</b>");
+    if(m.recent_disagreements.length) mh+="<h3>Where it would have chosen differently</h3><table><tr><th>when</th><th>granted</th><th>quorum</th><th>free MB</th></tr>"+
+      m.recent_disagreements.map(function(r){return "<tr><td>"+esc(r.ts)+"</td><td class=f>"+esc(r.granted)+" (t"+esc(r.granted_tier)+")</td><td class=f>"+esc(r.quorum)+"</td><td>"+esc(r.free_mb)+"</td></tr>"}).join("")+"</table>";
+  }
+  $("mic").innerHTML=mh;
+
+  var g=d.gates, gh="";
+  function gate(ok,title,body){return box(ok?"go":"stop","<b>"+(ok?"OPEN · ":"SHUT · ")+title+"</b><br>"+body)}
+  gh+=gate(d.free_mb>=g.hero_ramgate.gate_mb,"Hero training batch","needs free RAM ≥ "+g.hero_ramgate.gate_mb+" MB on two probes 5 s apart, then a "+g.hero_ramgate.cooldown_h+" h cooldown. Last launch: "+esc(g.hero_ramgate.last_launch||"never")+". Now: "+d.free_mb+" MB.");
+  gh+=gate(d.free_mb>=g.restart_queue.gate_mb,"Rolling restarts (3 per batch)","needs free RAM ≥ "+g.restart_queue.gate_mb+" MB. Left in queue: "+esc(g.restart_queue.left==null?"?":g.restart_queue.left));
+  gh+=gate(!g.hive.tier_ceiling||g.hive.tier_ceiling>=3,"Hive tier-3 cells","hive tier ceiling is "+esc(g.hive.tier_ceiling)+" (3 = everything runs, 2 = speculative cells shed). Throttle ×"+esc(g.hive.throttle)+": "+esc(g.hive.reason));
+  gh+=box(g.hive_selfreset.live?"go":"dir","<b>Hive self-reset: "+(g.hive_selfreset.live?"LIVE":"detect-only")+"</b><br>resets in last 24 h: "+g.hive_selfreset.resets_24h+" of "+g.hive_selfreset.max_per_day+" allowed");
+  gh+=box(g.mic_quorum.live?"go":"dir","<b>Mic quorum: "+(g.mic_quorum.live?"LIVE for tier ≥ 3":"shadow only")+"</b>");
+  $("gates").innerHTML=gh;
+
+  $("dirs").innerHTML=d.directions.map(function(x){return box("dir",esc(x))}).join("")||box("go","Nothing pending.");
+
+  var L=d.ledger, t=d.todos;
+  $("ledger").innerHTML=box(L.pressure==="high"?"stop":(L.pressure==="moderate"?"dir":"go"),"<b>Work pressure: "+esc(L.pressure)+"</b><br>"+L.open_todos+" open to-dos × "+L.typical_call_s+" s typical call = <b>"+L.projected_busy_h_single_lane+" h</b> of work for the single mic lane.<br><span class='sub'>"+esc(L.reading)+"</span>")+
+    "<table><tr><th>board state</th><th>contracts</th></tr>"+Object.keys(t).map(function(k){return "<tr><td>"+esc(k)+"</td><td>"+t[k]+"</td></tr>"}).join("")+"</table>";
+  drawCells(); calcRam(); calcMic();
+}
+
+var sortK="tier", sortD=1;
+function drawCells(){
+  if(!D) return;
+  var f=$("cf").value.toLowerCase(), bad=$("cbad").checked;
+  var rows=D.cells.filter(function(c){return (!bad||c.streak>0||!c.ok)&&(!f||c.cell.toLowerCase().indexOf(f)>=0||String(c.tier)===f)});
+  rows.sort(function(a,b){var x=a[sortK],y=b[sortK];return (x>y?1:x<y?-1:0)*sortD});
+  var cols=[["cell","cell"],["tier","tier"],["ok","last ok"],["runs","runs"],["fails","fails"],["streak","fail streak"],["secs","last s"]];
+  $("cells").innerHTML="<p class='sub'>"+rows.length+" of "+D.cells.length+" cells · click a header to sort</p><table><tr>"+cols.map(function(c){return "<th data-k='"+c[0]+"'>"+c[1]+"</th>"}).join("")+"</tr>"+
+    rows.slice(0,400).map(function(c){return "<tr><td class=f>"+esc(c.cell)+"</td><td>"+c.tier+"</td><td class='"+(c.ok?"ok":"no")+"'>"+(c.ok?"yes":"NO")+"</td><td>"+c.runs+"</td><td>"+c.fails+"</td><td>"+c.streak+"</td><td>"+(c.secs==null?"–":Number(c.secs).toFixed(1))+"</td></tr>"}).join("")+"</table>";
+  Array.prototype.forEach.call($("cells").querySelectorAll("th"),function(th){th.onclick=function(){var k=th.getAttribute("data-k");sortD=(k===sortK)?-sortD:1;sortK=k;drawCells()}});
+}
+function calcRam(){
+  var v=+$("ram").value; $("ramv").textContent=v;
+  if(!D) return; var g=D.gates;
+  var shed=g.hive_shed_line_mb||0;
+  function row(ok,t){return "<div class='"+(ok?"go":"stop")+"'><b>"+(ok?"OPEN":"SHUT")+"</b> · "+t+"</div>"}
+  $("ramout").innerHTML=row(v>=g.hero_ramgate.gate_mb,"Hero batch (needs "+g.hero_ramgate.gate_mb+" MB)")+row(v>=g.restart_queue.gate_mb,"Rolling restarts (needs "+g.restart_queue.gate_mb+" MB)")+row(v>=shed,"Hive keeps tier-3 cells (sheds below ~"+shed+" MB, 15% of RAM)")+row(v>=700+900,"Heavy job memguard (700 MB floor + ~900 MB working room)");
+}
+var TV={1:4.0,2:2.5,3:1.0};
+function sc(tier,secs,wait,warm){var imp=TV[tier],load=1/(1+secs/30);if(D&&D.free_mb<2400&&secs>60)load*=0.5;var aff=(warm?1:0.4)+Math.min(1,wait/300);return {s:3*imp+1*load+1.5*aff,imp:imp,load:load,aff:aff}}
+function calcMic(){
+  var A=sc(+$("ta").value,+$("sa").value,+$("wa").value,$("ma").checked),B=sc(+$("tb").value,+$("sb").value,+$("wb").value,$("mb").checked);
+  var ta=+$("ta").value,tb=+$("tb").value,win;
+  if(ta===1&&tb!==1)win="A (tier 1 is a person: hard veto)";else if(tb===1&&ta!==1)win="B (tier 1 is a person: hard veto)";else win=A.s>=B.s?"A":"B";
+  function f(n,x){return n+": score <b>"+x.s.toFixed(2)+"</b> (importance "+x.imp+", load "+x.load.toFixed(2)+", affinity "+x.aff.toFixed(2)+")"}
+  $("mout").innerHTML="<div class='panel'>"+f("A",A)+"<br>"+f("B",B)+"<br><b>The quorum grants the mic to "+win+".</b> Weights: importance ×3, load ×1, affinity ×1.5. Free RAM now "+(D?D.free_mb:"?")+" MB (a call over 60 s is penalised below 2400 MB).</div>";
+}
+["cf","cbad","ram","ta","tb","sa","sb","wa","wb","ma","mb"].forEach(function(i){$(i).addEventListener("input",function(){drawCells();calcRam();calcMic()})});
+
+function load(){
+  fetch("quorum-data.json?"+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){D=j;render()})
+   .catch(function(e){$("stamp").textContent="could not load quorum-data.json ("+e+") — showing last data"});
+}
+load(); setInterval(load,60000);
+</script>
+</body>
+</html>
