@@ -2,7 +2,7 @@
  "id": "tasks",
  "title": "Scheduled tasks",
  "summary": "Every task under \\Viper\\: state, last result, next run. GitHub-related ones first.",
- "generated": "2026-12-06T10:50:07",
+ "generated": "2026-12-06T11:34:46",
  "blocks": [
   {
    "type": "stat",
