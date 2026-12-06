@@ -1,0 +1,92 @@
+{
+ "id": "chats",
+ "title": "Local chats",
+ "summary": "Activity of the local chat surface; text is shown only behind a verified backup and a scrub.",
+ "generated": "2026-12-06T09:31:15",
+ "blocks": [
+  {
+   "type": "stat",
+   "label": "turns in the last 24 h",
+   "value": "1142",
+   "tone": "info"
+  },
+  {
+   "type": "stat",
+   "label": "turns recorded, all time",
+   "value": "7218",
+   "tone": "info"
+  },
+  {
+   "type": "spark",
+   "label": "turns per day, last 14 days",
+   "values": [
+    6.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    4.0,
+    4.0,
+    5.0,
+    1.0,
+    2.0,
+    5.0,
+    128.0,
+    416.0,
+    919.0
+   ],
+   "unit": ""
+  },
+  {
+   "type": "stat",
+   "label": "text digest",
+   "value": "on",
+   "tone": "good"
+  },
+  {
+   "type": "table",
+   "title": "Latest turns (scrubbed, cut to 160 characters; 0 withheld by the scrub)",
+   "cols": [
+    "when (UTC)",
+    "role",
+    "text"
+   ],
+   "rows": [
+    [
+     "2026-12-06T16:00",
+     "MOE",
+     "Moe has 4 tasks queued already \u2014 wait for one to finish. (x1473)"
+    ],
+    [
+     "2026-12-04T13:41",
+     "MOE",
+     "Task timed out after 420s and was abandoned \u2014 Moe is still responsive; try again or ask for something smaller."
+    ],
+    [
+     "2026-12-04T03:11",
+     "MOE",
+     "Moe online. Autonomous engine started. (x190)"
+    ],
+    [
+     "2026-12-04T03:11",
+     "MOE",
+     "Moe online. Ask me anything about your projects. Try: \"What's next on ViperNote?\" or \"best tool for BM25 in Python\" (x213)"
+    ],
+    [
+     "2026-10-09T22:05",
+     "MOE",
+     "[Moe bridge restarted -- the backend had exited. Resend that.] (x1122)"
+    ],
+    [
+     "2026-09-26T11:56",
+     "MOE",
+     "[Moe backend is not responding: The pipe is being closed. The bridge was restarted; try again.]"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Chat text appears here only while config\\book_chats.json allows it AND the chat log was backed up and verified within the last 26 hours (book_backup.py)."
+  }
+ ]
+}

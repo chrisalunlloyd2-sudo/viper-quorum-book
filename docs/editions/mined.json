@@ -1,0 +1,287 @@
+{
+ "id": "mined",
+ "title": "What mining produced",
+ "summary": "The last 400 mining runs: which lane won, how long it took, what was promoted.",
+ "generated": "2026-12-06T09:31:15",
+ "blocks": [
+  {
+   "type": "stat",
+   "label": "runs sampled",
+   "value": "400",
+   "tone": "info"
+  },
+  {
+   "type": "stat",
+   "label": "promoted",
+   "value": "3",
+   "tone": "info"
+  },
+  {
+   "type": "spark",
+   "label": "seconds per run",
+   "values": [
+    452.5,
+    398.2,
+    1023.3,
+    643.3,
+    142.6,
+    218.1,
+    1089.3,
+    234.7,
+    411.4,
+    911.1,
+    250.5,
+    289.8,
+    799.9,
+    203.9,
+    220.0,
+    472.8,
+    294.0,
+    340.3,
+    829.9,
+    731.8,
+    320.5,
+    348.0,
+    294.5,
+    485.8,
+    682.6,
+    1149.6,
+    575.1,
+    2831.2,
+    3495.4,
+    1661.4,
+    695.4,
+    1098.6,
+    1497.7,
+    998.9,
+    814.8,
+    1145.2,
+    2036.4,
+    481.5,
+    888.6,
+    2193.5,
+    634.9,
+    331.7,
+    311.8,
+    477.9,
+    323.4,
+    922.6,
+    231.0,
+    783.0,
+    380.7,
+    558.5,
+    561.1,
+    999.8,
+    1686.3,
+    305.2,
+    2650.9,
+    503.3,
+    344.2,
+    237.3,
+    701.5,
+    835.5,
+    2132.1,
+    1806.2,
+    1920.2,
+    817.9,
+    687.6,
+    214.1,
+    5183.0,
+    2283.7,
+    692.8,
+    544.6,
+    1457.9,
+    1297.2,
+    2041.0,
+    555.5,
+    2262.8,
+    3805.0,
+    253.6,
+    173.5,
+    1285.5,
+    270.4,
+    271.2,
+    2783.7,
+    487.8,
+    539.4,
+    1993.6,
+    279.5,
+    930.5,
+    2159.3,
+    385.7,
+    1103.4,
+    1480.1,
+    898.8,
+    378.4,
+    769.4,
+    342.8,
+    510.9,
+    3709.8,
+    2716.7,
+    1692.5,
+    1196.2,
+    119.9,
+    297.0,
+    177.4,
+    7016.8,
+    4383.5,
+    1171.2,
+    987.4,
+    1421.8,
+    289.8,
+    5923.9,
+    8132.5,
+    1247.1,
+    368.3,
+    2168.2,
+    394.6,
+    157.4,
+    197.9,
+    694.6,
+    1705.4,
+    1549.9
+   ],
+   "unit": "s"
+  },
+  {
+   "type": "table",
+   "title": "Winning lane",
+   "cols": [
+    "lane",
+    "runs"
+   ],
+   "rows": [
+    [
+     "alpha",
+     "244"
+    ],
+    [
+     "gamma",
+     "7"
+    ],
+    [
+     "nmct",
+     "149"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Latest runs",
+   "cols": [
+    "task",
+    "lane",
+    "tier",
+    "promoted",
+    "secs"
+   ],
+   "rows": [
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "1549.9"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "1",
+     "False",
+     "1705.4"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "694.6"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "197.9"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "157.4"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "394.6"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "2168.2"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "368.3"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "1",
+     "False",
+     "1247.1"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "8132.5"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "5923.9"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "289.8"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "1421.8"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "987.4"
+    ],
+    [
+     "Harden viper_node_pb2.py in C:\\\\Viper\\\\scripts. It is a thin stub; write the complete modu",
+     "alpha",
+     "2",
+     "False",
+     "1171.2"
+    ]
+   ]
+  }
+ ]
+}
