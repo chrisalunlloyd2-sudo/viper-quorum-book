@@ -2,12 +2,12 @@
  "id": "ram",
  "title": "Free RAM and the gates",
  "summary": "The one number most gates read, over the last day, with every threshold beside it.",
- "generated": "2026-12-06T09:57:32",
+ "generated": "2026-12-06T09:59:40",
  "blocks": [
   {
    "type": "stat",
    "label": "free now (MB)",
-   "value": "2129",
+   "value": "1654",
    "tone": "bad"
   },
   {
@@ -36,7 +36,8 @@
     1442.0,
     1333.0,
     1994.0,
-    2129.0
+    2129.0,
+    1654.0
    ],
    "unit": "MB"
   },
@@ -62,7 +63,7 @@
     [
      "book miner",
      "2000",
-     "open"
+     "shut"
     ],
     [
      "hive tier-3 cells (15% of RAM)",

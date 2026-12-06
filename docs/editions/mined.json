@@ -2,7 +2,7 @@
  "id": "mined",
  "title": "What mining produced",
  "summary": "The last 400 mining runs: which lane won, how long it took, what was promoted.",
- "generated": "2026-12-06T09:57:32",
+ "generated": "2026-12-06T09:59:40",
  "blocks": [
   {
    "type": "stat",
