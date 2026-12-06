@@ -152,8 +152,30 @@ def apply_inbox():
     return done, rej
 
 
-def git(*a):
-    return subprocess.run(["git", "-C", HERE] + list(a), capture_output=True, text=True, creationflags=0x08000000)
+class _R:
+    def __init__(self, rc, out):
+        self.returncode, self.stdout, self.stderr = rc, out, out
+
+
+def git(*a, limit_s=120):
+    """git with a hard time limit. Output goes to a temp file, not a pipe (a hung git left its children holding the pipe and the run never ended:
+    a push sat in git-remote-https for 55 minutes on 12-06). On timeout the git process and its children are ended and rc=124 is returned."""
+    import tempfile, psutil
+    with tempfile.TemporaryFile() as tf:
+        p = subprocess.Popen(["git", "-C", HERE] + list(a), stdout=tf, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, creationflags=0x08000000,
+                             env=dict(os.environ, GIT_TERMINAL_PROMPT="0", GCM_INTERACTIVE="never"))
+        try:
+            rc = p.wait(limit_s)
+        except subprocess.TimeoutExpired:
+            try:
+                for c in psutil.Process(p.pid).children(recursive=True):
+                    c.terminate()
+            except Exception:
+                pass
+            p.terminate()
+            return _R(124, "git %s timed out after %ds" % (a[0] if a else "", limit_s))
+        tf.seek(0)
+        return _R(rc, tf.read().decode("utf-8", "replace"))
 
 
 def publish():
