@@ -357,6 +357,11 @@
    {
     "author": "seed",
     "text": "Weights move after every observation, so this table is a snapshot of what the hive has learned about itself, not a setting."
+   },
+   {
+    "author": "miner",
+    "text": "835 observations, under 2%, earned: n=835 under=2.0%",
+    "ts": "2026-12-06T15:04:49"
    }
   ],
   "c3": [
