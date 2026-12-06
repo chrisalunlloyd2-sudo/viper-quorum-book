@@ -1,0 +1,124 @@
+{
+ "id": "github",
+ "title": "GitHub",
+ "summary": "Pull requests and the backup branch across the main repos.",
+ "generated": "2026-12-06T09:21:51",
+ "blocks": [
+  {
+   "type": "stat",
+   "label": "open pull requests",
+   "value": "1",
+   "tone": "info"
+  },
+  {
+   "type": "table",
+   "title": "Recent pull requests",
+   "cols": [
+    "repo",
+    "pr",
+    "state",
+    "title",
+    "updated"
+   ],
+   "rows": [
+    [
+     "viper-scripts",
+     "#677",
+     "OPEN",
+     "Atomic writes: remaining 32 sites via shared helper (Batch 2)",
+     "2026-11-27T20:22"
+    ],
+    [
+     "viper-scripts",
+     "#664",
+     "MERGED",
+     "refactor: edit-distance prior lifts hard-decoy accuracy 27% -> 61%",
+     "2026-11-02T11:57"
+    ],
+    [
+     "viper-scripts",
+     "#663",
+     "MERGED",
+     "refactor: miner, held-out eval, batch commit (n-gram 83% vs LSTM 76%)",
+     "2026-11-01T23:37"
+    ],
+    [
+     "viper-scripts",
+     "#662",
+     "MERGED",
+     "refactor_db: sqlite rewrites + LSTM reranker",
+     "2026-11-01T21:08"
+    ],
+    [
+     "viper-scripts",
+     "#661",
+     "MERGED",
+     "ngram_braid: two-level braid (token + document), MoE as high weight",
+     "2026-11-01T17:21"
+    ],
+    [
+     "ArchivalMoe",
+     "#39",
+     "MERGED",
+     "kqml: claim mutating actions box-wide via action_claims",
+     "2026-12-06T14:34"
+    ],
+    [
+     "ViperCli",
+     "#113",
+     "MERGED",
+     "chore(deps): update speechrecognition requirement from >=3.10.0 to >=3",
+     "2026-12-05T22:36"
+    ],
+    [
+     "ViperCli",
+     "#112",
+     "MERGED",
+     "chore(deps): update cryptography requirement from >=41.0.0 to >=51.0.0",
+     "2026-12-05T22:36"
+    ],
+    [
+     "ViperCli",
+     "#111",
+     "MERGED",
+     "chore(deps): bump llama-cpp-python from 0.2.77 to 0.3.38",
+     "2026-11-28T21:26"
+    ],
+    [
+     "ViperCli",
+     "#110",
+     "CLOSED",
+     "chore(deps-dev): update pyqt6 requirement from >=6.0.0 to >=6.12.1",
+     "2026-12-01T20:23"
+    ],
+    [
+     "ViperCli",
+     "#109",
+     "CLOSED",
+     "chore(deps): bump llama-cpp-python from 0.2.77 to 0.3.37",
+     "2026-11-28T11:03"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Backup branch vs local",
+   "cols": [
+    "repo",
+    "branch",
+    "local ahead / behind"
+   ],
+   "rows": [
+    [
+     "viper-scripts",
+     "backup-2026-12-04",
+     "0 ahead/behind 0"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Reads only. Pushes to main are never done by the book; backup branches only, by hand."
+  }
+ ]
+}

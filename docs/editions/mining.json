@@ -1,0 +1,48 @@
+{
+ "id": "mining",
+ "title": "Mining and the scribe",
+ "summary": "Local models writing for the book, and what the deterministic scribe did with it.",
+ "generated": "2026-12-06T09:21:51",
+ "blocks": [
+  {
+   "type": "stat",
+   "label": "arena rows",
+   "value": "19160",
+   "tone": "info"
+  },
+  {
+   "type": "stat",
+   "label": "mining daemon rows",
+   "value": "6795",
+   "tone": "info"
+  },
+  {
+   "type": "stat",
+   "label": "proposals waiting",
+   "value": "0",
+   "tone": "info"
+  },
+  {
+   "type": "stat",
+   "label": "applied",
+   "value": "0",
+   "tone": "good"
+  },
+  {
+   "type": "stat",
+   "label": "rejected",
+   "value": "0",
+   "tone": "good"
+  },
+  {
+   "type": "stat",
+   "label": "notes written by the mining pair",
+   "value": "0",
+   "tone": "info"
+  },
+  {
+   "type": "text",
+   "text": "A model note is accepted only when every number in it appears in the facts it was written from."
+  }
+ ]
+}

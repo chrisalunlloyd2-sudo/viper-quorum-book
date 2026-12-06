@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viper Live Editions</title>
+<style>
+  :root{--bg:#0b0e13;--panel:#151a21;--panel2:#1c232d;--ink:#fff;--ink2:#d7dee8;--line:#f2f5f8;--accent:#ffb000;--accent2:#57d7ff;--good:#5dff8f;--bad:#ff6b6b;--mono:"Courier New",Courier,monospace}
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:Verdana,Geneva,sans-serif;font-size:17px;line-height:1.6;margin:0}
+  main{max-width:960px;margin:0 auto;padding:20px 16px 80px}
+  h1{font-size:30px;border:3px solid var(--line);background:var(--panel);padding:18px;margin:0 0 10px}
+  h2{font-size:23px;border:3px solid var(--line);background:var(--panel2);padding:10px 14px;margin:34px 0 12px}
+  .sub{color:var(--ink2);font-size:15px}
+  nav a{display:inline-block;color:#000;background:var(--accent);border:3px solid var(--line);padding:7px 13px;margin:4px 4px 4px 0;text-decoration:none;font-weight:bold}
+  nav a.on{background:var(--accent2)}
+  .stats{display:flex;flex-wrap:wrap;gap:10px}
+  .stat{border:3px solid var(--line);background:var(--panel);padding:10px 14px;min-width:150px}
+  .stat b{display:block;font-size:24px;word-break:break-word} .stat.good{border-color:var(--good)} .stat.warn{border-color:var(--accent)} .stat.bad{border-color:var(--bad)}
+  table{border-collapse:collapse;width:100%;margin:10px 0;background:var(--panel)}
+  th,td{border:2px solid var(--line);padding:6px 9px;text-align:left;font-size:14px;vertical-align:top;word-break:break-word}
+  th{background:var(--panel2);color:var(--accent);cursor:pointer}
+  .panel{border:3px solid var(--line);background:var(--panel);padding:12px 16px;margin:12px 0}
+  .note{border-left:6px solid var(--accent2);background:#0a1a22;padding:8px 14px;margin:8px 0}
+  input{font-size:16px;padding:7px;background:#000;color:var(--ink);border:2px solid var(--line);width:100%}
+  #stamp{position:sticky;top:0;background:var(--panel);border-bottom:3px solid var(--accent);padding:6px 16px;font-size:14px}
+  svg.sp{width:100%;height:110px;background:#05070a;border:3px solid var(--line)}
+</style>
+</head>
+<body>
+<div id="stamp">loading…</div>
+<main>
+<h1>Viper Live Editions<br><span class="sub">Six read-only views of the box, regenerated every 10 minutes by local tasks. <a href="index.html" style="color:var(--accent2)">The Quorum Textbook →</a></span></h1>
+<nav id="nav"></nav>
+<div id="ed"></div>
+<div id="notes"></div>
+</main>
+<script>
+"use strict";
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var IDS=[],CUR=null,CONTENT=null,SORT={};
+function get(u){return fetch(u+"?"+Date.now(),{cache:"no-store"}).then(function(r){return r.json()})}
+function spark(b){
+  var v=b.values;if(!v.length)return"";var mn=Math.min.apply(null,v),mx=Math.max.apply(null,v),r=(mx-mn)||1,w=600,h=100;
+  var pts=v.map(function(x,i){return (v.length>1?i/(v.length-1)*w:0).toFixed(1)+","+(h-6-(x-mn)/r*(h-12)).toFixed(1)}).join(" ");
+  return "<div class='panel'><b>"+esc(b.label)+"</b> <span class='sub'>min "+mn+" · max "+mx+" · now "+v[v.length-1]+" "+esc(b.unit||"")+"</span><svg class='sp' viewBox='0 0 "+w+" "+h+"' preserveAspectRatio='none'><polyline fill='none' stroke='#ffb000' stroke-width='2.5' points='"+pts+"'/></svg></div>";
+}
+function tbl(b,ix){
+  var rows=b.rows.slice(),k=SORT[ix];
+  if(k){rows.sort(function(a,c){var x=a[k.c],y=c[k.c],nx=parseFloat(x),ny=parseFloat(y);if(!isNaN(nx)&&!isNaN(ny)){x=nx;y=ny}return (x>y?1:x<y?-1:0)*k.d})}
+  return "<h2>"+esc(b.title)+"</h2><table><tr>"+b.cols.map(function(c,i){return "<th data-t='"+ix+"' data-c='"+i+"'>"+esc(c)+"</th>"}).join("")+"</tr>"+
+    rows.map(function(r){return "<tr>"+r.map(function(c){return "<td>"+esc(c)+"</td>"}).join("")+"</tr>"}).join("")+"</table>";
+}
+function draw(e){
+  var h="<h2>"+esc(e.title)+"</h2><p class='sub'>"+esc(e.summary)+" · generated "+esc(e.generated)+"</p>",stats="";
+  e.blocks.forEach(function(b,ix){
+    if(b.type==="stat")stats+="<div class='stat "+esc(b.tone||"info")+"'><span class='sub'>"+esc(b.label)+"</span><b>"+esc(b.value)+"</b></div>";
+    else{ if(stats){h+="<div class='stats'>"+stats+"</div>";stats=""}
+      if(b.type==="table")h+=tbl(b,ix);else if(b.type==="spark")h+=spark(b);else if(b.type==="text")h+="<p class='panel'>"+esc(b.text)+"</p>"}
+  });
+  if(stats)h+="<div class='stats'>"+stats+"</div>";
+  $("ed").innerHTML=h;
+  Array.prototype.forEach.call(document.querySelectorAll("th[data-t]"),function(th){th.onclick=function(){
+    var t=+th.getAttribute("data-t"),c=+th.getAttribute("data-c"),k=SORT[t];SORT[t]={c:c,d:(k&&k.c===c)?-k.d:1};draw(e)}});
+  var n=(CONTENT&&CONTENT.notes&&CONTENT.notes[e.id])||[];
+  $("notes").innerHTML=n.map(function(x){return "<div class='note'>"+esc(x.text)+" <span class='sub'>— "+esc(x.author)+"</span></div>"}).join("");
+  $("stamp").textContent="live · "+e.id+" · generated "+e.generated+" · refreshes every 60 s";
+}
+function pick(){var m=/[?&]e=([a-z0-9_-]+)/.exec(location.search);return m?m[1]:IDS[0]}
+function refresh(){
+  Promise.all([get("editions/index.json"),get("content.json").catch(function(){return null})]).then(function(r){
+    IDS=r[0].editions.map(function(x){return x.id});CONTENT=r[1];CUR=pick();
+    $("nav").innerHTML=IDS.map(function(i){return "<a href='?e="+esc(i)+"' class='"+(i===CUR?"on":"")+"'>"+esc(i)+"</a>"}).join("");
+    return get("editions/"+CUR+".json");
+  }).then(draw).catch(function(e){$("stamp").textContent="could not load: "+e});
+}
+refresh();setInterval(refresh,60000);
+</script>
+</body>
+</html>

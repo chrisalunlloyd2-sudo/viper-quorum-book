@@ -1,0 +1,87 @@
+{
+ "id": "hero",
+ "title": "Hero training",
+ "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
+ "generated": "2026-12-06T09:21:51",
+ "blocks": [
+  {
+   "type": "stat",
+   "label": "dtype",
+   "value": "bf16c",
+   "tone": "info"
+  },
+  {
+   "type": "stat",
+   "label": "last launch",
+   "value": "2026-12-06T07:02:32",
+   "tone": "info"
+  },
+  {
+   "type": "stat",
+   "label": "free at launch (MB)",
+   "value": "[3274, 3255]",
+   "tone": "info"
+  },
+  {
+   "type": "table",
+   "title": "Recent batches",
+   "cols": [
+    "result line"
+   ],
+   "rows": [
+    [
+     "[gated] done in 341s {\"ok\": true, \"steps\": 23, \"secs\": 301.1, \"loss_first\": 2.3715, \"loss_last\": 1.783, \"loss_slope\": 0.011089, \"window\": 60, \"verdict\": \"loss climbing\", \"signals\": [\"adapter_regressed\"]}"
+    ],
+    [
+     "[gated] done in 1058s {\"ok\": true, \"steps\": 24, \"secs\": 303.6, \"loss_first\": 1.9089, \"loss_last\": 2.1353, \"loss_slope\": 0.010817, \"window\": 60, \"verdict\": \"loss climbing\", \"signals\": [\"adapter_regressed\"]}"
+    ],
+    [
+     "[gated] done in 426s {\"ok\": true, \"steps\": 28, \"secs\": 303.4, \"loss_first\": 2.2889, \"loss_last\": 1.2253, \"loss_slope\": -0.006052, \"window\": 60, \"verdict\": \"loss falling\", \"signals\": [\"adapter_trained\"]}"
+    ],
+    [
+     "[gated] done in 342s {\"ok\": true, \"steps\": 52, \"secs\": 320.7, \"loss_first\": 0.7113, \"loss_last\": 0.5778, \"loss_slope\": 0.000801, \"window\": 60, \"verdict\": \"loss falling\", \"signals\": [\"adapter_trained\"]}"
+    ],
+    [
+     "[gated] done in 903s {\"ok\": true, \"steps\": 0, \"secs\": 0.0, \"verdict\": \"yielded: mic busy\", \"signals\": [], \"why\": \"mic busy: tinyllama:1.1b held it for the whole 902s wait (hero_kernel.batch)\"}"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Gate log",
+   "cols": [
+    "line"
+   ],
+   "rows": [
+    [
+     "[2026-12-06T03:58:57] ERROR The process cannot access the file 'C:\\Viper\\locks\\hero_train.lock' because it is being used by another process."
+    ],
+    [
+     "[2026-12-06T03:58:57] LAUNCHED hero batch wrapper pid 25672; free 3559/2620 MB (gate 2450)"
+    ],
+    [
+     "[2026-12-06T03:58:57] LAUNCHED hero batch wrapper pid 17412; free 3017/2620 MB (gate 2450)"
+    ],
+    [
+     "[2026-12-06T03:58:57] LAUNCHED hero batch wrapper pid 304; free 3390/2620 MB (gate 2450)"
+    ],
+    [
+     "[2026-12-06T03:58:58] LAUNCHED hero batch wrapper pid 1580; free 3764/2620 MB (gate 2450)"
+    ],
+    [
+     "[2026-12-06T03:58:57] ERROR The process cannot access the file 'C:\\Viper\\databases\\aegis\\hero_ramgate.json' because it is being used by another process."
+    ],
+    [
+     "[2026-12-06T03:58:58] LAUNCHED hero batch wrapper pid 23136; free 3508/2620 MB (gate 2450)"
+    ],
+    [
+     "[2026-12-06T07:06:05] LAUNCHED hero batch wrapper pid 13400; free 3274/3255 MB (gate 2450)"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Hero refuses to promote an adapter whose loss slope is worse than +0.002; a refused batch is a correct outcome, not a failure."
+  }
+ ]
+}
