@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-06T09:59:35",
+ "generated": "2026-12-06T10:28:30",
  "blocks": [
   {
    "type": "stat",
@@ -20,7 +20,36 @@
     "title",
     "updated"
    ],
-   "rows": []
+   "rows": [
+    [
+     "viper-scripts",
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
+    ],
+    [
+     "ArchivalMoe",
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
+    ],
+    [
+     "ViperCli",
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
+    ],
+    [
+     "viper-quorum-book",
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
+    ]
+   ]
   },
   {
    "type": "table",
@@ -34,7 +63,7 @@
     [
      "viper-scripts",
      "backup-2026-12-04",
-     "0 ahead/behind 0"
+     "unknown"
     ]
    ]
   },
