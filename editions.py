@@ -15,9 +15,24 @@ REPOS = [("chrisalunlloyd2-sudo/viper-scripts", None), ("chrisalunlloyd2-sudo/Ar
 
 
 def _run(cmd, timeout=25, cwd=None):
+    # Output goes to a temp FILE, not a pipe: subprocess.run's timeout waits for grandchildren holding a pipe open, which hung whole runs on 12-06.
+    import tempfile
     try:
-        p = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, creationflags=NOWIN, cwd=cwd, encoding="utf-8", errors="replace")
-        return p.returncode, p.stdout
+        with tempfile.TemporaryFile() as tf:
+            p = subprocess.Popen(cmd, stdout=tf, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, creationflags=NOWIN, cwd=cwd)
+            try:
+                rc = p.wait(timeout)
+            except subprocess.TimeoutExpired:
+                try:
+                    import psutil
+                    for c in psutil.Process(p.pid).children(recursive=True):
+                        c.terminate()
+                except Exception:
+                    pass
+                p.terminate()
+                return 1, "timed out after %ss" % timeout
+            tf.seek(0)
+            return rc, tf.read().decode("utf-8", "replace")
     except Exception as e:
         return 1, str(e)
 
