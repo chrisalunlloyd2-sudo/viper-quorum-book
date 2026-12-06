@@ -2,8 +2,7 @@
 Schema (validated by validate_edition, used by the test suite and the scribe): {"id","title","summary","generated","blocks":[...]} where a block is
  {"type":"stat","label","value","tone"?}  {"type":"table","title","cols":[..],"rows":[[..]]}  {"type":"spark","label","values":[numbers],"unit"?}
  {"type":"text","text"}   tone is one of good|warn|bad|info.   Everything is plain data: the page escapes it, nothing here is HTML.
-Editions: tasks (scheduled tasks), github (PRs + branches), hero (training gate + batches), mining (arena, miner, notes), ram (free-RAM trend + gates),
-runs (the suite's own history). No model calls, no GitHub Actions; gh and git are only ever READ."""
+Editions: tasks, github, hero, mining, ram, runs, chats (behind a verified backup + scrub), mined (what the mining loop produced). No model calls, no GitHub Actions; gh and git are only ever READ."""
 import csv, io, json, os, re, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -219,7 +218,85 @@ def ed_runs():
         table("Recent runs", ["when", "result", "passed", "failed", "editions", "secs"], [[r.get("ts"), r.get("result"), r.get("passed"), r.get("failed"), r.get("editions"), r.get("secs")] for r in rows[::-1]] or [["-", "-", "-", "-", "-", "-"]])])
 
 
-ALL = (ed_tasks, ed_github, ed_hero, ed_mining, ed_ram, ed_runs)
+# ---------------------------------------------------------------- 7. chats (text only while a fresh verified backup exists)
+CHAT_TEXT_MAX_AGE_S = 26 * 3600
+BAD = re.compile(r"[<>]|C:\\Users\\|@[A-Za-z0-9.-]+\.[a-z]{2,}|\b(password|passwd|token|secret|api[_-]?key)\b", re.I)
+
+
+def _backup_ok():
+    try:
+        m = json.load(open(os.path.join(V, "databases", "aegis", "book_backup.json"), encoding="utf-8"))
+        return bool(m.get("ok")) and time.time() - float(m.get("epoch", 0)) < CHAT_TEXT_MAX_AGE_S
+    except Exception:
+        return False
+
+
+def _text_switch():
+    try:
+        return bool(json.load(open(os.path.join(V, "config", "book_chats.json"), encoding="utf-8")).get("text", True))
+    except Exception:
+        return True
+
+
+def ed_chats():
+    import sqlite3
+    c = sqlite3.connect("file:" + os.path.join(V, "databases", "telemetry", "telemetry.db").replace("\\", "/") + "?mode=ro", uri=True)
+    per = c.execute("select substr(ts,1,10), count(*) from chat_history group by 1 order by 1 desc limit 14").fetchall()[::-1]
+    blocks = [stat("turns in the last 24 h", c.execute("select count(*) from chat_history where ts >= ?", (time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime(time.time() - 86400)),)).fetchone()[0], "info"),
+              stat("turns recorded, all time", c.execute("select count(*) from chat_history").fetchone()[0], "info"),
+              spark("turns per day, last 14 days", [n for _, n in per] or [0])]
+    ok, sw = _backup_ok(), _text_switch()
+    blocks.append(stat("text digest", "on" if (ok and sw) else ("off: switch" if ok else "off: no fresh verified backup"), "good" if (ok and sw) else "warn"))
+    if ok and sw:
+        rows, withheld = [], 0
+        q = ("select max(ts), role, message, count(*) from (select ts, role, message from chat_history order by id desc limit 3000) "
+             "group by role, message order by max(ts) desc limit 60")
+        for ts, role, msg, n in c.execute(q):
+            m = " ".join(str(msg or "").split())[:160]
+            hit = bool(BAD.search(m))
+            try:
+                sys.path.insert(0, os.path.join(V, "scripts"))
+                import scan_secrets
+                hit = hit or bool(scan_secrets.scan_text(m, "chat"))
+            except Exception:
+                hit = True                                              # no scrubber, no text
+            if hit or not m:
+                withheld += 1
+                continue
+            rows.append([ts[:16], role, m, n])
+        rows = [[r[0], r[1], r[2] + (" (x%d)" % r[3] if r[3] > 1 else "")] for r in rows]
+        blocks.append(table("Latest turns (scrubbed, cut to 160 characters; %d withheld by the scrub)" % withheld, ["when (UTC)", "role", "text"], rows[:20]))
+    blocks.append(text("Chat text appears here only while config\\book_chats.json allows it AND the chat log was backed up and verified within the last 26 hours (book_backup.py)."))
+    return _edition("chats", "Local chats", "Activity of the local chat surface; text is shown only behind a verified backup and a scrub.", blocks)
+
+
+# ---------------------------------------------------------------- 8. what the mining loop produced
+def ed_mined():
+    rows, lanes, secs = [], {}, []
+    try:
+        lines = open(os.path.join(V, "databases", "mining", "daemon.jsonl"), encoding="utf-8", errors="replace").readlines()[-400:]
+    except Exception:
+        lines = []
+    for l in lines:
+        try:
+            r = json.loads(l)
+        except Exception:
+            continue
+        lanes[r.get("best_lane", "?")] = lanes.get(r.get("best_lane", "?"), 0) + 1
+        secs.append(float(r.get("secs") or 0))
+    for l in lines[-15:][::-1]:
+        try:
+            r = json.loads(l)
+            rows.append([str(r.get("task", ""))[:90], r.get("best_lane"), r.get("best_tier"), r.get("promoted"), r.get("secs")])
+        except Exception:
+            pass
+    return _edition("mined", "What mining produced", "The last 400 mining runs: which lane won, how long it took, what was promoted.", [
+        stat("runs sampled", len(secs), "info"), stat("promoted", sum(1 for l in lines if '"promoted": true' in l), "info"),
+        spark("seconds per run", secs[-120:] or [0], "s"), table("Winning lane", ["lane", "runs"], [[k, v] for k, v in sorted(lanes.items())]),
+        table("Latest runs", ["task", "lane", "tier", "promoted", "secs"], rows or [["-", "-", "-", "-", "-"]])])
+
+
+ALL = (ed_tasks, ed_github, ed_hero, ed_mining, ed_ram, ed_runs, ed_chats, ed_mined)
 
 
 def build_all():

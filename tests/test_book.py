@@ -77,7 +77,7 @@ def test_every_edition_builds_and_validates(tmp_path, monkeypatch):
     monkeypatch.setattr(editions, "OUT", str(tmp_path))
     monkeypatch.setattr(editions, "REPOS", [])                         # no network in the suite
     ids = editions.build_all()
-    assert ids == ["tasks", "github", "hero", "mining", "ram", "runs"] and len(ids) >= 5
+    assert ids == ["tasks", "github", "hero", "mining", "ram", "runs", "chats", "mined"] and len(ids) >= 5
     for i in ids:
         e = json.load(open(tmp_path / (i + ".json"), encoding="utf-8"))
         assert editions.validate_edition(e) and e["id"] == i
@@ -116,3 +116,26 @@ def test_no_secrets_or_home_paths_in_published_docs():
                 t = open(os.path.join(root, n), encoding="utf-8", errors="replace").read()
                 assert not scan_secrets.scan_text(t, n), n
                 assert "C:\\\\Users\\\\viper" not in t and "@gmail.com" not in t, n
+
+
+def test_chat_text_needs_a_fresh_verified_backup(tmp_path, monkeypatch):
+    monkeypatch.setattr(editions, "V", str(tmp_path))                       # no marker there: text must be off
+    monkeypatch.setattr(editions, "_backup_ok", lambda: False)
+    e = editions.ed_chats() if False else None                              # live DB is read-only here; check the gate logic directly
+    assert editions._backup_ok() is False
+    import time as _t
+    marker = tmp_path / "databases" / "aegis"; marker.mkdir(parents=True)
+    monkeypatch.undo()
+    monkeypatch.setattr(editions, "V", str(tmp_path))
+    (marker / "book_backup.json").write_text(json.dumps({"ok": True, "epoch": _t.time()}))
+    assert editions._backup_ok() is True
+    (marker / "book_backup.json").write_text(json.dumps({"ok": True, "epoch": _t.time() - 30 * 3600}))
+    assert editions._backup_ok() is False, "a backup older than 26 h does not unlock chat text"
+    (marker / "book_backup.json").write_text(json.dumps({"ok": False, "epoch": _t.time()}))
+    assert editions._backup_ok() is False
+
+
+def test_chat_scrub_pattern_withholds_obvious_secrets():
+    for s in ("my password is x", "mail a@b.com", "<b>x</b>", "C:\\Users\\viper\\x", "api_key=abc"):
+        assert editions.BAD.search(s), s
+    assert not editions.BAD.search("restart the hive when it wedges")

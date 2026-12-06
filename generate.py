@@ -137,7 +137,7 @@ def directions(g, led, heb, ms):
 def activity():
     """Counts only (no text): local chats and mining/arena runs in the last 24 h and last hour. Chat CONTENT is private and never read."""
     out = {}
-    cut24, cut1 = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(time.time() - 86400)), time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(time.time() - 3600))
+    cut24, cut1 = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime(time.time() - 86400)), time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime(time.time() - 3600))   # chat ts is UTC ISO "T"
     try:
         c = sqlite3.connect("file:" + os.path.join(V, "databases", "telemetry", "telemetry.db").replace("\\", "/") + "?mode=ro", uri=True)
         out["chat_turns_24h"] = c.execute("select count(*) from chat_history where ts >= ?", (cut24,)).fetchone()[0]
