@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2026-12-30T08:43:41",
+ "generated": "2026-12-30T08:53:24",
  "blocks": [
   {
    "type": "stat",
@@ -13,19 +13,19 @@
   {
    "type": "stat",
    "label": "running",
-   "value": "8",
+   "value": "6",
    "tone": "good"
   },
   {
    "type": "stat",
    "label": "missing",
-   "value": "2",
+   "value": "4",
    "tone": "warn"
   },
   {
    "type": "stat",
    "label": "spawns in last hour",
-   "value": "0",
+   "value": "2",
    "tone": "info"
   },
   {
@@ -52,11 +52,11 @@
     ],
     [
      "eternal_guardian.py",
-     "yes"
+     "MISSING"
     ],
     [
      "kqml_bridge.py",
-     "yes"
+     "MISSING"
     ],
     [
      "phone_api.py",
@@ -160,40 +160,40 @@
    ],
    "rows": [
     [
+     "[2026-12-30T08:50:10] SPAWNED stream.py pid 91816"
+    ],
+    [
+     "[2026-12-30T08:50:10] stream.py missing 14706s score 0.90 -> spawn {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused'"
+    ],
+    [
+     "[2026-12-30T08:50:09] kqml_bridge.py missing 0s score 0.29 -> hold {'missing_long': 0.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'paused"
+    ],
+    [
+     "[2026-12-30T08:50:09] eternal_guardian.py missing 0s score 0.29 -> hold {'missing_long': 0.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'p"
+    ],
+    [
+     "[2026-12-30T08:50:09] SPAWNED cpu_governor.py pid 46744"
+    ],
+    [
+     "[2026-12-30T08:50:09] cpu_governor.py missing 8105s score 0.90 -> spawn {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'pa"
+    ],
+    [
+     "[2026-12-30T08:45:03] stream.py missing 14399s score 0.90 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
+     "[2026-12-30T08:45:03] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
+    ],
+    [
+     "[2026-12-30T08:45:03] cpu_governor.py missing 7799s score 0.90 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'pau"
+    ],
+    [
+     "[2026-12-30T08:45:03] RUST-SHADOW disagrees on cpu_governor.py: rust AFFIRM vs python hold"
+    ],
+    [
      "[2026-12-30T08:40:03] stream.py missing 14100s score 0.38 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused'"
     ],
     [
      "[2026-12-30T08:40:03] cpu_governor.py missing 7500s score 0.38 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pa"
-    ],
-    [
-     "[2026-12-30T08:35:26] stream.py missing 13814s score 0.90 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-30T08:35:26] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
-    ],
-    [
-     "[2026-12-30T08:35:25] cpu_governor.py missing 7214s score 0.90 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'pau"
-    ],
-    [
-     "[2026-12-30T08:35:25] RUST-SHADOW disagrees on cpu_governor.py: rust AFFIRM vs python hold"
-    ],
-    [
-     "[2026-12-30T08:30:07] stream.py missing 13502s score 0.90 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-30T08:30:07] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
-    ],
-    [
-     "[2026-12-30T08:30:06] cpu_governor.py missing 6901s score 0.90 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'pau"
-    ],
-    [
-     "[2026-12-30T08:30:06] RUST-SHADOW disagrees on cpu_governor.py: rust AFFIRM vs python hold"
-    ],
-    [
-     "[2026-12-30T08:25:16] stream.py missing 13211s score 0.89 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-30T08:25:16] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
     ]
    ]
   }
