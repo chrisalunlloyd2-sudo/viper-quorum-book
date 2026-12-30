@@ -2,7 +2,7 @@
  "id": "hero",
  "title": "Hero training",
  "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
- "generated": "2026-12-29T23:03:34",
+ "generated": "2026-12-29T23:13:25",
  "blocks": [
   {
    "type": "stat",
@@ -13,13 +13,13 @@
   {
    "type": "stat",
    "label": "last launch",
-   "value": "2026-12-29T22:42:42",
+   "value": "2026-12-29T23:12:43",
    "tone": "info"
   },
   {
    "type": "stat",
    "label": "free at launch (MB)",
-   "value": "[3806, 3825]",
+   "value": "[3405, 4722]",
    "tone": "info"
   },
   {
@@ -54,9 +54,6 @@
    ],
    "rows": [
     [
-     "[2026-12-29T19:33:23] LAUNCHED hero batch wrapper pid 24820; free 2625/2704 MB (gate 2000)"
-    ],
-    [
      "[2026-12-29T20:02:43] ERROR The process cannot access the file 'C:\\Viper\\databases\\aegis\\hero_ramgate.json' because it is being used by another process."
     ],
     [
@@ -76,6 +73,9 @@
     ],
     [
      "[2026-12-29T22:42:42] LAUNCHED hero batch wrapper pid 33000; free 3806/3825 MB (gate 2000)"
+    ],
+    [
+     "[2026-12-29T23:12:43] LAUNCHED hero batch wrapper pid 86080; free 3405/4722 MB (gate 2000)"
     ]
    ]
   },
