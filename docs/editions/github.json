@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T13:13:38",
+ "generated": "2026-12-30T13:24:40",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "5",
+   "value": "2",
    "tone": "info"
   },
   {
@@ -66,16 +66,16 @@
     [
      "ViperCli",
      "#189",
-     "OPEN",
+     "MERGED",
      "critic M7/L1/L5: HRW dedupe parity + bounded JUnit XML + BLOCKED detai",
-     "2026-12-30T20:05"
+     "2026-12-30T20:23"
     ],
     [
      "ViperCli",
      "#188",
-     "OPEN",
+     "MERGED",
      "textbook: restamp ch9 head -> 7be770d (was stale)",
-     "2026-12-30T19:55"
+     "2026-12-30T20:23"
     ],
     [
      "ViperCli",
@@ -87,9 +87,9 @@
     [
      "ViperCli",
      "#186",
-     "OPEN",
+     "MERGED",
      "skip-audit: revert the EXE ceiling 6 -> 4 (the gap it covered is close",
-     "2026-12-30T19:49"
+     "2026-12-30T20:23"
     ],
     [
      "ViperCli",
@@ -112,7 +112,7 @@
     [
      "viper-scripts",
      "backup-2026-12-04",
-     "983 ahead/behind 0"
+     "987 ahead/behind 0"
     ]
    ]
   },
