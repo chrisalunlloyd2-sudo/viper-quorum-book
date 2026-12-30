@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2026-12-30T14:55:33",
+ "generated": "2026-12-30T15:04:31",
  "blocks": [
   {
    "type": "stat",
@@ -160,6 +160,18 @@
    ],
    "rows": [
     [
+     "[2026-12-30T15:01:43] stream.py missing 21988s score 0.35 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused'"
+    ],
+    [
+     "[2026-12-30T15:01:40] kqml_bridge.py missing 22281s score 0.35 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pa"
+    ],
+    [
+     "[2026-12-30T15:01:39] eternal_guardian.py missing 22281s score 0.35 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7"
+    ],
+    [
+     "[2026-12-30T15:01:33] cpu_governor.py missing 21988s score 0.35 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'p"
+    ],
+    [
      "[2026-12-30T14:55:24] stream.py missing 21616s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused'"
     ],
     [
@@ -182,18 +194,6 @@
     ],
     [
      "[2026-12-30T14:50:07] cpu_governor.py missing 21302s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'p"
-    ],
-    [
-     "[2026-12-30T14:45:05] stream.py missing 21001s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused'"
-    ],
-    [
-     "[2026-12-30T14:45:05] kqml_bridge.py missing 21294s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pa"
-    ],
-    [
-     "[2026-12-30T14:45:04] eternal_guardian.py missing 21294s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7"
-    ],
-    [
-     "[2026-12-30T14:45:04] cpu_governor.py missing 21001s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'p"
     ]
    ]
   }
