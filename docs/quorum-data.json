@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T16:03:38",
- "free_mb": 2623,
+ "generated": "2026-12-30T16:13:44",
+ "free_mb": 2056,
  "total_mb": 16319,
  "hebbian": {
   "status": {
@@ -416,12 +416,12 @@
    "live": true
   },
   "hive": {
-   "throttle": 4.17,
-   "tier_ceiling": 2,
-   "scheduled": 62,
-   "shed": 95,
-   "reason": "box quiet, 17% RAM free (+0.2%/min) \u2014 easing back",
-   "heartbeat": "2026-12-30T16:03:35"
+   "throttle": 2.56,
+   "tier_ceiling": 3,
+   "scheduled": 157,
+   "shed": 0,
+   "reason": "box quiet, 14% RAM free (+0.1%/min) \u2014 easing back",
+   "heartbeat": "2026-12-30T16:13:38"
   },
   "hive_shed_line_mb": 2447
  },
@@ -2694,13 +2694,13 @@
   "typical_call_s": 93.0,
   "projected_busy_h_single_lane": 11.91,
   "pressure": "high",
-  "free_mb": 2623,
+  "free_mb": 2056,
   "reading": "open to-dos x typical measured call time on the one-mic lane; the quorum defers heavy calls while RAM is short"
  },
  "activity": {
   "chat_turns_24h": 12,
   "chat_turns_1h": 0,
-  "tool_calls_24h": 6141,
+  "tool_calls_24h": 6089,
   "agent_events_24h": 5,
   "mining_daemon_rows_total": 6798,
   "mining_daemon_rows_last_modified": "2026-12-24T15:58:41"
