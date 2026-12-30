@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2026-12-30T04:13:30",
+ "generated": "2026-12-30T04:23:33",
  "blocks": [
   {
    "type": "stat",
@@ -160,6 +160,12 @@
    ],
    "rows": [
     [
+     "[2026-12-30T04:20:02] stream.py missing 2399s score 0.46 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
+     "[2026-12-30T04:15:04] stream.py missing 2100s score 0.46 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
      "[2026-12-30T04:10:03] stream.py missing 1800s score 0.46 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
     ],
     [
@@ -188,12 +194,6 @@
     ],
     [
      "[2026-12-30T03:40:03] spawn of eternal_guardian.py 43408: survived"
-    ],
-    [
-     "[2026-12-30T03:35:03] SPAWNED stream.py pid 49216"
-    ],
-    [
-     "[2026-12-30T03:35:03] stream.py missing 4499s score 0.90 -> spawn {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
     ]
    ]
   }
