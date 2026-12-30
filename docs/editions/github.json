@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T06:23:31",
+ "generated": "2026-12-30T06:33:26",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "2",
+   "value": "4",
    "tone": "info"
   },
   {
@@ -65,6 +65,20 @@
     ],
     [
      "ViperCli",
+     "#181",
+     "OPEN",
+     "VC-G6: retune strict-open census pins (singles_census.py) + stats_proo",
+     "2026-12-30T13:31"
+    ],
+    [
+     "ViperCli",
+     "#180",
+     "OPEN",
+     "test: check_prereqs ARTIFACTS parity derived from Makefile fast-prereq",
+     "2026-12-30T13:28"
+    ],
+    [
+     "ViperCli",
      "#179",
      "MERGED",
      "memo: canonical JUnit nodeid resolution for harness --memo",
@@ -83,20 +97,6 @@
      "OPEN",
      "docs(ch9): restamp textbook Ch 9 to a3d5bae + VC-165 gate record",
      "2026-12-30T13:00"
-    ],
-    [
-     "ViperCli",
-     "#176",
-     "MERGED",
-     "continuous round: HRW deterministic corpus proof + content-addressed t",
-     "2026-12-30T12:10"
-    ],
-    [
-     "ViperCli",
-     "#175",
-     "MERGED",
-     "fast-prereqs: build the 11 reader bins (gate-bins was wired to nothing",
-     "2026-12-30T12:10"
     ]
    ]
   },
