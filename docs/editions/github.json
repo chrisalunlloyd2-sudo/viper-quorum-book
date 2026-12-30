@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T15:53:27",
+ "generated": "2026-12-30T16:05:01",
  "blocks": [
   {
    "type": "stat",
@@ -58,45 +58,17 @@
     ],
     [
      "ArchivalMoe",
-     "#39",
-     "MERGED",
-     "kqml: claim mutating actions box-wide via action_claims",
-     "2026-12-06T14:34"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ],
     [
      "ViperCli",
-     "#189",
-     "MERGED",
-     "critic M7/L1/L5: HRW dedupe parity + bounded JUnit XML + BLOCKED detai",
-     "2026-12-30T20:23"
-    ],
-    [
-     "ViperCli",
-     "#188",
-     "MERGED",
-     "textbook: restamp ch9 head -> 7be770d (was stale)",
-     "2026-12-30T20:23"
-    ],
-    [
-     "ViperCli",
-     "#187",
-     "CLOSED",
-     "layer-ratchet: python ceiling 335076 -> 335171 (master was 95 LOC over",
-     "2026-12-30T20:44"
-    ],
-    [
-     "ViperCli",
-     "#186",
-     "MERGED",
-     "skip-audit: revert the EXE ceiling 6 -> 4 (the gap it covered is close",
-     "2026-12-30T20:23"
-    ],
-    [
-     "ViperCli",
-     "#185",
-     "MERGED",
-     "critic pass: close memo false-green/invalidation holes + visible vtens",
-     "2026-12-30T19:45"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ]
    ]
   },
