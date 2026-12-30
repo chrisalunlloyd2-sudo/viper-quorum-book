@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T07:44:40",
+ "generated": "2026-12-30T07:57:55",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "1",
+   "value": "0",
    "tone": "info"
   },
   {
@@ -23,38 +23,10 @@
    "rows": [
     [
      "viper-scripts",
-     "#677",
-     "OPEN",
-     "Atomic writes: remaining 32 sites via shared helper (Batch 2)",
-     "2026-11-27T20:22"
-    ],
-    [
-     "viper-scripts",
-     "#664",
-     "MERGED",
-     "refactor: edit-distance prior lifts hard-decoy accuracy 27% -> 61%",
-     "2026-11-02T11:57"
-    ],
-    [
-     "viper-scripts",
-     "#663",
-     "MERGED",
-     "refactor: miner, held-out eval, batch commit (n-gram 83% vs LSTM 76%)",
-     "2026-11-01T23:37"
-    ],
-    [
-     "viper-scripts",
-     "#662",
-     "MERGED",
-     "refactor_db: sqlite rewrites + LSTM reranker",
-     "2026-11-01T21:08"
-    ],
-    [
-     "viper-scripts",
-     "#661",
-     "MERGED",
-     "ngram_braid: two-level braid (token + document), MoE as high weight",
-     "2026-11-01T17:21"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ],
     [
      "ArchivalMoe",
