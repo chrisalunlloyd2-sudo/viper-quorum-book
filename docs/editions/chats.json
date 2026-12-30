@@ -2,7 +2,7 @@
  "id": "chats",
  "title": "Local chats",
  "summary": "Activity of the local chat surface; text is shown only behind a verified backup and a scrub.",
- "generated": "2026-12-29T23:43:51",
+ "generated": "2026-12-29T23:53:24",
  "blocks": [
   {
    "type": "stat",
