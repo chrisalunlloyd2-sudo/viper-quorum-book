@@ -2,25 +2,24 @@
  "id": "chats",
  "title": "Local chats",
  "summary": "Activity of the local chat surface; text is shown only behind a verified backup and a scrub.",
- "generated": "2026-12-29T18:04:19",
+ "generated": "2026-12-29T18:25:05",
  "blocks": [
   {
    "type": "stat",
    "label": "turns in the last 24 h",
-   "value": "2",
+   "value": "4",
    "tone": "info"
   },
   {
    "type": "stat",
    "label": "turns recorded, all time",
-   "value": "7622",
+   "value": "7624",
    "tone": "info"
   },
   {
    "type": "spark",
    "label": "turns per day, last 14 days",
    "values": [
-    1.0,
     5.0,
     2.0,
     12.0,
@@ -33,6 +32,7 @@
     77.0,
     2.0,
     13.0,
+    2.0,
     2.0
    ],
    "unit": ""
@@ -53,9 +53,9 @@
    ],
    "rows": [
     [
-     "2026-12-29T13:57",
+     "2026-12-30T01:21",
      "MOE",
-     "Moe has 4 tasks queued already \u2014 wait for one to finish. (x1849)"
+     "Moe has 4 tasks queued already \u2014 wait for one to finish. (x1851)"
     ],
     [
      "2026-12-28T05:50",
@@ -85,7 +85,7 @@
     [
      "2026-10-09T22:05",
      "MOE",
-     "[Moe bridge restarted -- the backend had exited. Resend that.] (x720)"
+     "[Moe bridge restarted -- the backend had exited. Resend that.] (x718)"
     ],
     [
      "2026-09-26T11:56",
