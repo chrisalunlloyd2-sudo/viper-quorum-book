@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-29T20:35:26",
+ "generated": "2026-12-29T20:43:56",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "0",
+   "value": "1",
    "tone": "info"
   },
   {
@@ -23,31 +23,80 @@
    "rows": [
     [
      "viper-scripts",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#677",
+     "OPEN",
+     "Atomic writes: remaining 32 sites via shared helper (Batch 2)",
+     "2026-11-27T20:22"
+    ],
+    [
+     "viper-scripts",
+     "#664",
+     "MERGED",
+     "refactor: edit-distance prior lifts hard-decoy accuracy 27% -> 61%",
+     "2026-11-02T11:57"
+    ],
+    [
+     "viper-scripts",
+     "#663",
+     "MERGED",
+     "refactor: miner, held-out eval, batch commit (n-gram 83% vs LSTM 76%)",
+     "2026-11-01T23:37"
+    ],
+    [
+     "viper-scripts",
+     "#662",
+     "MERGED",
+     "refactor_db: sqlite rewrites + LSTM reranker",
+     "2026-11-01T21:08"
+    ],
+    [
+     "viper-scripts",
+     "#661",
+     "MERGED",
+     "ngram_braid: two-level braid (token + document), MoE as high weight",
+     "2026-11-01T17:21"
     ],
     [
      "ArchivalMoe",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#39",
+     "MERGED",
+     "kqml: claim mutating actions box-wide via action_claims",
+     "2026-12-06T14:34"
     ],
     [
      "ViperCli",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#174",
+     "MERGED",
+     "phase 2 tailnet: read-only status + golden HRW parity + director canon",
+     "2026-12-30T03:06"
     ],
     [
-     "viper-quorum-book",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "ViperCli",
+     "#173",
+     "MERGED",
+     "review hardening: unify pool/bridge IP+token checks in net_policy; cle",
+     "2026-12-30T02:20"
+    ],
+    [
+     "ViperCli",
+     "#172",
+     "MERGED",
+     "phase 2 net: extract G0 net_policy leaf shared by p2p_pool + ariaone_b",
+     "2026-12-30T02:15"
+    ],
+    [
+     "ViperCli",
+     "#171",
+     "MERGED",
+     "phase 2 HDC: five-layer schema + conformance tests; ReceiptBook PathLi",
+     "2026-12-30T00:15"
+    ],
+    [
+     "ViperCli",
+     "#170",
+     "CLOSED",
+     "phase 2 HDC: five-layer schema + conformance tests; ReceiptBook PathLi",
+     "2026-12-30T00:14"
     ]
    ]
   },

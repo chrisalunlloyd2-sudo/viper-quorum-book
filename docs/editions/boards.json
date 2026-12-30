@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2026-12-29T20:35:32",
+ "generated": "2026-12-29T20:43:56",
  "blocks": [
   {
    "type": "stat",
@@ -160,6 +160,18 @@
    ],
    "rows": [
     [
+     "[2026-12-29T20:40:03] stream.py missing 32100s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused'"
+    ],
+    [
+     "[2026-12-29T20:40:03] kqml_bridge.py missing 32100s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pa"
+    ],
+    [
+     "[2026-12-29T20:40:03] eternal_guardian.py missing 32100s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7"
+    ],
+    [
+     "[2026-12-29T20:40:03] cpu_governor.py missing 32100s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'p"
+    ],
+    [
      "[2026-12-29T20:35:28] stream.py missing 31823s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused'"
     ],
     [
@@ -182,18 +194,6 @@
     ],
     [
      "[2026-12-29T20:31:05] cpu_governor.py missing 31512s score 0.34 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'p"
-    ],
-    [
-     "[2026-12-29T20:25:04] stream.py missing 31200s score 0.80 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-29T20:25:04] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
-    ],
-    [
-     "[2026-12-29T20:25:04] kqml_bridge.py missing 31200s score 0.80 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'pau"
-    ],
-    [
-     "[2026-12-29T20:25:04] RUST-SHADOW disagrees on kqml_bridge.py: rust AFFIRM vs python hold"
     ]
    ]
   }
