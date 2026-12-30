@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T05:43:40",
+ "generated": "2026-12-30T05:54:06",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "2",
+   "value": "3",
    "tone": "info"
   },
   {
@@ -65,6 +65,13 @@
     ],
     [
      "ViperCli",
+     "#178",
+     "OPEN",
+     "test: retune check_prereqs ARTIFACTS pins to the shipped 23 (23 not 11",
+     "2026-12-30T12:53"
+    ],
+    [
+     "ViperCli",
      "#177",
      "OPEN",
      "docs(ch9): restamp textbook Ch 9 to a3d5bae + VC-165 gate record",
@@ -90,13 +97,6 @@
      "MERGED",
      "phase 2 tailnet: read-only status + golden HRW parity + director canon",
      "2026-12-30T03:06"
-    ],
-    [
-     "ViperCli",
-     "#173",
-     "MERGED",
-     "review hardening: unify pool/bridge IP+token checks in net_policy; cle",
-     "2026-12-30T02:20"
     ]
    ]
   },
@@ -112,7 +112,7 @@
     [
      "viper-scripts",
      "backup-2026-12-04",
-     "973 ahead/behind 0"
+     "974 ahead/behind 0"
     ]
    ]
   },
