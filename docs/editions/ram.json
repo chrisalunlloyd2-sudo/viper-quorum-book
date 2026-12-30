@@ -2,12 +2,12 @@
  "id": "ram",
  "title": "Free RAM and the gates",
  "summary": "The one number most gates read, over the last day, with every threshold beside it.",
- "generated": "2026-12-30T12:33:45",
+ "generated": "2026-12-30T12:43:26",
  "blocks": [
   {
    "type": "stat",
    "label": "free now (MB)",
-   "value": "4034",
+   "value": "3063",
    "tone": "good"
   },
   {
@@ -183,7 +183,8 @@
     2729.0,
     3737.0,
     2260.0,
-    4034.0
+    4034.0,
+    3063.0
    ],
    "unit": "MB"
   },
