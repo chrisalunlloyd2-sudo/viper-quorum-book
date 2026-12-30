@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T07:13:59",
+ "generated": "2026-12-30T07:44:40",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "3",
+   "value": "1",
    "tone": "info"
   },
   {
@@ -58,45 +58,24 @@
     ],
     [
      "ArchivalMoe",
-     "#39",
-     "MERGED",
-     "kqml: claim mutating actions box-wide via action_claims",
-     "2026-12-06T14:34"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ],
     [
      "ViperCli",
-     "#183",
-     "MERGED",
-     "phase 2 B2: burn hdc_brain->vtensor upward edge (10->9) via injected G",
-     "2026-12-30T14:00"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ],
     [
-     "ViperCli",
-     "#182",
-     "OPEN",
-     "REBASED #120: Harden chat recall and align lattice inference roadmap (",
-     "2026-12-30T13:57"
-    ],
-    [
-     "ViperCli",
-     "#181",
-     "MERGED",
-     "VC-G6: retune strict-open census pins (singles_census.py) + stats_proo",
-     "2026-12-30T14:07"
-    ],
-    [
-     "ViperCli",
-     "#180",
-     "OPEN",
-     "test: check_prereqs ARTIFACTS parity derived from Makefile fast-prereq",
-     "2026-12-30T14:07"
-    ],
-    [
-     "ViperCli",
-     "#179",
-     "MERGED",
-     "memo: canonical JUnit nodeid resolution for harness --memo",
-     "2026-12-30T12:55"
+     "viper-quorum-book",
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ]
    ]
   },
