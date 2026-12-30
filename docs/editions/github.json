@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T05:54:06",
+ "generated": "2026-12-30T06:03:27",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "3",
+   "value": "2",
    "tone": "info"
   },
   {
@@ -65,17 +65,24 @@
     ],
     [
      "ViperCli",
+     "#179",
+     "MERGED",
+     "memo: canonical JUnit nodeid resolution for harness --memo",
+     "2026-12-30T12:55"
+    ],
+    [
+     "ViperCli",
      "#178",
-     "OPEN",
+     "MERGED",
      "test: retune check_prereqs ARTIFACTS pins to the shipped 23 (23 not 11",
-     "2026-12-30T12:53"
+     "2026-12-30T13:00"
     ],
     [
      "ViperCli",
      "#177",
      "OPEN",
      "docs(ch9): restamp textbook Ch 9 to a3d5bae + VC-165 gate record",
-     "2026-12-30T12:16"
+     "2026-12-30T13:00"
     ],
     [
      "ViperCli",
@@ -90,13 +97,6 @@
      "MERGED",
      "fast-prereqs: build the 11 reader bins (gate-bins was wired to nothing",
      "2026-12-30T12:10"
-    ],
-    [
-     "ViperCli",
-     "#174",
-     "MERGED",
-     "phase 2 tailnet: read-only status + golden HRW parity + director canon",
-     "2026-12-30T03:06"
     ]
    ]
   },
@@ -112,7 +112,7 @@
     [
      "viper-scripts",
      "backup-2026-12-04",
-     "974 ahead/behind 0"
+     "975 ahead/behind 0"
     ]
    ]
   },
