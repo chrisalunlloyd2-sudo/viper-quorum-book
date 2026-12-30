@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T05:03:28",
+ "generated": "2026-12-30T05:13:25",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "2",
+   "value": "1",
    "tone": "info"
   },
   {
@@ -65,10 +65,17 @@
     ],
     [
      "ViperCli",
+     "#176",
+     "MERGED",
+     "continuous round: HRW deterministic corpus proof + content-addressed t",
+     "2026-12-30T12:10"
+    ],
+    [
+     "ViperCli",
      "#175",
-     "OPEN",
+     "MERGED",
      "fast-prereqs: build the 11 reader bins (gate-bins was wired to nothing",
-     "2026-12-30T06:37"
+     "2026-12-30T12:10"
     ],
     [
      "ViperCli",
@@ -90,13 +97,6 @@
      "MERGED",
      "phase 2 net: extract G0 net_policy leaf shared by p2p_pool + ariaone_b",
      "2026-12-30T02:15"
-    ],
-    [
-     "ViperCli",
-     "#171",
-     "MERGED",
-     "phase 2 HDC: five-layer schema + conformance tests; ReceiptBook PathLi",
-     "2026-12-30T00:15"
     ]
    ]
   },
