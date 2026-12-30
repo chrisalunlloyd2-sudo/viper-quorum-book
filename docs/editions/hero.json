@@ -2,7 +2,7 @@
  "id": "hero",
  "title": "Hero training",
  "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
- "generated": "2026-12-06T16:09:31",
+ "generated": "2026-12-29T18:04:18",
  "blocks": [
   {
    "type": "stat",
@@ -13,13 +13,13 @@
   {
    "type": "stat",
    "label": "last launch",
-   "value": "2026-12-06T14:43:19",
+   "value": "2026-12-29T17:57:56",
    "tone": "info"
   },
   {
    "type": "stat",
    "label": "free at launch (MB)",
-   "value": "[3839, 3670]",
+   "value": "[3715, 3515]",
    "tone": "info"
   },
   {
@@ -30,19 +30,19 @@
    ],
    "rows": [
     [
-     "[gated] done in 1058s {\"ok\": true, \"steps\": 24, \"secs\": 303.6, \"loss_first\": 1.9089, \"loss_last\": 2.1353, \"loss_slope\": 0.010817, \"window\": 60, \"verdict\": \"loss climbing\", \"signals\": [\"adapter_regressed\"]}"
+     "[gated] done in 684s {\"ok\": true, \"steps\": 18, \"secs\": 408.6, \"loss_first\": 0.1035, \"loss_last\": 1.8456, \"loss_slope\": -0.008323, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=7 batches=3 batch=2 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ],
     [
-     "[gated] done in 426s {\"ok\": true, \"steps\": 28, \"secs\": 303.4, \"loss_first\": 2.2889, \"loss_last\": 1.2253, \"loss_slope\": -0.006052, \"window\": 60, \"verdict\": \"loss falling\", \"signals\": [\"adapter_trained\"]}"
+     "[gated] done in 436s {\"ok\": true, \"steps\": 10, \"secs\": 415.4, \"loss_first\": 0.0063, \"loss_last\": 2.4789, \"loss_slope\": -0.000109, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=4 batches=2 batch=2 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ],
     [
-     "[gated] done in 342s {\"ok\": true, \"steps\": 52, \"secs\": 320.7, \"loss_first\": 0.7113, \"loss_last\": 0.5778, \"loss_slope\": 0.000801, \"window\": 60, \"verdict\": \"loss falling\", \"signals\": [\"adapter_trained\"]}"
+     "[gated] done in 843s {\"ok\": true, \"steps\": 1, \"secs\": 760.5, \"loss_first\": 0.0229, \"loss_last\": 0.0229, \"loss_slope\": -0.000109, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=60 batches=8 batch=7 slope=+0.002750 t=+0.31 why=l)\", \"signals\": [\"adapter_trained\"]}"
     ],
     [
-     "[gated] done in 903s {\"ok\": true, \"steps\": 0, \"secs\": 0.0, \"verdict\": \"yielded: mic busy\", \"signals\": [], \"why\": \"mic busy: tinyllama:1.1b held it for the whole 902s wait (hero_kernel.batch)\"}"
+     "[gated] done in 438s {\"ok\": true, \"steps\": 39, \"secs\": 406.8, \"loss_first\": 2.4513, \"loss_last\": 2.7665, \"loss_slope\": 0.001646, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=12 batches=4 batch=3 slope=+0.000000 t=+0.00 why=w)\", \"signals\": [\"adapter_trained\"]}"
     ],
     [
-     "[gated] done in 398s {\"ok\": true, \"steps\": 31, \"secs\": 302.5, \"loss_first\": 1.8748, \"loss_last\": 1.8589, \"loss_slope\": 0.007178, \"window\": 60, \"verdict\": \"loss climbing\", \"signals\": [\"adapter_regressed\"]}"
+     "[gated] done in 573s {\"ok\": true, \"steps\": 6, \"secs\": 414.8, \"loss_first\": 0.0036, \"loss_last\": 2.717, \"loss_slope\": 0.005725, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=2 batches=2 batch=1 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ]
    ]
   },
@@ -54,28 +54,28 @@
    ],
    "rows": [
     [
-     "[2026-12-06T11:03:07] LAUNCHED hero batch wrapper pid 26912; free 3155/3091 MB (gate 2450)"
+     "[2026-12-29T14:27:47] LAUNCHED hero batch wrapper pid 11880; free 4220/3986 MB (gate 2000)"
     ],
     [
-     "[2026-12-06T11:03:07] LAUNCHED hero batch wrapper pid 29008; free 4537/3859 MB (gate 2450)"
+     "[2026-12-29T14:58:10] LAUNCHED hero batch wrapper pid 3576; free 2863/2914 MB (gate 2000)"
     ],
     [
-     "[2026-12-06T14:36:58] LAUNCHED hero batch wrapper pid 37404; free 2811/2601 MB (gate 2450)"
+     "[2026-12-29T15:27:42] LAUNCHED hero batch wrapper pid 18532; free 3353/3359 MB (gate 2000)"
     ],
     [
-     "[2026-12-06T14:36:58] LAUNCHED hero batch wrapper pid 23712; free 2805/2611 MB (gate 2450)"
+     "[2026-12-29T15:58:44] LAUNCHED hero batch wrapper pid 16028; free 4289/3843 MB (gate 2000)"
     ],
     [
-     "[2026-12-06T14:37:10] ERROR The process cannot access the file 'C:\\Viper\\databases\\aegis\\hero_ramgate.json' because it is being used by another process."
+     "[2026-12-29T16:27:55] LAUNCHED hero batch wrapper pid 80432; free 2897/2911 MB (gate 2000)"
     ],
     [
-     "[2026-12-06T14:37:42] LAUNCHED hero batch wrapper pid 6972; free 4169/2612 MB (gate 2450)"
+     "[2026-12-29T16:57:48] LAUNCHED hero batch wrapper pid 88104; free 2582/2871 MB (gate 2000)"
     ],
     [
-     "[2026-12-06T14:37:43] ERROR The process cannot access the file 'C:\\Viper\\locks\\hero_train.lock' because it is being used by another process."
+     "[2026-12-29T17:27:46] LAUNCHED hero batch wrapper pid 4072; free 2649/2607 MB (gate 2000)"
     ],
     [
-     "[2026-12-06T14:45:24] LAUNCHED hero batch wrapper pid 36036; free 3839/3670 MB (gate 2450)"
+     "[2026-12-29T17:57:56] LAUNCHED hero batch wrapper pid 46800; free 3715/3515 MB (gate 2000)"
     ]
    ]
   },
