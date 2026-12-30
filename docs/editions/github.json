@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T10:33:28",
+ "generated": "2026-12-30T10:43:21",
  "blocks": [
   {
    "type": "stat",
@@ -65,6 +65,13 @@
     ],
     [
      "ViperCli",
+     "#185",
+     "OPEN",
+     "critic pass: close memo false-green/invalidation holes + visible vtens",
+     "2026-12-30T17:35"
+    ],
+    [
+     "ViperCli",
      "#184",
      "OPEN",
      "docs(ch9): restamp textbook Ch 9 to 3e2bdea + SUPERSEDES-177",
@@ -90,13 +97,6 @@
      "MERGED",
      "VC-G6: retune strict-open census pins (singles_census.py) + stats_proo",
      "2026-12-30T14:07"
-    ],
-    [
-     "ViperCli",
-     "#180",
-     "OPEN",
-     "test: check_prereqs ARTIFACTS parity derived from Makefile fast-prereq",
-     "2026-12-30T17:22"
     ]
    ]
   },
