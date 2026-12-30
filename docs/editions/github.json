@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T12:43:26",
+ "generated": "2026-12-30T12:53:27",
  "blocks": [
   {
    "type": "stat",
@@ -65,10 +65,17 @@
     ],
     [
      "ViperCli",
-     "#185",
+     "#186",
      "OPEN",
+     "skip-audit: revert the EXE ceiling 6 -> 4 (the gap it covered is close",
+     "2026-12-30T19:49"
+    ],
+    [
+     "ViperCli",
+     "#185",
+     "MERGED",
      "critic pass: close memo false-green/invalidation holes + visible vtens",
-     "2026-12-30T17:35"
+     "2026-12-30T19:45"
     ],
     [
      "ViperCli",
@@ -90,13 +97,6 @@
      "OPEN",
      "REBASED #120: Harden chat recall and align lattice inference roadmap (",
      "2026-12-30T17:22"
-    ],
-    [
-     "ViperCli",
-     "#181",
-     "MERGED",
-     "VC-G6: retune strict-open census pins (singles_census.py) + stats_proo",
-     "2026-12-30T14:07"
     ]
    ]
   },
@@ -112,7 +112,7 @@
     [
      "viper-scripts",
      "backup-2026-12-04",
-     "981 ahead/behind 0"
+     "983 ahead/behind 0"
     ]
    ]
   },
