@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-29T20:03:23",
+ "generated": "2026-12-29T20:13:23",
  "blocks": [
   {
    "type": "stat",
@@ -65,6 +65,13 @@
     ],
     [
      "ViperCli",
+     "#174",
+     "MERGED",
+     "phase 2 tailnet: read-only status + golden HRW parity + director canon",
+     "2026-12-30T03:06"
+    ],
+    [
+     "ViperCli",
      "#173",
      "MERGED",
      "review hardening: unify pool/bridge IP+token checks in net_policy; cle",
@@ -90,13 +97,6 @@
      "CLOSED",
      "phase 2 HDC: five-layer schema + conformance tests; ReceiptBook PathLi",
      "2026-12-30T00:14"
-    ],
-    [
-     "ViperCli",
-     "#169",
-     "MERGED",
-     "health_metrics: refuse a taken port on Windows too",
-     "2026-12-29T20:04"
     ]
    ]
   },
