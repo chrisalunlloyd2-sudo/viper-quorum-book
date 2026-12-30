@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T16:44:23",
+ "generated": "2026-12-30T16:53:29",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "1",
+   "value": "2",
    "tone": "info"
   },
   {
@@ -65,6 +65,13 @@
     ],
     [
      "ViperCli",
+     "#190",
+     "OPEN",
+     "REBASED #120 on master 1bd0463 (+ratchet): Harden chat recall and docu",
+     "2026-12-30T23:51"
+    ],
+    [
+     "ViperCli",
      "#189",
      "MERGED",
      "critic M7/L1/L5: HRW dedupe parity + bounded JUnit XML + BLOCKED detai",
@@ -90,13 +97,6 @@
      "MERGED",
      "skip-audit: revert the EXE ceiling 6 -> 4 (the gap it covered is close",
      "2026-12-30T20:23"
-    ],
-    [
-     "ViperCli",
-     "#185",
-     "MERGED",
-     "critic pass: close memo false-green/invalidation holes + visible vtens",
-     "2026-12-30T19:45"
     ]
    ]
   },
