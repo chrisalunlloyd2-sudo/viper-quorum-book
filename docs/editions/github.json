@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T09:26:25",
+ "generated": "2026-12-31T09:35:48",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "7",
+   "value": "0",
    "tone": "info"
   },
   {
@@ -23,80 +23,31 @@
    "rows": [
     [
      "viper-scripts",
-     "#691",
-     "OPEN",
-     "VS-ARCH-1: evacuate viper-scripts root \u2014 999 history artifacts + 55 PA",
-     "2026-12-31T07:50"
-    ],
-    [
-     "viper-scripts",
-     "#677",
-     "OPEN",
-     "Atomic writes: remaining 32 sites via shared helper (Batch 2)",
-     "2026-11-27T20:22"
-    ],
-    [
-     "viper-scripts",
-     "#664",
-     "MERGED",
-     "refactor: edit-distance prior lifts hard-decoy accuracy 27% -> 61%",
-     "2026-11-02T11:57"
-    ],
-    [
-     "viper-scripts",
-     "#663",
-     "MERGED",
-     "refactor: miner, held-out eval, batch commit (n-gram 83% vs LSTM 76%)",
-     "2026-11-01T23:37"
-    ],
-    [
-     "viper-scripts",
-     "#662",
-     "MERGED",
-     "refactor_db: sqlite rewrites + LSTM reranker",
-     "2026-11-01T21:08"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ],
     [
      "ArchivalMoe",
-     "#39",
-     "MERGED",
-     "kqml: claim mutating actions box-wide via action_claims",
-     "2026-12-06T14:34"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ],
     [
      "ViperCli",
-     "#208",
-     "OPEN",
-     "VC-ARCH-6: re-register PR #199 in the layer model + per-crate rust / s",
-     "2026-12-31T14:09"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ],
     [
-     "ViperCli",
-     "#207",
-     "OPEN",
-     "arch(gguf+chat): VC-ARCH-3 carve \u2014 gk_* kernels into rust/vinfer, chat",
-     "2026-12-31T13:50"
-    ],
-    [
-     "ViperCli",
-     "#206",
-     "OPEN",
-     "tests: pool job-bits parity runs on POSIX by building the ariaone hdc ",
-     "2026-12-31T13:36"
-    ],
-    [
-     "ViperCli",
-     "#205",
-     "OPEN",
-     "VC-ARCH-1: gate env isolation, --memo, slow manifest by duration (gate",
-     "2026-12-31T13:34"
-    ],
-    [
-     "ViperCli",
-     "#204",
-     "OPEN",
-     "Claude/vnet",
-     "2026-12-31T12:59"
+     "viper-quorum-book",
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ]
    ]
   },
