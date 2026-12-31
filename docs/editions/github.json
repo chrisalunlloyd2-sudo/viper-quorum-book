@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T17:43:24",
+ "generated": "2026-12-30T17:54:51",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "2",
+   "value": "3",
    "tone": "info"
   },
   {
@@ -65,6 +65,13 @@
     ],
     [
      "ViperCli",
+     "#191",
+     "OPEN",
+     "VC-G16: rebase #153 (round3 v2 proot/tailnet + endgame cutover + v3 mo",
+     "2026-12-31T00:53"
+    ],
+    [
+     "ViperCli",
      "#190",
      "OPEN",
      "REBASED #120 on master 1bd0463 (+ratchet): Harden chat recall and docu",
@@ -90,13 +97,6 @@
      "CLOSED",
      "layer-ratchet: python ceiling 335076 -> 335171 (master was 95 LOC over",
      "2026-12-30T20:44"
-    ],
-    [
-     "ViperCli",
-     "#186",
-     "MERGED",
-     "skip-audit: revert the EXE ceiling 6 -> 4 (the gap it covered is close",
-     "2026-12-30T20:23"
     ]
    ]
   },
