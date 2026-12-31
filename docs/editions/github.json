@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-30T23:13:23",
+ "generated": "2026-12-30T23:23:24",
  "blocks": [
   {
    "type": "stat",
@@ -82,7 +82,7 @@
      "#193",
      "OPEN",
      "VC-G15: fix pytest-fast base reds (Termux scratch paths, ngram slice p",
-     "2026-12-31T05:02"
+     "2026-12-31T06:18"
     ],
     [
      "ViperCli",
