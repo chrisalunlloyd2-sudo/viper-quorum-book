@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2026-12-30T23:54:37",
+ "generated": "2026-12-31T00:04:33",
  "blocks": [
   {
    "type": "stat",
@@ -160,6 +160,30 @@
    ],
    "rows": [
     [
+     "[2026-12-31T00:00:06] stream.py missing 10202s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused'"
+    ],
+    [
+     "[2026-12-31T00:00:06] kqml_bridge.py missing 10202s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pa"
+    ],
+    [
+     "[2026-12-31T00:00:06] eternal_guardian.py missing 10202s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7"
+    ],
+    [
+     "[2026-12-31T00:00:05] cpu_governor.py missing 10202s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'p"
+    ],
+    [
+     "[2026-12-30T23:55:16] stream.py missing 9905s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
+     "[2026-12-30T23:55:15] kqml_bridge.py missing 9905s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pau"
+    ],
+    [
+     "[2026-12-30T23:55:15] eternal_guardian.py missing 9905s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7,"
+    ],
+    [
+     "[2026-12-30T23:55:14] cpu_governor.py missing 9905s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pa"
+    ],
+    [
      "[2026-12-30T23:50:41] stream.py missing 9617s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
     ],
     [
@@ -170,30 +194,6 @@
     ],
     [
      "[2026-12-30T23:50:22] cpu_governor.py missing 9617s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pa"
-    ],
-    [
-     "[2026-12-30T23:45:03] stream.py missing 9299s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-30T23:45:03] kqml_bridge.py missing 9299s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pau"
-    ],
-    [
-     "[2026-12-30T23:45:03] eternal_guardian.py missing 9299s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7,"
-    ],
-    [
-     "[2026-12-30T23:45:03] cpu_governor.py missing 9299s score 0.28 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pa"
-    ],
-    [
-     "[2026-12-30T23:40:04] stream.py missing 9000s score 0.27 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-30T23:40:04] kqml_bridge.py missing 9000s score 0.27 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pau"
-    ],
-    [
-     "[2026-12-30T23:40:04] eternal_guardian.py missing 9000s score 0.27 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7,"
-    ],
-    [
-     "[2026-12-30T23:40:04] cpu_governor.py missing 9000s score 0.27 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'pa"
     ]
    ]
   }
