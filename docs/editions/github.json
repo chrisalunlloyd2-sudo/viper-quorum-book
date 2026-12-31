@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T05:53:25",
+ "generated": "2026-12-31T06:04:31",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "4",
+   "value": "5",
    "tone": "info"
   },
   {
@@ -58,17 +58,31 @@
     ],
     [
      "ArchivalMoe",
-     "#39",
-     "MERGED",
-     "kqml: claim mutating actions box-wide via action_claims",
-     "2026-12-06T14:34"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
+    ],
+    [
+     "ViperCli",
+     "#204",
+     "OPEN",
+     "Claude/vnet",
+     "2026-12-31T12:59"
+    ],
+    [
+     "ViperCli",
+     "#203",
+     "OPEN",
+     "Claude/revive pad",
+     "2026-12-31T12:55"
     ],
     [
      "ViperCli",
      "#202",
      "OPEN",
      "ci: assign all ViperCli workflows to the local self-hosted agent (no G",
-     "2026-12-31T12:39"
+     "2026-12-31T12:57"
     ],
     [
      "ViperCli",
@@ -85,18 +99,11 @@
      "2026-12-31T11:40"
     ],
     [
-     "ViperCli",
-     "#199",
-     "MERGED",
-     "feat(endgame): parity rows 1-20 complete and vinfer mesh-sync + pq pro",
-     "2026-12-31T11:56"
-    ],
-    [
-     "ViperCli",
-     "#198",
-     "OPEN",
-     "VC-ARCH-5: VBC-1 shared vector contract + rust/tape F tape",
-     "2026-12-31T10:11"
+     "viper-quorum-book",
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ]
    ]
   },
@@ -112,7 +119,7 @@
     [
      "viper-scripts",
      "backup-2026-12-04",
-     "996 ahead/behind 0"
+     "1001 ahead/behind 0"
     ]
    ]
   },
