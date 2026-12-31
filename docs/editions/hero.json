@@ -2,7 +2,7 @@
  "id": "hero",
  "title": "Hero training",
  "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
- "generated": "2026-12-31T09:35:52",
+ "generated": "2026-12-31T09:53:25",
  "blocks": [
   {
    "type": "stat",
@@ -13,13 +13,13 @@
   {
    "type": "stat",
    "label": "last launch",
-   "value": "2026-12-31T09:02:43",
+   "value": "2026-12-31T09:48:03",
    "tone": "info"
   },
   {
    "type": "stat",
    "label": "free at launch (MB)",
-   "value": "[3992, 4021]",
+   "value": "[3098, 3165]",
    "tone": "info"
   },
   {
@@ -29,9 +29,6 @@
     "result line"
    ],
    "rows": [
-    [
-     "[gated] done in 758s {\"ok\": true, \"steps\": 15, \"secs\": 576.3, \"loss_first\": 0.0475, \"loss_last\": 0.0093, \"loss_slope\": -0.000325, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=5 batches=2 batch=2 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
-    ],
     [
      "[gated] done in 830s {\"ok\": true, \"steps\": 6, \"secs\": 412.6, \"loss_first\": 1.3317, \"loss_last\": 1.1824, \"loss_slope\": 0.006083, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=3 batches=3 batch=1 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ],
@@ -43,6 +40,9 @@
     ],
     [
      "[gated] done in 438s {\"ok\": true, \"steps\": 22, \"secs\": 416.6, \"loss_first\": 1.2534, \"loss_last\": 1.7202, \"loss_slope\": -0.001003, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=9 batches=3 batch=3 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
+    ],
+    [
+     "[gated] done in 2574s {\"ok\": true, \"steps\": 1, \"secs\": 673.5, \"loss_first\": 3.3055, \"loss_last\": 3.3055, \"loss_slope\": 0.001637, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=1 batches=1 batch=1 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ]
    ]
   },
@@ -53,9 +53,6 @@
     "line"
    ],
    "rows": [
-    [
-     "[2026-12-31T05:27:45] LAUNCHED hero batch wrapper pid 20560; free 3361/2771 MB (gate 2000)"
-    ],
     [
      "[2026-12-31T05:57:42] LAUNCHED hero batch wrapper pid 70160; free 2625/2607 MB (gate 2000)"
     ],
@@ -76,6 +73,9 @@
     ],
     [
      "[2026-12-31T09:02:43] LAUNCHED hero batch wrapper pid 77352; free 3992/4021 MB (gate 2000)"
+    ],
+    [
+     "[2026-12-31T09:48:03] LAUNCHED hero batch wrapper pid 49508; free 3098/3165 MB (gate 2000)"
     ]
    ]
   },
