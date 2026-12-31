@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T00:43:31",
+ "generated": "2026-12-31T00:53:24",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "6",
+   "value": "7",
    "tone": "info"
   },
   {
@@ -21,6 +21,13 @@
     "updated"
    ],
    "rows": [
+    [
+     "viper-scripts",
+     "#691",
+     "OPEN",
+     "VS-ARCH-1: evacuate viper-scripts root \u2014 999 history artifacts + 55 PA",
+     "2026-12-31T07:50"
+    ],
     [
      "viper-scripts",
      "#677",
@@ -48,13 +55,6 @@
      "MERGED",
      "refactor_db: sqlite rewrites + LSTM reranker",
      "2026-11-01T21:08"
-    ],
-    [
-     "viper-scripts",
-     "#661",
-     "MERGED",
-     "ngram_braid: two-level braid (token + document), MoE as high weight",
-     "2026-11-01T17:21"
     ],
     [
      "ArchivalMoe",
