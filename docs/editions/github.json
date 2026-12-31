@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T06:33:27",
+ "generated": "2026-12-31T06:43:26",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "4",
+   "value": "6",
    "tone": "info"
   },
   {
@@ -65,6 +65,20 @@
     ],
     [
      "ViperCli",
+     "#206",
+     "OPEN",
+     "tests: pool job-bits parity runs on POSIX by building the ariaone hdc ",
+     "2026-12-31T13:36"
+    ],
+    [
+     "ViperCli",
+     "#205",
+     "OPEN",
+     "VC-ARCH-1: gate env isolation, --memo, slow manifest by duration (gate",
+     "2026-12-31T13:34"
+    ],
+    [
+     "ViperCli",
      "#204",
      "OPEN",
      "Claude/vnet",
@@ -83,20 +97,6 @@
      "MERGED",
      "ci: assign all ViperCli workflows to the local self-hosted agent (no G",
      "2026-12-31T13:14"
-    ],
-    [
-     "ViperCli",
-     "#201",
-     "MERGED",
-     "close final 13 host-path failures: deterministic clock + absent-dep is",
-     "2026-12-31T11:42"
-    ],
-    [
-     "ViperCli",
-     "#200",
-     "MERGED",
-     "tests: hermetic scratch paths for vendor distill (D01/D02)",
-     "2026-12-31T11:40"
     ]
    ]
   },
