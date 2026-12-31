@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T11:43:27",
+ "generated": "2026-12-31T11:55:35",
  "blocks": [
   {
    "type": "stat",
@@ -68,7 +68,7 @@
      "#209",
      "OPEN",
      "Claude/obs",
-     "2026-12-31T18:35"
+     "2026-12-31T18:47"
     ],
     [
      "ViperCli",
