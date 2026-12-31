@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T00:15:01",
+ "generated": "2026-12-31T00:23:40",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "0",
+   "value": "6",
    "tone": "info"
   },
   {
@@ -23,31 +23,80 @@
    "rows": [
     [
      "viper-scripts",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#677",
+     "OPEN",
+     "Atomic writes: remaining 32 sites via shared helper (Batch 2)",
+     "2026-11-27T20:22"
+    ],
+    [
+     "viper-scripts",
+     "#664",
+     "MERGED",
+     "refactor: edit-distance prior lifts hard-decoy accuracy 27% -> 61%",
+     "2026-11-02T11:57"
+    ],
+    [
+     "viper-scripts",
+     "#663",
+     "MERGED",
+     "refactor: miner, held-out eval, batch commit (n-gram 83% vs LSTM 76%)",
+     "2026-11-01T23:37"
+    ],
+    [
+     "viper-scripts",
+     "#662",
+     "MERGED",
+     "refactor_db: sqlite rewrites + LSTM reranker",
+     "2026-11-01T21:08"
+    ],
+    [
+     "viper-scripts",
+     "#661",
+     "MERGED",
+     "ngram_braid: two-level braid (token + document), MoE as high weight",
+     "2026-11-01T17:21"
     ],
     [
      "ArchivalMoe",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#39",
+     "MERGED",
+     "kqml: claim mutating actions box-wide via action_claims",
+     "2026-12-06T14:34"
     ],
     [
      "ViperCli",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#195",
+     "OPEN",
+     "test(portability): gate/test portability remainders (VC-G15 #3/3)",
+     "2026-12-31T05:32"
     ],
     [
-     "viper-quorum-book",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "ViperCli",
+     "#194",
+     "OPEN",
+     "feat(numeric): vnumpy dtype promotion + bdi_fsm/voicehex fixups (VC-G1",
+     "2026-12-31T03:42"
+    ],
+    [
+     "ViperCli",
+     "#193",
+     "OPEN",
+     "VC-G15: fix pytest-fast base reds (Termux scratch paths, ngram slice p",
+     "2026-12-31T06:53"
+    ],
+    [
+     "ViperCli",
+     "#192",
+     "OPEN",
+     "feat(hebb): deterministic Hebbian + rotation-bound sequence memory (VC",
+     "2026-12-31T01:11"
+    ],
+    [
+     "ViperCli",
+     "#191",
+     "OPEN",
+     "VC-G16: rebase #153 (round3 v2 proot/tailnet + endgame cutover + v3 mo",
+     "2026-12-31T02:59"
     ]
    ]
   },
@@ -63,7 +112,7 @@
     [
      "viper-scripts",
      "backup-2026-12-04",
-     "unknown"
+     "996 ahead/behind 0"
     ]
    ]
   },
