@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T02:34:14",
+ "generated": "2026-12-31T02:43:47",
  "blocks": [
   {
    "type": "stat",
@@ -65,6 +65,13 @@
     ],
     [
      "ViperCli",
+     "#197",
+     "OPEN",
+     "VC-ARCH-4: context engine v3 \u2014 VFL3 verify/disasm, conductor, cross-st",
+     "2026-12-31T09:41"
+    ],
+    [
+     "ViperCli",
      "#196",
      "OPEN",
      "VC-ARCH-2: docs compiler - docs/cards + scripts/docs_build.py (ARCH_PL",
@@ -90,13 +97,6 @@
      "OPEN",
      "VC-G15: fix pytest-fast base reds (Termux scratch paths, ngram slice p",
      "2026-12-31T07:32"
-    ],
-    [
-     "ViperCli",
-     "#192",
-     "OPEN",
-     "feat(hebb): deterministic Hebbian + rotation-bound sequence memory (VC",
-     "2026-12-31T01:11"
     ]
    ]
   },
