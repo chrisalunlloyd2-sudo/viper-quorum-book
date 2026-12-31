@@ -2,7 +2,7 @@
  "id": "mining",
  "title": "Mining and the scribe",
  "summary": "Local models writing for the book, and what the deterministic scribe did with it.",
- "generated": "2026-12-31T15:14:15",
+ "generated": "2026-12-31T15:23:35",
  "blocks": [
   {
    "type": "stat",
@@ -25,7 +25,7 @@
   {
    "type": "stat",
    "label": "applied",
-   "value": "116",
+   "value": "117",
    "tone": "good"
   },
   {
@@ -37,7 +37,7 @@
   {
    "type": "stat",
    "label": "notes written by the mining pair",
-   "value": "114",
+   "value": "115",
    "tone": "info"
   },
   {
