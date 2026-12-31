@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T05:33:49",
+ "generated": "2026-12-31T05:43:34",
  "blocks": [
   {
    "type": "stat",
@@ -65,6 +65,13 @@
     ],
     [
      "ViperCli",
+     "#202",
+     "OPEN",
+     "ci: assign all ViperCli workflows to the local self-hosted agent (no G",
+     "2026-12-31T12:39"
+    ],
+    [
+     "ViperCli",
      "#201",
      "MERGED",
      "close final 13 host-path failures: deterministic clock + absent-dep is",
@@ -90,13 +97,6 @@
      "OPEN",
      "VC-ARCH-5: VBC-1 shared vector contract + rust/tape F tape",
      "2026-12-31T10:11"
-    ],
-    [
-     "ViperCli",
-     "#197",
-     "OPEN",
-     "VC-ARCH-4: context engine v3 \u2014 VFL3 verify/disasm, conductor, cross-st",
-     "2026-12-31T09:41"
     ]
    ]
   },
