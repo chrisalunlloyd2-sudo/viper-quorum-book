@@ -2,7 +2,7 @@
  "id": "hero",
  "title": "Hero training",
  "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
- "generated": "2026-12-31T12:03:25",
+ "generated": "2026-12-31T12:13:50",
  "blocks": [
   {
    "type": "stat",
@@ -30,9 +30,6 @@
    ],
    "rows": [
     [
-     "[gated] done in 2574s {\"ok\": true, \"steps\": 1, \"secs\": 673.5, \"loss_first\": 3.3055, \"loss_last\": 3.3055, \"loss_slope\": 0.001637, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=1 batches=1 batch=1 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
-    ],
-    [
      "[gated] done in 543s {\"ok\": true, \"steps\": 20, \"secs\": 419.7, \"loss_first\": 0.0051, \"loss_last\": 1.9216, \"loss_slope\": 0.000749, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=8 batches=4 batch=2 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ],
     [
@@ -43,6 +40,9 @@
     ],
     [
      "[gated] done in 470s {\"ok\": true, \"steps\": 42, \"secs\": 407.5, \"loss_first\": 0.0515, \"loss_last\": 2.0576, \"loss_slope\": -0.006921, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=17 batches=4 batch=4 slope=+0.000000 t=+0.00 why=w)\", \"signals\": [\"adapter_trained\"]}"
+    ],
+    [
+     "[gated] done in 900s {\"ok\": true, \"steps\": 8, \"secs\": 726.2, \"loss_first\": 0.0007, \"loss_last\": 1.9604, \"loss_slope\": -0.000509, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=3 batches=3 batch=1 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ]
    ]
   },
