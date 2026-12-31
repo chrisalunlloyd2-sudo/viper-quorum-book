@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2026-12-31T11:33:33",
+ "generated": "2026-12-31T11:43:31",
  "blocks": [
   {
    "type": "stat",
@@ -94,15 +94,15 @@
    "rows": [
     [
      "calm",
-     "0.45"
+     "0.46"
     ],
     [
      "missing_long",
-     "0.45"
+     "0.46"
     ],
     [
      "no_sitter",
-     "0.45"
+     "0.46"
     ],
     [
      "paused",
@@ -110,7 +110,7 @@
     ],
     [
      "ram",
-     "0.45"
+     "0.46"
     ]
    ]
   },
@@ -160,6 +160,12 @@
    ],
    "rows": [
     [
+     "[2026-12-31T11:40:03] stream.py missing 597s score 0.13 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': -0.4, 'paused':"
+    ],
+    [
+     "[2026-12-31T11:35:05] stream.py missing 298s score 0.13 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': -0.4, 'paused':"
+    ],
+    [
      "[2026-12-31T11:30:07] stream.py missing 0s score -0.19 -> hold {'missing_long': 0.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': -0.4, 'paused': "
     ],
     [
@@ -188,12 +194,6 @@
     ],
     [
      "[2026-12-31T11:25:03] SPAWNED eternal_guardian.py pid 71392"
-    ],
-    [
-     "[2026-12-31T11:25:03] eternal_guardian.py missing 3000s score 0.90 -> spawn {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7,"
-    ],
-    [
-     "[2026-12-31T11:25:03] SPAWNED cpu_governor.py pid 92464"
     ]
    ]
   }

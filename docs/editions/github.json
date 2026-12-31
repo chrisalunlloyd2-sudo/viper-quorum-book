@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T11:33:30",
+ "generated": "2026-12-31T11:43:27",
  "blocks": [
   {
    "type": "stat",
@@ -65,6 +65,13 @@
     ],
     [
      "ViperCli",
+     "#209",
+     "OPEN",
+     "Claude/obs",
+     "2026-12-31T18:35"
+    ],
+    [
+     "ViperCli",
      "#208",
      "OPEN",
      "VC-ARCH-6: re-register PR #199 in the layer model + per-crate rust / s",
@@ -90,13 +97,6 @@
      "OPEN",
      "VC-ARCH-1: gate env isolation, --memo, slow manifest by duration (gate",
      "2026-12-31T13:34"
-    ],
-    [
-     "ViperCli",
-     "#204",
-     "OPEN",
-     "Claude/vnet",
-     "2026-12-31T16:50"
     ]
    ]
   },
