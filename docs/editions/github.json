@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T06:04:31",
+ "generated": "2026-12-31T06:13:31",
  "blocks": [
   {
    "type": "stat",
@@ -58,10 +58,10 @@
     ],
     [
      "ArchivalMoe",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#39",
+     "MERGED",
+     "kqml: claim mutating actions box-wide via action_claims",
+     "2026-12-06T14:34"
     ],
     [
      "ViperCli",
@@ -97,13 +97,6 @@
      "MERGED",
      "tests: hermetic scratch paths for vendor distill (D01/D02)",
      "2026-12-31T11:40"
-    ],
-    [
-     "viper-quorum-book",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
     ]
    ]
   },
