@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T06:43:26",
+ "generated": "2026-12-31T06:54:52",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "6",
+   "value": "7",
    "tone": "info"
   },
   {
@@ -65,6 +65,13 @@
     ],
     [
      "ViperCli",
+     "#207",
+     "OPEN",
+     "arch(gguf+chat): VC-ARCH-3 carve \u2014 gk_* kernels into rust/vinfer, chat",
+     "2026-12-31T13:50"
+    ],
+    [
+     "ViperCli",
      "#206",
      "OPEN",
      "tests: pool job-bits parity runs on POSIX by building the ariaone hdc ",
@@ -90,13 +97,6 @@
      "OPEN",
      "Claude/revive pad",
      "2026-12-31T12:55"
-    ],
-    [
-     "ViperCli",
-     "#202",
-     "MERGED",
-     "ci: assign all ViperCli workflows to the local self-hosted agent (no G",
-     "2026-12-31T13:14"
     ]
    ]
   },
