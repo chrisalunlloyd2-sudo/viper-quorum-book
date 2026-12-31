@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T06:13:31",
+ "generated": "2026-12-31T06:23:30",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "5",
+   "value": "4",
    "tone": "info"
   },
   {
@@ -80,9 +80,9 @@
     [
      "ViperCli",
      "#202",
-     "OPEN",
+     "MERGED",
      "ci: assign all ViperCli workflows to the local self-hosted agent (no G",
-     "2026-12-31T12:57"
+     "2026-12-31T13:14"
     ],
     [
      "ViperCli",
