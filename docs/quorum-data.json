@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T19:23:22",
- "free_mb": 2715,
+ "generated": "2026-12-30T19:33:57",
+ "free_mb": 1213,
  "total_mb": 16319,
  "hebbian": {
   "status": {
@@ -369,18 +369,18 @@
  "gates": {
   "hero_ramgate": {
    "gate_mb": 2450,
-   "last_launch": "2026-12-30T18:57:44",
+   "last_launch": "2026-12-30T19:27:59",
    "last_free": [
-    4025,
-    4076
+    2301,
+    2351
    ],
    "cooldown_h": 3,
    "log": [
-    "[2026-12-30T16:22:48] LAUNCHED hero batch wrapper pid 84432; free 2751/2613 MB (gate 2000)",
     "[2026-12-30T16:52:42] LAUNCHED hero batch wrapper pid 91324; free 2316/2328 MB (gate 2000)",
     "[2026-12-30T17:27:47] LAUNCHED hero batch wrapper pid 82004; free 2130/2231 MB (gate 2000)",
     "[2026-12-30T17:58:12] LAUNCHED hero batch wrapper pid 38072; free 4251/4212 MB (gate 2000)",
-    "[2026-12-30T18:57:44] LAUNCHED hero batch wrapper pid 22460; free 4025/4076 MB (gate 2000)"
+    "[2026-12-30T18:57:44] LAUNCHED hero batch wrapper pid 22460; free 4025/4076 MB (gate 2000)",
+    "[2026-12-30T19:28:02] LAUNCHED hero batch wrapper pid 60648; free 2301/2351 MB (gate 2000)"
    ]
   },
   "restart_queue": {
@@ -411,12 +411,12 @@
    "live": true
   },
   "hive": {
-   "throttle": 5.78,
-   "tier_ceiling": 2,
-   "scheduled": 62,
-   "shed": 95,
-   "reason": "box quiet, 16% RAM free (-0.5%/min) \u2014 easing back",
-   "heartbeat": "2026-12-30T19:23:09"
+   "throttle": 8.0,
+   "tier_ceiling": 1,
+   "scheduled": 28,
+   "shed": 129,
+   "reason": "memory tight: 7.6% free",
+   "heartbeat": "2026-12-30T19:33:35"
   },
   "hive_shed_line_mb": 2447
  },
@@ -501,23 +501,23 @@
   {
    "cell": "aria_hermes_gateway",
    "tier": 1,
-   "last_run": "2026-12-30T19:21:28",
+   "last_run": "2026-12-30T19:31:45",
    "ok": true,
-   "runs": 71,
+   "runs": 75,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.05,
    "retired": false
   },
   {
    "cell": "aria_mining_agent",
    "tier": 1,
-   "last_run": "2026-12-30T19:21:28",
+   "last_run": "2026-12-30T19:27:14",
    "ok": true,
-   "runs": 28,
+   "runs": 29,
    "fails": 0,
    "streak": 0,
-   "secs": 0.01,
+   "secs": 0.09,
    "retired": false
   },
   {
@@ -611,23 +611,23 @@
   {
    "cell": "heartbeat_healer",
    "tier": 1,
-   "last_run": "2026-12-30T19:22:12",
+   "last_run": "2026-12-30T19:29:29",
    "ok": true,
-   "runs": 30,
+   "runs": 33,
    "fails": 0,
    "streak": 0,
-   "secs": 0.14,
+   "secs": 0.09,
    "retired": false
   },
   {
    "cell": "hermes_watchdog",
    "tier": 1,
-   "last_run": "2026-12-30T19:22:13",
+   "last_run": "2026-12-30T19:31:46",
    "ok": true,
-   "runs": 66,
+   "runs": 70,
    "fails": 0,
    "streak": 0,
-   "secs": 0.18,
+   "secs": 0.04,
    "retired": false
   },
   {
@@ -644,23 +644,23 @@
   {
    "cell": "integration_hardener",
    "tier": 1,
-   "last_run": "2026-12-30T19:21:28",
+   "last_run": "2026-12-30T19:31:45",
    "ok": true,
-   "runs": 72,
+   "runs": 76,
    "fails": 0,
    "streak": 0,
-   "secs": 0.51,
+   "secs": 0.55,
    "retired": false
   },
   {
    "cell": "local_brain",
    "tier": 1,
-   "last_run": "2026-12-30T19:22:12",
+   "last_run": "2026-12-30T19:31:45",
    "ok": true,
-   "runs": 3,
+   "runs": 7,
    "fails": 0,
    "streak": 0,
-   "secs": 0.27,
+   "secs": 0.05,
    "retired": false
   },
   {
@@ -699,45 +699,45 @@
   {
    "cell": "nyx_queue",
    "tier": 1,
-   "last_run": "2026-12-30T19:21:28",
+   "last_run": "2026-12-30T19:31:45",
    "ok": true,
-   "runs": 71,
+   "runs": 75,
    "fails": 0,
    "streak": 0,
-   "secs": 0.04,
+   "secs": 0.06,
    "retired": false
   },
   {
    "cell": "ollama_guard",
    "tier": 1,
-   "last_run": "2026-12-30T19:13:00",
+   "last_run": "2026-12-30T19:31:00",
    "ok": true,
-   "runs": 66,
+   "runs": 67,
    "fails": 0,
    "streak": 0,
-   "secs": 0.02,
+   "secs": 0.4,
    "retired": false
   },
   {
    "cell": "path_resolver",
    "tier": 1,
-   "last_run": "2026-12-30T17:22:50",
+   "last_run": "2026-12-30T19:33:05",
    "ok": true,
-   "runs": 2,
+   "runs": 5,
    "fails": 0,
    "streak": 0,
-   "secs": 0.63,
+   "secs": 0.4,
    "retired": false
   },
   {
    "cell": "priority_arbiter",
    "tier": 1,
-   "last_run": "2026-12-30T19:22:10",
+   "last_run": "2026-12-30T19:31:45",
    "ok": true,
-   "runs": 70,
+   "runs": 74,
    "fails": 0,
    "streak": 0,
-   "secs": 0.51,
+   "secs": 0.04,
    "retired": false
   },
   {
@@ -754,12 +754,12 @@
   {
    "cell": "ram_steward",
    "tier": 1,
-   "last_run": "2026-12-30T19:15:21",
+   "last_run": "2026-12-30T19:24:42",
    "ok": true,
-   "runs": 10,
+   "runs": 11,
    "fails": 0,
    "streak": 0,
-   "secs": 0.92,
+   "secs": 1.42,
    "retired": false
   },
   {
@@ -776,12 +776,12 @@
   {
    "cell": "stub_guard",
    "tier": 1,
-   "last_run": "2026-12-30T19:19:59",
+   "last_run": "2026-12-30T19:24:42",
    "ok": true,
-   "runs": 57,
+   "runs": 58,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 0.0,
    "retired": false
   },
   {
@@ -798,12 +798,12 @@
   {
    "cell": "win_state",
    "tier": 1,
-   "last_run": "2026-12-30T19:21:28",
+   "last_run": "2026-12-30T19:27:16",
    "ok": true,
-   "runs": 28,
+   "runs": 29,
    "fails": 0,
    "streak": 0,
-   "secs": 0.0,
+   "secs": 0.02,
    "retired": false
   },
   {
@@ -875,12 +875,12 @@
   {
    "cell": "conveyor",
    "tier": 2,
-   "last_run": "2026-12-30T19:20:58",
+   "last_run": "2026-12-30T19:31:00",
    "ok": true,
-   "runs": 31,
+   "runs": 34,
    "fails": 0,
    "streak": 0,
-   "secs": 0.54,
+   "secs": 0.08,
    "retired": false
   },
   {
@@ -908,12 +908,12 @@
   {
    "cell": "email_command",
    "tier": 2,
-   "last_run": "2026-12-30T19:08:45",
+   "last_run": "2026-12-30T19:31:45",
    "ok": true,
-   "runs": 24,
+   "runs": 26,
    "fails": 0,
    "streak": 0,
-   "secs": 0.02,
+   "secs": 0.04,
    "retired": false
   },
   {
@@ -985,12 +985,12 @@
   {
    "cell": "gui_state",
    "tier": 2,
-   "last_run": "2026-12-30T19:03:37",
+   "last_run": "2026-12-30T19:31:00",
    "ok": true,
-   "runs": 23,
+   "runs": 26,
    "fails": 0,
    "streak": 0,
-   "secs": 0.05,
+   "secs": 0.44,
    "retired": false
   },
   {
@@ -1040,23 +1040,23 @@
   {
    "cell": "hex_suggester",
    "tier": 2,
-   "last_run": "2026-12-30T19:19:57",
+   "last_run": "2026-12-30T19:23:21",
    "ok": true,
-   "runs": 15,
+   "runs": 16,
    "fails": 0,
    "streak": 0,
-   "secs": 0.07,
+   "secs": 1.73,
    "retired": false
   },
   {
    "cell": "jump_lists",
    "tier": 2,
-   "last_run": "2026-12-30T19:15:06",
+   "last_run": "2026-12-30T19:24:14",
    "ok": true,
-   "runs": 14,
+   "runs": 15,
    "fails": 0,
    "streak": 0,
-   "secs": 0.09,
+   "secs": 1.88,
    "retired": false
   },
   {
@@ -1271,9 +1271,9 @@
   {
    "cell": "self_update",
    "tier": 2,
-   "last_run": "2026-12-30T19:19:59",
+   "last_run": "2026-12-30T19:28:34",
    "ok": true,
-   "runs": 16,
+   "runs": 18,
    "fails": 0,
    "streak": 0,
    "secs": 0.03,
@@ -1348,12 +1348,12 @@
   {
    "cell": "todo_driver",
    "tier": 2,
-   "last_run": "2026-12-30T19:03:38",
+   "last_run": "2026-12-30T19:31:01",
    "ok": true,
-   "runs": 23,
+   "runs": 25,
    "fails": 0,
    "streak": 0,
-   "secs": 0.08,
+   "secs": 0.11,
    "retired": false
   },
   {
@@ -2700,20 +2700,20 @@
   "typical_call_s": 96.9,
   "projected_busy_h_single_lane": 12.27,
   "pressure": "high",
-  "free_mb": 2715,
+  "free_mb": 1213,
   "reading": "open to-dos x typical measured call time on the one-mic lane; the quorum defers heavy calls while RAM is short"
  },
  "activity": {
   "chat_turns_24h": 9,
   "chat_turns_1h": 0,
-  "tool_calls_24h": 5695,
+  "tool_calls_24h": 5706,
   "agent_events_24h": 5,
   "mining_daemon_rows_total": 6798,
   "mining_daemon_rows_last_modified": "2026-12-24T15:58:41"
  },
  "directions": [
   "Hebbian timeouts quorum is gated off: under-sized 8% of the last 50 (limit 2%)",
-  "Hero batch last launched 2026-12-30T18:57:44; next possible after the 3 h cooldown when free RAM >= 2450 MB twice.",
+  "Hero batch last launched 2026-12-30T19:27:59; next possible after the 3 h cooldown when free RAM >= 2450 MB twice.",
   "Work pressure is high (12.3 projected busy hours on the single mic lane)."
  ]
 }
