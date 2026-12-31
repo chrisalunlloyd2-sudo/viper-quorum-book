@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T04:35:08",
+ "generated": "2026-12-31T04:44:02",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "0",
+   "value": "5",
    "tone": "info"
   },
   {
@@ -23,24 +23,80 @@
    "rows": [
     [
      "viper-scripts",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#691",
+     "OPEN",
+     "VS-ARCH-1: evacuate viper-scripts root \u2014 999 history artifacts + 55 PA",
+     "2026-12-31T07:50"
+    ],
+    [
+     "viper-scripts",
+     "#677",
+     "OPEN",
+     "Atomic writes: remaining 32 sites via shared helper (Batch 2)",
+     "2026-11-27T20:22"
+    ],
+    [
+     "viper-scripts",
+     "#664",
+     "MERGED",
+     "refactor: edit-distance prior lifts hard-decoy accuracy 27% -> 61%",
+     "2026-11-02T11:57"
+    ],
+    [
+     "viper-scripts",
+     "#663",
+     "MERGED",
+     "refactor: miner, held-out eval, batch commit (n-gram 83% vs LSTM 76%)",
+     "2026-11-01T23:37"
+    ],
+    [
+     "viper-scripts",
+     "#662",
+     "MERGED",
+     "refactor_db: sqlite rewrites + LSTM reranker",
+     "2026-11-01T21:08"
     ],
     [
      "ArchivalMoe",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#39",
+     "MERGED",
+     "kqml: claim mutating actions box-wide via action_claims",
+     "2026-12-06T14:34"
     ],
     [
      "ViperCli",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#201",
+     "MERGED",
+     "close final 13 host-path failures: deterministic clock + absent-dep is",
+     "2026-12-31T11:42"
+    ],
+    [
+     "ViperCli",
+     "#200",
+     "MERGED",
+     "tests: hermetic scratch paths for vendor distill (D01/D02)",
+     "2026-12-31T11:40"
+    ],
+    [
+     "ViperCli",
+     "#199",
+     "OPEN",
+     "feat(endgame): parity rows 1-20 complete and vinfer mesh-sync + pq pro",
+     "2026-12-31T11:27"
+    ],
+    [
+     "ViperCli",
+     "#198",
+     "OPEN",
+     "VC-ARCH-5: VBC-1 shared vector contract + rust/tape F tape",
+     "2026-12-31T10:11"
+    ],
+    [
+     "ViperCli",
+     "#197",
+     "OPEN",
+     "VC-ARCH-4: context engine v3 \u2014 VFL3 verify/disasm, conductor, cross-st",
+     "2026-12-31T09:41"
     ]
    ]
   },
