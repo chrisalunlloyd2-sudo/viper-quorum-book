@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T04:54:40",
+ "generated": "2026-12-31T05:03:44",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "5",
+   "value": "4",
    "tone": "info"
   },
   {
@@ -80,9 +80,9 @@
     [
      "ViperCli",
      "#199",
-     "OPEN",
+     "MERGED",
      "feat(endgame): parity rows 1-20 complete and vinfer mesh-sync + pq pro",
-     "2026-12-31T11:48"
+     "2026-12-31T11:56"
     ],
     [
      "ViperCli",
@@ -112,7 +112,7 @@
     [
      "viper-scripts",
      "backup-2026-12-04",
-     "996 ahead/behind 0"
+     "unknown"
     ]
    ]
   },
