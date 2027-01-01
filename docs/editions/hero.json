@@ -2,7 +2,7 @@
  "id": "hero",
  "title": "Hero training",
  "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
- "generated": "2027-01-01T13:24:47",
+ "generated": "2027-01-01T13:34:40",
  "blocks": [
   {
    "type": "stat",
@@ -13,13 +13,13 @@
   {
    "type": "stat",
    "label": "last launch",
-   "value": "2027-01-01T12:53:33",
+   "value": "2027-01-01T13:33:41",
    "tone": "info"
   },
   {
    "type": "stat",
    "label": "free at launch (MB)",
-   "value": "[2256, 2269]",
+   "value": "[4175, 3786]",
    "tone": "info"
   },
   {
@@ -29,9 +29,6 @@
     "result line"
    ],
    "rows": [
-    [
-     "[gated] done in 436s {\"ok\": true, \"steps\": 16, \"secs\": 420.5, \"loss_first\": 0.2775, \"loss_last\": 3.1694, \"loss_slope\": -0.014051, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=6 batches=3 batch=2 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
-    ],
     [
      "[gated] done in 450s {\"ok\": true, \"steps\": 22, \"secs\": 442.7, \"loss_first\": 0.0337, \"loss_last\": 2.3542, \"loss_slope\": -0.00967, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=9 batches=3 batch=3 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ],
@@ -43,6 +40,9 @@
     ],
     [
      "[gated] done in 580s {\"ok\": true, \"steps\": 13, \"secs\": 452.3, \"loss_first\": 0.0056, \"loss_last\": 0.0005, \"loss_slope\": 0.013615, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=5 batches=2 batch=2 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
+    ],
+    [
+     "[gated] done in 2137s {\"ok\": true, \"steps\": 2, \"secs\": 495.8, \"loss_first\": 1.0815, \"loss_last\": 0.0005, \"loss_slope\": 0.011701, \"window\": 60, \"verdict\": \"loss climbing\", \"signals\": [\"adapter_regressed\"]}"
     ]
    ]
   },
@@ -53,9 +53,6 @@
     "line"
    ],
    "rows": [
-    [
-     "[2027-01-01T09:52:46] LAUNCHED hero batch wrapper pid 37516; free 2239/2048 MB (gate 2000)"
-    ],
     [
      "[2027-01-01T10:22:45] LAUNCHED hero batch wrapper pid 37504; free 2843/2831 MB (gate 2000)"
     ],
@@ -76,6 +73,9 @@
     ],
     [
      "[2027-01-01T12:53:34] LAUNCHED hero batch wrapper pid 49856; free 2256/2269 MB (gate 2000)"
+    ],
+    [
+     "[2027-01-01T13:33:42] LAUNCHED hero batch wrapper pid 77696; free 4175/3786 MB (gate 2000)"
     ]
    ]
   },
