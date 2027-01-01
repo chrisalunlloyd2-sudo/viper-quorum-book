@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2027-01-01T08:24:07",
+ "generated": "2027-01-01T08:37:27",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "6",
+   "value": "4",
    "tone": "info"
   },
   {
@@ -72,6 +72,20 @@
     ],
     [
      "ViperCli",
+     "#213",
+     "MERGED",
+     "fix: route endgame_metadata root through bootstrap.ViperPaths",
+     "2027-01-01T15:28"
+    ],
+    [
+     "ViperCli",
+     "#212",
+     "MERGED",
+     "fix: pass stdin=DEVNULL in v3 catalog/rollback helpers",
+     "2027-01-01T15:26"
+    ],
+    [
+     "ViperCli",
      "#211",
      "MERGED",
      "docs: restamp textbook Ch 9 to 1b72996 post-merge",
@@ -90,20 +104,6 @@
      "OPEN",
      "Claude/obs",
      "2026-12-31T18:47"
-    ],
-    [
-     "ViperCli",
-     "#208",
-     "OPEN",
-     "VC-ARCH-6: re-register PR #199 in the layer model + per-crate rust / s",
-     "2026-12-31T14:09"
-    ],
-    [
-     "ViperCli",
-     "#207",
-     "OPEN",
-     "arch(gguf+chat): VC-ARCH-3 carve \u2014 gk_* kernels into rust/vinfer, chat",
-     "2026-12-31T13:50"
     ]
    ]
   },
