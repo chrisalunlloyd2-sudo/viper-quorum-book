@@ -2,7 +2,7 @@
  "id": "hero",
  "title": "Hero training",
  "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
- "generated": "2026-12-31T18:13:34",
+ "generated": "2026-12-31T18:23:31",
  "blocks": [
   {
    "type": "stat",
@@ -13,13 +13,13 @@
   {
    "type": "stat",
    "label": "last launch",
-   "value": "2026-12-31T17:47:43",
+   "value": "2026-12-31T18:17:46",
    "tone": "info"
   },
   {
    "type": "stat",
    "label": "free at launch (MB)",
-   "value": "[2264, 2286]",
+   "value": "[2283, 2182]",
    "tone": "info"
   },
   {
@@ -54,9 +54,6 @@
    ],
    "rows": [
     [
-     "[2026-12-31T14:33:44] LAUNCHED hero batch wrapper pid 90472; free 3862/3796 MB (gate 2000)"
-    ],
-    [
      "[2026-12-31T15:07:43] LAUNCHED hero batch wrapper pid 29272; free 4011/4015 MB (gate 2000)"
     ],
     [
@@ -76,6 +73,9 @@
     ],
     [
      "[2026-12-31T17:47:44] LAUNCHED hero batch wrapper pid 80636; free 2264/2286 MB (gate 2000)"
+    ],
+    [
+     "[2026-12-31T18:17:46] LAUNCHED hero batch wrapper pid 62652; free 2283/2182 MB (gate 2000)"
     ]
    ]
   },
