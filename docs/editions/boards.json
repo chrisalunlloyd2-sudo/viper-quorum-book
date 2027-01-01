@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2026-12-31T16:53:31",
+ "generated": "2026-12-31T17:04:37",
  "blocks": [
   {
    "type": "stat",
@@ -13,13 +13,13 @@
   {
    "type": "stat",
    "label": "running",
-   "value": "9",
+   "value": "6",
    "tone": "good"
   },
   {
    "type": "stat",
    "label": "missing",
-   "value": "1",
+   "value": "4",
    "tone": "warn"
   },
   {
@@ -44,7 +44,7 @@
    "rows": [
     [
      "cpu_governor.py",
-     "yes"
+     "MISSING"
     ],
     [
      "endurance.py",
@@ -52,11 +52,11 @@
     ],
     [
      "eternal_guardian.py",
-     "yes"
+     "MISSING"
     ],
     [
      "kqml_bridge.py",
-     "yes"
+     "MISSING"
     ],
     [
      "phone_api.py",
@@ -160,6 +160,24 @@
    ],
    "rows": [
     [
+     "[2026-12-31T17:00:20] stream.py missing 8405s score 0.87 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused': "
+    ],
+    [
+     "[2026-12-31T17:00:20] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
+    ],
+    [
+     "[2026-12-31T17:00:18] kqml_bridge.py missing 0s score 0.28 -> hold {'missing_long': 0.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'paused"
+    ],
+    [
+     "[2026-12-31T17:00:18] eternal_guardian.py missing 0s score 0.28 -> hold {'missing_long': 0.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'p"
+    ],
+    [
+     "[2026-12-31T17:00:13] cpu_governor.py missing 0s score 0.28 -> hold {'missing_long': 0.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'pause"
+    ],
+    [
+     "[2026-12-31T16:55:02] stream.py missing 8098s score 0.36 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
      "[2026-12-31T16:50:04] stream.py missing 7800s score 0.87 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused': "
     ],
     [
@@ -176,24 +194,6 @@
     ],
     [
      "[2026-12-31T16:35:20] stream.py missing 6913s score 0.36 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-31T16:30:04] stream.py missing 6600s score 0.86 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused': "
-    ],
-    [
-     "[2026-12-31T16:30:04] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
-    ],
-    [
-     "[2026-12-31T16:25:15] stream.py missing 6310s score 0.86 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused': "
-    ],
-    [
-     "[2026-12-31T16:25:15] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
-    ],
-    [
-     "[2026-12-31T16:20:07] stream.py missing 5999s score 0.86 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused': "
-    ],
-    [
-     "[2026-12-31T16:20:07] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
     ]
    ]
   }
