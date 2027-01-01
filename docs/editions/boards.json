@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2027-01-01T10:53:32",
+ "generated": "2027-01-01T11:03:29",
  "blocks": [
   {
    "type": "stat",
@@ -94,15 +94,15 @@
    "rows": [
     [
      "calm",
-     "0.53"
+     "0.54"
     ],
     [
      "missing_long",
-     "0.53"
+     "0.54"
     ],
     [
      "no_sitter",
-     "0.53"
+     "0.54"
     ],
     [
      "paused",
@@ -110,7 +110,7 @@
     ],
     [
      "ram",
-     "0.53"
+     "0.54"
     ]
    ]
   },
@@ -160,6 +160,18 @@
    ],
    "rows": [
     [
+     "[2027-01-01T11:00:14] stream.py missing 1809s score 0.51 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
+     "[2027-01-01T11:00:14] kqml_bridge.py missing 290s score 0.07 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': -0.4, 'pau"
+    ],
+    [
+     "[2027-01-01T10:56:14] stream.py missing 1519s score -0.10 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': -1.0, 'no_sitter': 0.7, 'paused"
+    ],
+    [
+     "[2027-01-01T10:56:11] kqml_bridge.py missing 0s score -0.27 -> hold {'missing_long': 0.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': -0.4, 'paus"
+    ],
+    [
      "[2027-01-01T10:50:09] stream.py missing 1204s score 0.51 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
     ],
     [
@@ -182,18 +194,6 @@
     ],
     [
      "[2027-01-01T10:30:04] spawn of cpu_governor.py 14152: survived"
-    ],
-    [
-     "[2027-01-01T10:25:04] SPAWNED stream.py pid 93760"
-    ],
-    [
-     "[2027-01-01T10:25:04] stream.py missing 3589s score 1.07 -> spawn {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2027-01-01T10:25:04] SPAWNED eternal_guardian.py pid 3464"
-    ],
-    [
-     "[2027-01-01T10:25:04] eternal_guardian.py missing 600s score 1.07 -> spawn {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, "
     ]
    ]
   }
