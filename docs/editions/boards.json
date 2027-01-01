@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2027-01-01T12:13:49",
+ "generated": "2027-01-01T12:23:51",
  "blocks": [
   {
    "type": "stat",
@@ -94,15 +94,15 @@
    "rows": [
     [
      "calm",
-     "0.46"
+     "0.76"
     ],
     [
      "missing_long",
-     "0.46"
+     "0.76"
     ],
     [
      "no_sitter",
-     "0.46"
+     "0.76"
     ],
     [
      "paused",
@@ -110,7 +110,7 @@
     ],
     [
      "ram",
-     "0.46"
+     "0.76"
     ]
    ]
   },
@@ -160,6 +160,21 @@
    ],
    "rows": [
     [
+     "[2027-01-01T12:20:09] stream.py missing 2705s score 0.56 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
+     "[2027-01-01T12:15:03] stream.py missing 2400s score 0.56 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
+     "[2027-01-01T12:15:03] spawn of kqml_bridge.py 79624: survived"
+    ],
+    [
+     "[2027-01-01T12:15:03] spawn of eternal_guardian.py 56924: survived"
+    ],
+    [
+     "[2027-01-01T12:15:03] spawn of cpu_governor.py 84148: survived"
+    ],
+    [
      "[2027-01-01T12:10:15] stream.py missing 2109s score 0.48 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
     ],
     [
@@ -179,21 +194,6 @@
     ],
     [
      "[2027-01-01T12:10:13] cpu_governor.py missing 603s score 1.00 -> spawn {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'pau"
-    ],
-    [
-     "[2027-01-01T12:07:23] stream.py missing 1906s score 0.48 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2027-01-01T12:07:19] kqml_bridge.py missing 400s score 0.13 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': -0.4, 'pau"
-    ],
-    [
-     "[2027-01-01T12:07:16] eternal_guardian.py missing 400s score 0.65 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, "
-    ],
-    [
-     "[2027-01-01T12:07:01] cpu_governor.py missing 400s score 0.65 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'pau"
-    ],
-    [
-     "[2027-01-01T12:00:09] stream.py missing 1506s score 0.48 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
     ]
    ]
   }
