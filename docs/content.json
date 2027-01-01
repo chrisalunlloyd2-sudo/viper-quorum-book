@@ -402,6 +402,11 @@
     "author": "miner",
     "text": "FACTS: context quorum: 7743 observations, under-sized 2.0%, may_apply=True, why: earned: n=7743 under=2.0%",
     "ts": "2026-12-29T04:23:18"
+   },
+   {
+    "author": "miner",
+    "text": "In the context of a status page, the number of observations (7805) outpaces the number of under-sized applications (0.0%).",
+    "ts": "2026-12-31T22:33:17"
    }
   ],
   "c3": [
