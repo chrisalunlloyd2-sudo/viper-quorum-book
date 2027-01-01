@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2027-01-01T14:33:27",
+ "generated": "2027-01-01T14:44:08",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "4",
+   "value": "0",
    "tone": "info"
   },
   {
@@ -23,87 +23,31 @@
    "rows": [
     [
      "viper-scripts",
-     "#691",
-     "OPEN",
-     "VS-ARCH-1: evacuate viper-scripts root \u2014 999 history artifacts + 55 PA",
-     "2026-12-31T07:50"
-    ],
-    [
-     "viper-scripts",
-     "#677",
-     "OPEN",
-     "Atomic writes: remaining 32 sites via shared helper (Batch 2)",
-     "2026-11-27T20:22"
-    ],
-    [
-     "viper-scripts",
-     "#664",
-     "MERGED",
-     "refactor: edit-distance prior lifts hard-decoy accuracy 27% -> 61%",
-     "2026-11-02T11:57"
-    ],
-    [
-     "viper-scripts",
-     "#663",
-     "MERGED",
-     "refactor: miner, held-out eval, batch commit (n-gram 83% vs LSTM 76%)",
-     "2026-11-01T23:37"
-    ],
-    [
-     "viper-scripts",
-     "#662",
-     "MERGED",
-     "refactor_db: sqlite rewrites + LSTM reranker",
-     "2026-11-01T21:08"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ],
     [
      "ArchivalMoe",
-     "#41",
-     "OPEN",
-     "embed_agent takes a turn on the model microphone",
-     "2027-01-01T02:52"
-    ],
-    [
-     "ArchivalMoe",
-     "#39",
-     "MERGED",
-     "kqml: claim mutating actions box-wide via action_claims",
-     "2026-12-06T14:34"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ],
     [
      "ViperCli",
-     "#213",
-     "MERGED",
-     "fix: route endgame_metadata root through bootstrap.ViperPaths",
-     "2027-01-01T15:28"
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ],
     [
-     "ViperCli",
-     "#212",
-     "MERGED",
-     "fix: pass stdin=DEVNULL in v3 catalog/rollback helpers",
-     "2027-01-01T15:26"
-    ],
-    [
-     "ViperCli",
-     "#211",
-     "MERGED",
-     "docs: restamp textbook Ch 9 to 1b72996 post-merge",
-     "2027-01-01T14:58"
-    ],
-    [
-     "ViperCli",
-     "#210",
-     "MERGED",
-     "feat: HORIZON V4.8 logic-table engine + 40-suite u64 bit router, zero ",
-     "2027-01-01T15:59"
-    ],
-    [
-     "ViperCli",
-     "#209",
-     "OPEN",
-     "Claude/obs",
-     "2026-12-31T18:47"
+     "viper-quorum-book",
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
     ]
    ]
   },
