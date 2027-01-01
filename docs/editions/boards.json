@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2026-12-31T22:03:26",
+ "generated": "2026-12-31T22:13:25",
  "blocks": [
   {
    "type": "stat",
@@ -13,13 +13,13 @@
   {
    "type": "stat",
    "label": "running",
-   "value": "7",
+   "value": "6",
    "tone": "good"
   },
   {
    "type": "stat",
    "label": "missing",
-   "value": "3",
+   "value": "4",
    "tone": "warn"
   },
   {
@@ -56,7 +56,7 @@
     ],
     [
      "kqml_bridge.py",
-     "yes"
+     "MISSING"
     ],
     [
      "phone_api.py",
@@ -94,15 +94,15 @@
    "rows": [
     [
      "calm",
-     "0.6"
+     "0.43"
     ],
     [
      "missing_long",
-     "0.6"
+     "0.43"
     ],
     [
      "no_sitter",
-     "0.6"
+     "0.43"
     ],
     [
      "paused",
@@ -110,7 +110,7 @@
     ],
     [
      "ram",
-     "0.6"
+     "0.43"
     ]
    ]
   },
@@ -160,6 +160,33 @@
    ],
    "rows": [
     [
+     "[2026-12-31T22:10:03] stream.py missing 283s score 0.13 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': -0.4, 'paused':"
+    ],
+    [
+     "[2026-12-31T22:10:03] kqml_bridge.py missing 283s score 0.63 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'paus"
+    ],
+    [
+     "[2026-12-31T22:10:03] eternal_guardian.py missing 283s score 0.63 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, "
+    ],
+    [
+     "[2026-12-31T22:10:03] cpu_governor.py missing 283s score 0.63 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'pau"
+    ],
+    [
+     "[2026-12-31T22:05:21] stream.py missing 0s score -0.19 -> hold {'missing_long': 0.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': -0.4, 'paused': "
+    ],
+    [
+     "[2026-12-31T22:05:21] kqml_bridge.py missing 0s score 0.31 -> hold {'missing_long': 0.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'paused"
+    ],
+    [
+     "[2026-12-31T22:05:21] eternal_guardian.py missing 0s score 0.31 -> hold {'missing_long': 0.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'p"
+    ],
+    [
+     "[2026-12-31T22:05:20] cpu_governor.py missing 0s score 0.31 -> hold {'missing_long': 0.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': -0.4, 'pause"
+    ],
+    [
+     "[2026-12-31T22:05:20] spawn of stream.py 82204: DIED (weights shrunk)"
+    ],
+    [
      "[2026-12-31T22:00:03] SPAWNED stream.py pid 82204"
     ],
     [
@@ -167,33 +194,6 @@
     ],
     [
      "[2026-12-31T21:55:03] stream.py missing 3000s score 0.53 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-31T21:50:03] stream.py missing 2700s score 0.53 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-31T21:45:03] stream.py missing 2400s score 0.53 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-31T21:40:04] stream.py missing 2100s score 0.53 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-31T21:35:03] stream.py missing 1800s score 0.53 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-31T21:30:03] stream.py missing 1500s score 0.53 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-31T21:25:03] stream.py missing 1200s score 0.53 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2026-12-31T21:20:24] stream.py missing 900s score 0.53 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused': "
-    ],
-    [
-     "[2026-12-31T21:15:03] stream.py missing 600s score 0.53 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': 0.7, 'paused': "
-    ],
-    [
-     "[2026-12-31T21:10:09] stream.py missing 303s score 0.14 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': -1.0, 'no_sitter': -0.4, 'paused':"
     ]
    ]
   }

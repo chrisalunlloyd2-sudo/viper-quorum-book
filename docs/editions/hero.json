@@ -2,7 +2,7 @@
  "id": "hero",
  "title": "Hero training",
  "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
- "generated": "2026-12-31T22:03:24",
+ "generated": "2026-12-31T22:13:23",
  "blocks": [
   {
    "type": "stat",
@@ -13,13 +13,13 @@
   {
    "type": "stat",
    "label": "last launch",
-   "value": "2026-12-31T21:27:56",
+   "value": "2026-12-31T22:12:43",
    "tone": "info"
   },
   {
    "type": "stat",
    "label": "free at launch (MB)",
-   "value": "[2953, 2985]",
+   "value": "[3592, 3599]",
    "tone": "info"
   },
   {
@@ -29,9 +29,6 @@
     "result line"
    ],
    "rows": [
-    [
-     "[gated] done in 1370s {\"ok\": true, \"steps\": 21, \"secs\": 417.0, \"loss_first\": 0.0038, \"loss_last\": 0.1287, \"loss_slope\": 0.002226, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=8 batches=4 batch=2 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
-    ],
     [
      "[gated] done in 1442s {\"ok\": true, \"steps\": 7, \"secs\": 405.4, \"loss_first\": 4.3551, \"loss_last\": 4.2808, \"loss_slope\": 0.013163, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=3 batches=3 batch=1 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ],
@@ -43,6 +40,9 @@
     ],
     [
      "[gated] done in 421s {\"ok\": true, \"steps\": 24, \"secs\": 420.3, \"loss_first\": 0.0037, \"loss_last\": 1.9726, \"loss_slope\": -9.6e-05, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=5 batches=2 batch=2 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
+    ],
+    [
+     "[gated] done in 831s {\"ok\": true, \"steps\": 26, \"secs\": 712.3, \"loss_first\": 0.0229, \"loss_last\": 2.6608, \"loss_slope\": -0.022084, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=11 batches=3 batch=3 slope=+0.000000 t=+0.00 why=w)\", \"signals\": [\"adapter_trained\"]}"
     ]
    ]
   },
@@ -53,9 +53,6 @@
     "line"
    ],
    "rows": [
-    [
-     "[2026-12-31T18:48:32] LAUNCHED hero batch wrapper pid 82512; free 3278/3053 MB (gate 2000)"
-    ],
     [
      "[2026-12-31T19:17:42] LAUNCHED hero batch wrapper pid 18588; free 3853/3839 MB (gate 2000)"
     ],
@@ -76,6 +73,9 @@
     ],
     [
      "[2026-12-31T21:57:42] ERROR The process cannot access the file 'C:\\Viper\\databases\\aegis\\hero_ramgate.json' because it is being used by another process."
+    ],
+    [
+     "[2026-12-31T22:12:43] LAUNCHED hero batch wrapper pid 68200; free 3592/3599 MB (gate 2000)"
     ]
    ]
   },
