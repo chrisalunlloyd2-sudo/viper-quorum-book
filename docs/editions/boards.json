@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2027-01-01T14:44:23",
+ "generated": "2027-01-01T14:58:06",
  "blocks": [
   {
    "type": "stat",
@@ -25,7 +25,7 @@
   {
    "type": "stat",
    "label": "spawns in last hour",
-   "value": "1",
+   "value": "0",
    "tone": "info"
   },
   {
@@ -94,15 +94,15 @@
    "rows": [
     [
      "calm",
-     "0.39"
+     "0.4"
     ],
     [
      "missing_long",
-     "0.39"
+     "0.4"
     ],
     [
      "no_sitter",
-     "0.39"
+     "0.4"
     ],
     [
      "paused",
@@ -110,7 +110,7 @@
     ],
     [
      "ram",
-     "0.39"
+     "0.4"
     ]
    ]
   },
@@ -160,6 +160,15 @@
    ],
    "rows": [
     [
+     "[2027-01-01T14:56:33] stream.py missing 3606s score 0.40 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
+     "[2027-01-01T14:50:21] stream.py missing 3232s score 0.40 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
+     "[2027-01-01T14:45:04] stream.py missing 2918s score -0.09 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': -1.0, 'no_sitter': 0.7, 'paused"
+    ],
+    [
      "[2027-01-01T14:40:03] stream.py missing 2618s score -0.09 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': -1.0, 'no_sitter': 0.7, 'paused"
     ],
     [
@@ -185,15 +194,6 @@
     ],
     [
      "[2027-01-01T14:00:08] stream.py missing 219s score -0.73 -> hold {'missing_long': 0.0, 'ram': -1.0, 'calm': -1.0, 'no_sitter': -0.4, 'paused"
-    ],
-    [
-     "[2027-01-01T13:56:35] stream.py missing 0s score -0.72 -> hold {'missing_long': 0.0, 'ram': -1.0, 'calm': -1.0, 'no_sitter': -0.4, 'paused':"
-    ],
-    [
-     "[2027-01-01T13:56:25] spawn of stream.py 35080: DIED (weights shrunk)"
-    ],
-    [
-     "[2027-01-01T13:50:03] SPAWNED stream.py pid 35080"
     ]
    ]
   }
