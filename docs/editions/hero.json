@@ -2,7 +2,7 @@
  "id": "hero",
  "title": "Hero training",
  "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
- "generated": "2026-12-31T19:43:22",
+ "generated": "2026-12-31T19:54:27",
  "blocks": [
   {
    "type": "stat",
@@ -13,13 +13,13 @@
   {
    "type": "stat",
    "label": "last launch",
-   "value": "2026-12-31T19:17:42",
+   "value": "2026-12-31T19:54:15",
    "tone": "info"
   },
   {
    "type": "stat",
    "label": "free at launch (MB)",
-   "value": "[3853, 3839]",
+   "value": "[2163, 2203]",
    "tone": "info"
   },
   {
@@ -54,9 +54,6 @@
    ],
    "rows": [
     [
-     "[2026-12-31T16:15:24] trimmed idle llama-server pid 50392 (port 50064, ~829 MB mapped): ok=True free 1157 -> 2421 MB"
-    ],
-    [
      "[2026-12-31T16:15:55] LAUNCHED hero batch wrapper pid 10460; free 2578/2690 MB (gate 2000)"
     ],
     [
@@ -76,6 +73,9 @@
     ],
     [
      "[2026-12-31T19:17:42] LAUNCHED hero batch wrapper pid 18588; free 3853/3839 MB (gate 2000)"
+    ],
+    [
+     "[2026-12-31T19:54:16] LAUNCHED hero batch wrapper pid 6592; free 2163/2203 MB (gate 2000)"
     ]
    ]
   },

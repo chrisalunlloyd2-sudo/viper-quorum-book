@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2026-12-31T19:43:22",
+ "generated": "2026-12-31T19:54:26",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "7",
+   "value": "8",
    "tone": "info"
   },
   {
@@ -55,6 +55,13 @@
      "MERGED",
      "refactor_db: sqlite rewrites + LSTM reranker",
      "2026-11-01T21:08"
+    ],
+    [
+     "ArchivalMoe",
+     "#41",
+     "OPEN",
+     "embed_agent takes a turn on the model microphone",
+     "2027-01-01T02:52"
     ],
     [
      "ArchivalMoe",
