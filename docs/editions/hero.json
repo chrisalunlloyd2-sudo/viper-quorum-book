@@ -2,7 +2,7 @@
  "id": "hero",
  "title": "Hero training",
  "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
- "generated": "2027-01-01T09:53:22",
+ "generated": "2027-01-01T10:03:23",
  "blocks": [
   {
    "type": "stat",
@@ -13,13 +13,13 @@
   {
    "type": "stat",
    "label": "last launch",
-   "value": "2027-01-01T09:22:42",
+   "value": "2027-01-01T09:52:46",
    "tone": "info"
   },
   {
    "type": "stat",
    "label": "free at launch (MB)",
-   "value": "[3931, 5075]",
+   "value": "[2239, 2048]",
    "tone": "info"
   },
   {
