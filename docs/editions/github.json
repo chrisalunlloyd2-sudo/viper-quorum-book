@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2027-01-01T07:43:22",
+ "generated": "2027-01-01T07:57:18",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "8",
+   "value": "6",
    "tone": "info"
   },
   {
@@ -72,10 +72,17 @@
     ],
     [
      "ViperCli",
+     "#211",
+     "MERGED",
+     "docs: restamp textbook Ch 9 to 1b72996 post-merge",
+     "2027-01-01T14:56"
+    ],
+    [
+     "ViperCli",
      "#210",
-     "OPEN",
+     "MERGED",
      "feat: HORIZON V4.8 logic-table engine + 40-suite u64 bit router, zero ",
-     "2027-01-01T04:44"
+     "2027-01-01T14:55"
     ],
     [
      "ViperCli",
@@ -97,13 +104,6 @@
      "OPEN",
      "arch(gguf+chat): VC-ARCH-3 carve \u2014 gk_* kernels into rust/vinfer, chat",
      "2026-12-31T13:50"
-    ],
-    [
-     "ViperCli",
-     "#206",
-     "OPEN",
-     "tests: pool job-bits parity runs on POSIX by building the ariaone hdc ",
-     "2026-12-31T13:36"
     ]
    ]
   },
