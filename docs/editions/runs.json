@@ -2,7 +2,7 @@
  "id": "runs",
  "title": "Runs of the book's own suite",
  "summary": "Every run of run_suite.py: tests, edition schema checks, scribe, publish.",
- "generated": "2027-01-01T20:43:50",
+ "generated": "2027-01-01T20:56:38",
  "blocks": [
   {
    "type": "stat",
