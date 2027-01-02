@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2027-01-01T19:37:09",
+ "generated": "2027-01-01T19:43:25",
  "blocks": [
   {
    "type": "stat",
@@ -160,6 +160,9 @@
    ],
    "rows": [
     [
+     "[2027-01-01T19:40:30] stream.py missing 918s score -0.07 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': -1.0, 'no_sitter': 0.7, 'paused'"
+    ],
+    [
      "[2027-01-01T19:35:21] stream.py missing 608s score -0.07 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': -1.0, 'no_sitter': 0.7, 'paused'"
     ],
     [
@@ -191,9 +194,6 @@
     ],
     [
      "[2027-01-01T19:05:04] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
-    ],
-    [
-     "[2027-01-01T19:00:09] stream.py missing 13201s score 0.38 -> hold {'missing_long': 1.0, 'ram': -1.0, 'calm': 0.6, 'no_sitter': 0.7, 'paused'"
     ]
    ]
   }
