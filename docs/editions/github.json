@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2027-01-01T23:54:06",
+ "generated": "2027-01-02T00:08:22",
  "blocks": [
   {
    "type": "stat",
@@ -37,6 +37,13 @@
     ],
     [
      "ViperCli",
+     "-",
+     "unreadable",
+     "gh did not answer",
+     ""
+    ],
+    [
+     "viper-quorum-book",
      "-",
      "unreadable",
      "gh did not answer",
