@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2027-01-02T07:33:32",
+ "generated": "2027-01-02T07:44:11",
  "blocks": [
   {
    "type": "stat",
@@ -94,15 +94,15 @@
    "rows": [
     [
      "calm",
-     "0.34"
+     "0.35"
     ],
     [
      "missing_long",
-     "0.34"
+     "0.35"
     ],
     [
      "no_sitter",
-     "0.34"
+     "0.35"
     ],
     [
      "paused",
@@ -110,7 +110,7 @@
     ],
     [
      "ram",
-     "0.34"
+     "0.35"
     ]
    ]
   },
@@ -160,6 +160,18 @@
    ],
    "rows": [
     [
+     "[2027-01-02T07:40:12] stream.py missing 21602s score 0.90 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
+     "[2027-01-02T07:40:12] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
+    ],
+    [
+     "[2027-01-02T07:35:48] stream.py missing 21339s score 0.90 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
+    ],
+    [
+     "[2027-01-02T07:35:48] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
+    ],
+    [
      "[2027-01-02T07:30:17] stream.py missing 21008s score 0.90 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
     ],
     [
@@ -182,18 +194,6 @@
     ],
     [
      "[2027-01-02T07:15:35] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
-    ],
-    [
-     "[2027-01-02T07:10:57] stream.py missing 19844s score 0.89 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2027-01-02T07:10:57] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
-    ],
-    [
-     "[2027-01-02T07:09:06] stream.py missing 19728s score 0.89 -> hold {'missing_long': 1.0, 'ram': 0.8, 'calm': 0.6, 'no_sitter': 0.7, 'paused':"
-    ],
-    [
-     "[2027-01-02T07:09:06] RUST-SHADOW disagrees on stream.py: rust AFFIRM vs python hold"
     ]
    ]
   }
