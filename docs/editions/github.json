@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2027-01-01T18:44:10",
+ "generated": "2027-01-01T18:54:13",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "3",
+   "value": "4",
    "tone": "info"
   },
   {
@@ -72,6 +72,27 @@
     ],
     [
      "ViperCli",
+     "#223",
+     "MERGED",
+     "feat: L1-I 4-color linker augmentation + ELF64/PE32+ C8 150 MiB audito",
+     "2027-01-02T01:50"
+    ],
+    [
+     "ViperCli",
+     "#222",
+     "OPEN",
+     "fix(tests): dedupe scripts dir on sys.path insert in soak contract 122",
+     "2027-01-02T01:48"
+    ],
+    [
+     "ViperCli",
+     "#221",
+     "CLOSED",
+     "feat: L1-I 4-color linker augmentation + ELF64/PE32+ C8 150 MiB audito",
+     "2027-01-02T01:48"
+    ],
+    [
+     "ViperCli",
      "#220",
      "MERGED",
      "tests: pin the stdlib engine so the distill goldens are host-independe",
@@ -83,27 +104,6 @@
      "MERGED",
      "tests(autonomous): pin boolean_agents in selftest checks contract",
      "2027-01-02T01:19"
-    ],
-    [
-     "ViperCli",
-     "#218",
-     "MERGED",
-     "fix(vinfer): use neutral fixture paths in self_wrapper tests",
-     "2027-01-02T01:18"
-    ],
-    [
-     "ViperCli",
-     "#217",
-     "MERGED",
-     "fix(updater): dedupe scripts dir on sys.path insert",
-     "2027-01-02T01:15"
-    ],
-    [
-     "ViperCli",
-     "#216",
-     "MERGED",
-     "fix(strict-open): re-measure and re-pin census base drift",
-     "2027-01-02T01:07"
     ]
    ]
   },
