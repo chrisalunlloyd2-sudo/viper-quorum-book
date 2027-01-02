@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2027-01-01T18:54:13",
+ "generated": "2027-01-01T19:03:41",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "4",
+   "value": "6",
    "tone": "info"
   },
   {
@@ -72,6 +72,20 @@
     ],
     [
      "ViperCli",
+     "#225",
+     "OPEN",
+     "fix(soak): clear client dormant registry in run_soak finally",
+     "2027-01-02T02:02"
+    ],
+    [
+     "ViperCli",
+     "#224",
+     "OPEN",
+     "test(band-reproof): resolve the owner module at call time in stubs",
+     "2027-01-02T01:58"
+    ],
+    [
+     "ViperCli",
      "#223",
      "MERGED",
      "feat: L1-I 4-color linker augmentation + ELF64/PE32+ C8 150 MiB audito",
@@ -90,20 +104,6 @@
      "CLOSED",
      "feat: L1-I 4-color linker augmentation + ELF64/PE32+ C8 150 MiB audito",
      "2027-01-02T01:48"
-    ],
-    [
-     "ViperCli",
-     "#220",
-     "MERGED",
-     "tests: pin the stdlib engine so the distill goldens are host-independe",
-     "2027-01-02T01:40"
-    ],
-    [
-     "ViperCli",
-     "#219",
-     "MERGED",
-     "tests(autonomous): pin boolean_agents in selftest checks contract",
-     "2027-01-02T01:19"
     ]
    ]
   },
