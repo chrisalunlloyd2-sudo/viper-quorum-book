@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2027-01-02T03:50:37",
+ "generated": "2027-01-02T03:53:54",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "3",
+   "value": "4",
    "tone": "info"
   },
   {
@@ -72,10 +72,38 @@
     ],
     [
      "ViperCli",
-     "-",
-     "unreadable",
-     "gh did not answer",
-     ""
+     "#242",
+     "OPEN",
+     "fix: keep the legacy-root guard for injected env in endgame paths (fol",
+     "2027-01-02T10:19"
+    ],
+    [
+     "ViperCli",
+     "#241",
+     "MERGED",
+     "fix: soak-dormant-cleanup",
+     "2027-01-02T02:34"
+    ],
+    [
+     "ViperCli",
+     "#240",
+     "MERGED",
+     "fix: syspath-dedupe-1229",
+     "2027-01-02T02:33"
+    ],
+    [
+     "ViperCli",
+     "#239",
+     "MERGED",
+     "fix: rebase #235 onto current master",
+     "2027-01-02T02:31"
+    ],
+    [
+     "ViperCli",
+     "#238",
+     "MERGED",
+     "fix: rebase #234 onto current master",
+     "2027-01-02T02:30"
     ]
    ]
   },

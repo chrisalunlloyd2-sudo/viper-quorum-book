@@ -2,7 +2,7 @@
  "id": "boards",
  "title": "Process boards",
  "summary": "The quorum watches long-running processes: it spawns a missing one on its own, and lists ones up for ending (detect-only; a person names the pid).",
- "generated": "2027-01-02T03:51:08",
+ "generated": "2027-01-02T03:54:02",
  "blocks": [
   {
    "type": "stat",
