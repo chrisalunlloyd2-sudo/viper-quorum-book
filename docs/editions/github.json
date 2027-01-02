@@ -2,12 +2,12 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2027-01-01T18:34:47",
+ "generated": "2027-01-01T18:44:10",
  "blocks": [
   {
    "type": "stat",
    "label": "open pull requests",
-   "value": "4",
+   "value": "3",
    "tone": "info"
   },
   {
@@ -72,6 +72,13 @@
     ],
     [
      "ViperCli",
+     "#220",
+     "MERGED",
+     "tests: pin the stdlib engine so the distill goldens are host-independe",
+     "2027-01-02T01:40"
+    ],
+    [
+     "ViperCli",
      "#219",
      "MERGED",
      "tests(autonomous): pin boolean_agents in selftest checks contract",
@@ -97,13 +104,6 @@
      "MERGED",
      "fix(strict-open): re-measure and re-pin census base drift",
      "2027-01-02T01:07"
-    ],
-    [
-     "ViperCli",
-     "#215",
-     "OPEN",
-     "ci-order-audit: judge the command, not the text (close the echo hole)",
-     "2027-01-02T01:04"
     ]
    ]
   },
