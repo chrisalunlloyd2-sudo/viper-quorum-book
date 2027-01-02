@@ -2,7 +2,7 @@
  "id": "github",
  "title": "GitHub",
  "summary": "Pull requests and the backup branch across the main repos.",
- "generated": "2027-01-01T17:53:47",
+ "generated": "2027-01-01T18:04:54",
  "blocks": [
   {
    "type": "stat",
@@ -72,6 +72,27 @@
     ],
     [
      "ViperCli",
+     "#216",
+     "MERGED",
+     "fix(strict-open): re-measure and re-pin census base drift",
+     "2027-01-02T01:03"
+    ],
+    [
+     "ViperCli",
+     "#215",
+     "OPEN",
+     "ci-order-audit: judge the command, not the text (close the echo hole)",
+     "2027-01-02T01:04"
+    ],
+    [
+     "ViperCli",
+     "#214",
+     "MERGED",
+     "test(vinfer): build missing native binary on demand with cargo discove",
+     "2027-01-02T01:00"
+    ],
+    [
+     "ViperCli",
      "#213",
      "MERGED",
      "fix: route endgame_metadata root through bootstrap.ViperPaths",
@@ -83,27 +104,6 @@
      "MERGED",
      "fix: pass stdin=DEVNULL in v3 catalog/rollback helpers",
      "2027-01-01T15:26"
-    ],
-    [
-     "ViperCli",
-     "#211",
-     "MERGED",
-     "docs: restamp textbook Ch 9 to 1b72996 post-merge",
-     "2027-01-01T14:58"
-    ],
-    [
-     "ViperCli",
-     "#210",
-     "MERGED",
-     "feat: HORIZON V4.8 logic-table engine + 40-suite u64 bit router, zero ",
-     "2027-01-01T15:59"
-    ],
-    [
-     "ViperCli",
-     "#209",
-     "OPEN",
-     "Claude/obs",
-     "2026-12-31T18:47"
     ]
    ]
   },
