@@ -732,6 +732,11 @@
     "author": "miner",
     "text": "The Hero training edition offers a free trial with 3760 MB at launch. It was last updated on 2026-12-30T00:42:46.",
     "ts": "2026-12-30T01:33:17"
+   },
+   {
+    "author": "miner",
+    "text": "Hero Training Edition, a beta version of the game, was officially launched on January 1, 2027, and is currently available for free. The game is optimized for dtype bf16c, a subset of the 16-bit floating point hardware, and it was launched on January 21, 2027 at 21:02:45.",
+    "ts": "2027-01-01T21:23:17"
    }
   ],
   "mining": [
