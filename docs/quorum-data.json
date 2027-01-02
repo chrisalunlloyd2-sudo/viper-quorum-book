@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T04:53:42",
- "free_mb": 2171,
+ "generated": "2027-01-02T05:03:38",
+ "free_mb": 2603,
  "total_mb": 16319,
  "hebbian": {
   "status": {
@@ -438,7 +438,7 @@
    "scheduled": 62,
    "shed": 95,
    "reason": "memory tight: 12.0% free",
-   "heartbeat": "2027-01-02T04:53:35"
+   "heartbeat": "2027-01-02T05:03:32"
   },
   "hive_shed_line_mb": 2447
  },
@@ -2722,13 +2722,13 @@
   "typical_call_s": 96.8,
   "projected_busy_h_single_lane": 12.05,
   "pressure": "high",
-  "free_mb": 2171,
+  "free_mb": 2603,
   "reading": "open to-dos x typical measured call time on the one-mic lane; the quorum defers heavy calls while RAM is short"
  },
  "activity": {
   "chat_turns_24h": 7,
   "chat_turns_1h": 0,
-  "tool_calls_24h": 5078,
+  "tool_calls_24h": 5014,
   "agent_events_24h": 5,
   "mining_daemon_rows_total": 6798,
   "mining_daemon_rows_last_modified": "2026-12-24T15:58:41"
