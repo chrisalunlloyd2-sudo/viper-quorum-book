@@ -784,6 +784,11 @@
     "author": "miner",
     "text": "The factors involved in the process of mining and scribe edition in the arena rows are 19170, 6798, 0, 113, 4, and 111.",
     "ts": "2026-12-30T02:33:18"
+   },
+   {
+    "author": "miner",
+    "text": "The facts say that there are 19170 arena rows and 6798 mining daemon rows in the status page. The number of proposals waiting to be reviewed is 0. There are 125 proposals applied for and 4 proposals rejected. There are also 123 notes written by the mining pair.",
+    "ts": "2027-01-01T22:43:57"
    }
   ],
   "ram": [
