@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T03:53:21",
- "free_mb": 2898,
+ "generated": "2027-01-02T04:04:54",
+ "free_mb": 3508,
  "total_mb": 16319,
  "hebbian": {
   "status": {
@@ -422,23 +422,23 @@
    "resets_24h": 0,
    "max_per_day": 3,
    "log": [
-    "[2026-12-31T23:41:15] cannot read hive_running.json: [Errno 13] Permission denied: 'C:\\\\Viper\\\\databases\\\\aegis\\\\hive_running.json'",
     "[2027-01-01T18:47:45] heartbeat stale 635s but pid 32640 is not a live hive_daemon (the sitter's job, not a wedge)",
     "[2027-01-01T18:51:12] heartbeat stale 842s but pid 32640 is not a live hive_daemon (the sitter's job, not a wedge)",
     "[2027-01-02T03:47:13] heartbeat stale 655s but pid 32640 is not a live hive_daemon (the sitter's job, not a wedge)",
-    "[2027-01-02T03:51:11] heartbeat stale 893s but pid 32640 is not a live hive_daemon (the sitter's job, not a wedge)"
+    "[2027-01-02T03:51:11] heartbeat stale 893s but pid 32640 is not a live hive_daemon (the sitter's job, not a wedge)",
+    "[2027-01-02T03:56:27] heartbeat stale 1209s but pid 32640 is not a live hive_daemon (the sitter's job, not a wedge)"
    ]
   },
   "mic_quorum": {
    "live": true
   },
   "hive": {
-   "throttle": 4.91,
-   "tier_ceiling": 2,
-   "scheduled": 62,
-   "shed": 95,
-   "reason": "box quiet, 15% RAM free (+0.1%/min) \u2014 easing back",
-   "heartbeat": "2027-01-02T03:36:17"
+   "throttle": 2.56,
+   "tier_ceiling": 3,
+   "scheduled": 157,
+   "shed": 0,
+   "reason": "box quiet, 22% RAM free (+0.2%/min) \u2014 easing back",
+   "heartbeat": "2027-01-02T04:04:51"
   },
   "hive_shed_line_mb": 2447
  },
@@ -2713,7 +2713,7 @@
  "todos": {
   "parked": 44,
   "open": 448,
-  "done": 1596,
+  "done": 1590,
   "proven": 11
  },
  "ledger": {
@@ -2722,13 +2722,13 @@
   "typical_call_s": 96.8,
   "projected_busy_h_single_lane": 12.05,
   "pressure": "high",
-  "free_mb": 2898,
+  "free_mb": 3508,
   "reading": "open to-dos x typical measured call time on the one-mic lane; the quorum defers heavy calls while RAM is short"
  },
  "activity": {
   "chat_turns_24h": 7,
   "chat_turns_1h": 0,
-  "tool_calls_24h": 5246,
+  "tool_calls_24h": 5252,
   "agent_events_24h": 5,
   "mining_daemon_rows_total": 6798,
   "mining_daemon_rows_last_modified": "2026-12-24T15:58:41"
