@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T03:04:37",
- "free_mb": 1160,
+ "generated": "2027-01-02T03:14:35",
+ "free_mb": 3647,
  "total_mb": 16319,
  "hebbian": {
   "status": {
@@ -391,18 +391,18 @@
  "gates": {
   "hero_ramgate": {
    "gate_mb": 2450,
-   "last_launch": "2027-01-02T02:02:47",
+   "last_launch": "2027-01-02T03:10:46",
    "last_free": [
-    3007,
-    2865
+    3113,
+    3142
    ],
    "cooldown_h": 3,
    "log": [
-    "[2027-01-02T00:58:59] LAUNCHED hero batch wrapper pid 51372; free 2361/2928 MB (gate 2000)",
-    "[2027-01-02T01:30:04] LAUNCHED hero batch wrapper pid 38800; free 2862/2045 MB (gate 2000)",
     "[2027-01-02T02:02:47] LAUNCHED hero batch wrapper pid 26464; free 3007/2865 MB (gate 2000)",
     "[2027-01-02T02:33:41] ERROR The process cannot access the file 'C:\\Viper\\databases\\aegis\\hero_ramgate.json' because it is being used by another process.",
-    "[2027-01-02T02:58:31] ERROR Timed out"
+    "[2027-01-02T02:58:31] ERROR Timed out",
+    "[2027-01-02T03:07:03] trimmed idle llama-server pid 82604 (port 54494, ~457 MB mapped): ok=True free 1423 -> 2837 MB",
+    "[2027-01-02T03:10:49] LAUNCHED hero batch wrapper pid 36172; free 3113/3142 MB (gate 2000)"
    ]
   },
   "restart_queue": {
@@ -433,12 +433,12 @@
    "live": true
   },
   "hive": {
-   "throttle": 8.0,
-   "tier_ceiling": 1,
-   "scheduled": 28,
-   "shed": 129,
-   "reason": "MEMORY CRITICAL: 6.0% free \u2014 pulse only",
-   "heartbeat": "2027-01-02T03:02:48"
+   "throttle": 5.78,
+   "tier_ceiling": 2,
+   "scheduled": 62,
+   "shed": 95,
+   "reason": "box quiet, 18% RAM free (-0.2%/min) \u2014 easing back",
+   "heartbeat": "2027-01-02T03:14:27"
   },
   "hive_shed_line_mb": 2447
  },
@@ -468,12 +468,12 @@
   {
    "cell": "anti_fuzz",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:35",
+   "last_run": "2027-01-02T03:05:50",
    "ok": true,
-   "runs": 179,
+   "runs": 181,
    "fails": 0,
    "streak": 0,
-   "secs": 0.56,
+   "secs": 0.2,
    "retired": false
   },
   {
@@ -523,23 +523,23 @@
   {
    "cell": "aria_hermes_gateway",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:25",
+   "last_run": "2027-01-02T03:05:48",
    "ok": true,
-   "runs": 255,
+   "runs": 257,
    "fails": 0,
    "streak": 0,
-   "secs": 0.59,
+   "secs": 0.06,
    "retired": false
   },
   {
    "cell": "aria_mining_agent",
    "tier": 1,
-   "last_run": "2027-01-02T02:58:29",
+   "last_run": "2027-01-02T03:05:48",
    "ok": true,
-   "runs": 144,
+   "runs": 145,
    "fails": 0,
    "streak": 0,
-   "secs": 0.2,
+   "secs": 0.09,
    "retired": false
   },
   {
@@ -589,12 +589,12 @@
   {
    "cell": "dep_gate",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:39",
+   "last_run": "2027-01-02T03:05:53",
    "ok": true,
-   "runs": 205,
+   "runs": 207,
    "fails": 0,
    "streak": 0,
-   "secs": 0.09,
+   "secs": 0.23,
    "retired": false
   },
   {
@@ -633,23 +633,23 @@
   {
    "cell": "heartbeat_healer",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:41",
+   "last_run": "2027-01-02T03:06:57",
    "ok": true,
-   "runs": 147,
+   "runs": 149,
    "fails": 0,
    "streak": 0,
-   "secs": 0.06,
+   "secs": 0.1,
    "retired": false
   },
   {
    "cell": "hermes_watchdog",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:41",
+   "last_run": "2027-01-02T03:07:01",
    "ok": true,
-   "runs": 245,
+   "runs": 247,
    "fails": 0,
    "streak": 0,
-   "secs": 0.03,
+   "secs": 1.01,
    "retired": false
   },
   {
@@ -666,12 +666,12 @@
   {
    "cell": "integration_hardener",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:23",
+   "last_run": "2027-01-02T03:05:48",
    "ok": true,
-   "runs": 259,
+   "runs": 261,
    "fails": 0,
    "streak": 0,
-   "secs": 1.05,
+   "secs": 0.11,
    "retired": false
   },
   {
@@ -688,12 +688,12 @@
   {
    "cell": "local_only",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:40",
+   "last_run": "2027-01-02T03:05:54",
    "ok": true,
-   "runs": 104,
+   "runs": 106,
    "fails": 0,
    "streak": 0,
-   "secs": 0.05,
+   "secs": 0.08,
    "retired": false
   },
   {
@@ -721,45 +721,45 @@
   {
    "cell": "nyx_queue",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:35",
+   "last_run": "2027-01-02T03:05:51",
    "ok": true,
-   "runs": 261,
+   "runs": 263,
    "fails": 0,
    "streak": 0,
-   "secs": 0.05,
+   "secs": 0.67,
    "retired": false
   },
   {
    "cell": "ollama_guard",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:32",
+   "last_run": "2027-01-02T03:05:49",
    "ok": true,
-   "runs": 193,
+   "runs": 195,
    "fails": 0,
    "streak": 0,
-   "secs": 0.38,
+   "secs": 0.19,
    "retired": false
   },
   {
    "cell": "path_resolver",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:40",
+   "last_run": "2027-01-02T03:05:59",
    "ok": true,
-   "runs": 92,
+   "runs": 94,
    "fails": 0,
    "streak": 0,
-   "secs": 0.33,
+   "secs": 0.65,
    "retired": false
   },
   {
    "cell": "priority_arbiter",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:35",
+   "last_run": "2027-01-02T03:05:52",
    "ok": true,
-   "runs": 239,
+   "runs": 241,
    "fails": 0,
    "streak": 0,
-   "secs": 0.06,
+   "secs": 0.24,
    "retired": false
   },
   {
@@ -787,23 +787,23 @@
   {
    "cell": "rotor_health",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:08",
+   "last_run": "2027-01-02T03:05:47",
    "ok": true,
-   "runs": 199,
+   "runs": 201,
    "fails": 0,
    "streak": 0,
-   "secs": 1.1,
+   "secs": 0.58,
    "retired": false
   },
   {
    "cell": "stub_guard",
    "tier": 1,
-   "last_run": "2027-01-02T03:00:39",
+   "last_run": "2027-01-02T03:05:52",
    "ok": true,
-   "runs": 199,
+   "runs": 201,
    "fails": 0,
    "streak": 0,
-   "secs": 0.05,
+   "secs": 0.1,
    "retired": false
   },
   {
@@ -820,12 +820,12 @@
   {
    "cell": "win_state",
    "tier": 1,
-   "last_run": "2027-01-02T02:59:17",
+   "last_run": "2027-01-02T03:05:53",
    "ok": true,
-   "runs": 144,
+   "runs": 145,
    "fails": 0,
    "streak": 0,
-   "secs": 0.15,
+   "secs": 0.09,
    "retired": false
   },
   {
@@ -2722,20 +2722,20 @@
   "typical_call_s": 96.8,
   "projected_busy_h_single_lane": 12.05,
   "pressure": "high",
-  "free_mb": 1160,
+  "free_mb": 3647,
   "reading": "open to-dos x typical measured call time on the one-mic lane; the quorum defers heavy calls while RAM is short"
  },
  "activity": {
   "chat_turns_24h": 7,
   "chat_turns_1h": 1,
-  "tool_calls_24h": 5411,
-  "agent_events_24h": 7,
+  "tool_calls_24h": 5383,
+  "agent_events_24h": 5,
   "mining_daemon_rows_total": 6798,
   "mining_daemon_rows_last_modified": "2026-12-24T15:58:41"
  },
  "directions": [
   "Hebbian context quorum is gated off: under-sized 4% of the last 50 (limit 2%)",
-  "Hero batch last launched 2027-01-02T02:02:47; next possible after the 3 h cooldown when free RAM >= 2450 MB twice.",
+  "Hero batch last launched 2027-01-02T03:10:46; next possible after the 3 h cooldown when free RAM >= 2450 MB twice.",
   "Work pressure is high (12.1 projected busy hours on the single mic lane)."
  ]
 }
