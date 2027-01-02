@@ -2,7 +2,7 @@
  "id": "hero",
  "title": "Hero training",
  "summary": "The RAM gate, the detached batches and what hero decided about its own adapter.",
- "generated": "2027-01-02T02:44:42",
+ "generated": "2027-01-02T03:07:02",
  "blocks": [
   {
    "type": "stat",
@@ -30,9 +30,6 @@
    ],
    "rows": [
     [
-     "[gated] done in 562s {\"ok\": true, \"steps\": 4, \"secs\": 411.6, \"loss_first\": 0.1109, \"loss_last\": 1.5142, \"loss_slope\": -0.004906, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=1 batches=1 batch=1 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
-    ],
-    [
      "[gated] done in 904s {\"ok\": true, \"steps\": 5, \"secs\": 537.8, \"loss_first\": 0.0165, \"loss_last\": 1.4896, \"loss_slope\": -0.007832, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=2 batches=2 batch=1 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ],
     [
@@ -43,6 +40,9 @@
     ],
     [
      "[gated] done in 599s {\"ok\": true, \"steps\": 5, \"secs\": 578.8, \"loss_first\": 0.0007, \"loss_last\": 2.0088, \"loss_slope\": 0.008462, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=2 batches=2 batch=1 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
+    ],
+    [
+     "[gated] done in 1036s {\"ok\": true, \"steps\": 1, \"secs\": 1025.3, \"loss_first\": 1.5738, \"loss_last\": 1.5738, \"loss_slope\": 0.008502, \"window\": 60, \"verdict\": \"loss not climbing (PROMOTE n=1 batches=1 batch=1 slope=+0.000000 t=+0.00 why=wa)\", \"signals\": [\"adapter_trained\"]}"
     ]
    ]
   },
@@ -53,9 +53,6 @@
     "line"
    ],
    "rows": [
-    [
-     "[2027-01-01T23:50:29] trimmed idle llama-server pid 20320 (port 52289, ~820 MB mapped): ok=True free 1713 -> 2356 MB"
-    ],
     [
      "[2027-01-01T23:50:44] LAUNCHED hero batch wrapper pid 60336; free 2362/2221 MB (gate 2000)"
     ],
@@ -76,6 +73,9 @@
     ],
     [
      "[2027-01-02T02:33:41] ERROR The process cannot access the file 'C:\\Viper\\databases\\aegis\\hero_ramgate.json' because it is being used by another process."
+    ],
+    [
+     "[2027-01-02T02:58:31] ERROR Timed out"
     ]
    ]
   },
